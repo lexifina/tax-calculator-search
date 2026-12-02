@@ -1,0 +1,689 @@
+country	level	agency	domain	source
+AD	national	Govern Andorra Tributs	impostos.ad	manual
+AE	national	harvested host (2 mentions)	gpssa.gov.ae	harvest
+AE	national	Federal Tax Authority	tax.gov.ae	manual
+AF	national	Ministry of Finance (Revenue)	mof.gov.af	manual
+AG	national	Inland Revenue Department	ird.gov.ag	manual
+AG	national	harvested host (11 mentions)	laws.gov.ag	harvest
+AL	national	General Directorate of Taxation	tatime.gov.al	manual
+AM	national	State Revenue Committee	petekamutner.am	manual
+AM	national	from registry	src.am	registry
+AO	national	Administracao Geral Tributaria	agt.minfin.gov.ao	manual
+AR	national	ARCA (ex AFIP)	arca.gob.ar	manual
+AR	national	from registry	servicioscf.afip.gob.ar	registry
+AR	state	AGIP Ciudad de Buenos Aires	agip.gob.ar	manual
+AR	state	Rentas Tierra del Fuego	agip.tierradelfuego.gob.ar	manual
+AR	state	ARBA Buenos Aires	arba.gov.ar	manual
+AR	state	ATER Entre Rios	ater.entrerios.gov.ar	manual
+AR	state	ATM Mendoza	atm.mendoza.gov.ar	manual
+AR	state	Rentas Chaco	atp.chaco.gob.ar	manual
+AR	state	Rentas Chubut	chubut.gov.ar	manual
+AR	state	Rentas La Pampa	dgr.lapampa.gob.ar	manual
+AR	state	Rentas Corrientes	dgrcorrientes.gob.ar	manual
+AR	state	Rentas Misiones	dgrmisiones.gob.ar	manual
+AR	state	DGR Salta	dgrsalta.gov.ar	manual
+AR	state	Rentas Santiago del Estero	dgrsantiago.gov.ar	manual
+AR	state	Rentas Jujuy	dpr.jujuy.gob.ar	manual
+AR	state	Rentas La Rioja	larioja.gob.ar	manual
+AR	state	Rentas Catamarca	rentas.catamarca.gob.ar	manual
+AR	state	Rentas San Juan	rentas.sanjuan.gob.ar	manual
+AR	state	DGR Cordoba	rentascordoba.gob.ar	manual
+AR	state	Rentas Formosa	rentasformosa.gob.ar	manual
+AR	state	Rentas Neuquen	rentasneuquen.gov.ar	manual
+AR	state	DGR Tucuman	rentastucuman.gob.ar	manual
+AR	state	Rentas Rio Negro	rionegro.gov.ar	manual
+AR	state	Rentas San Luis	sanluis.gob.ar	manual
+AR	state	Rentas Santa Cruz	santacruz.gob.ar	manual
+AR	state	API Santa Fe	santafe.gob.ar	manual
+AT	national	Bundesministerium fuer Finanzen	bmf.gv.at	manual
+AT	national	from registry	onlinerechner.haude.at	registry
+AT	national	harvested host (18 mentions)	ris.bka.gv.at	harvest
+AT	national	from registry	sdmx.oecd.org	registry
+AT	national	Sozialversicherung	sozialversicherung.at	manual
+AU	national	harvested host (4 mentions)	abs.gov.au	harvest
+AU	national	from registry	apps09.revenue.nsw.gov.au	registry
+AU	national	Australian Taxation Office	ato.gov.au	manual
+AU	national	harvested host (1 mentions)	caselaw.nsw.gov.au	harvest
+AU	national	harvested host (13 mentions)	content.legislation.vic.gov.au	harvest
+AU	national	from registry	e-business.sro.vic.gov.au	registry
+AU	national	Fair Work Ombudsman	fairwork.gov.au	manual
+AU	national	from registry	legislation.gov.au	registry
+AU	national	harvested host (26 mentions)	legislation.nsw.gov.au	harvest
+AU	national	harvested host (15 mentions)	legislation.sa.gov.au	harvest
+AU	national	harvested host (6 mentions)	legislation.tas.gov.au	harvest
+AU	national	from registry	moneysmart.gov.au	registry
+AU	national	Services Australia	servicesaustralia.gov.au	manual
+AU	national	harvested host (1 mentions)	treasury.nt.gov.au	harvest
+AU	national	from registry	tro.tas.gov.au	registry
+AU	state	Queensland Revenue Office	qro.qld.gov.au	manual
+AU	state	ACT Revenue Office	revenue.act.gov.au	manual
+AU	state	NSW Revenue	revenue.nsw.gov.au	manual
+AU	state	NT Territory Revenue Office	revenue.nt.gov.au	manual
+AU	state	SA RevenueSA	revenuesa.sa.gov.au	manual
+AU	state	Tasmania State Revenue Office	sro.tas.gov.au	manual
+AU	state	Revenue Victoria SRO	sro.vic.gov.au	manual
+AU	state	WA RevenueWA	wa.gov.au	manual
+AW	national	Departamento di Impuesto	impuesto.aw	manual
+AZ	national	State Tax Service	taxes.gov.az	manual
+BA	national	harvested host (2 mentions)	fmf.gov.ba	harvest
+BA	national	from registry	pufbih.ba	registry
+BA	national	Indirect Taxation Authority	uino.gov.ba	manual
+BB	national	Barbados Revenue Authority	bra.gov.bb	manual
+BB	national	from registry	nis.gov.bb	registry
+BD	national	National Board of Revenue	nbr.gov.bd	manual
+BE	national	harvested host (1 mentions)	belastingen.fenb.be	harvest
+BE	national	SPF Finances	finances.belgium.be	manual
+BE	national	from registry	minfin.fgov.be	registry
+BE	national	ONSS	socialsecurity.be	manual
+BF	national	Direction Generale des Impots	impots.gov.bf	manual
+BG	national	National Revenue Agency	nap.bg	manual
+BG	national	NOI	noi.bg	manual
+BH	national	National Bureau for Revenue	nbr.gov.bh	manual
+BI	national	Office Burundais des Recettes	obr.bi	manual
+BJ	national	harvested host (2 mentions)	douanes.gouv.bj	harvest
+BJ	national	from registry	guce.gouv.bj	registry
+BJ	national	Direction Generale des Impots	impots.bj	manual
+BM	national	Government of Bermuda	gov.bm	manual
+BN	national	harvested host (11 mentions)	agc.gov.bn	harvest
+BN	national	from registry	mof.gov.bn	registry
+BN	national	Ministry of Finance and Economy	mofe.gov.bn	manual
+BO	national	Servicio de Impuestos Nacionales	impuestos.gob.bo	manual
+BR	national	Receita Federal	gov.br	manual
+BR	national	INSS	meu.inss.gov.br	manual
+BR	national	Receita Federal	receita.fazenda.gov.br	manual
+BR	national	from registry	www27.receita.fazenda.gov.br	registry
+BR	state	SEFAZ Distrito Federal	economia.df.gov.br	manual
+BR	state	SEFAZ Goias	economia.go.gov.br	manual
+BR	state	SEFAZ Minas Gerais	fazenda.mg.gov.br	manual
+BR	state	SEFAZ Parana	fazenda.pr.gov.br	manual
+BR	state	SEFAZ Rio de Janeiro	fazenda.rj.gov.br	manual
+BR	state	SEFAZ Rio Grande do Sul	fazenda.rs.gov.br	manual
+BR	state	SEFAZ Sao Paulo	fazenda.sp.gov.br	manual
+BR	state	SEFAZ Santa Catarina	sef.sc.gov.br	manual
+BR	state	SEFAZ Para	sefa.pa.gov.br	manual
+BR	state	SEFAZ Acre	sefaz.ac.gov.br	manual
+BR	state	SEFAZ Alagoas	sefaz.al.gov.br	manual
+BR	state	SEFAZ Amazonas	sefaz.am.gov.br	manual
+BR	state	SEFAZ Amapa	sefaz.ap.gov.br	manual
+BR	state	SEFAZ Bahia	sefaz.ba.gov.br	manual
+BR	state	SEFAZ Ceara	sefaz.ce.gov.br	manual
+BR	state	SEFAZ Espirito Santo	sefaz.es.gov.br	manual
+BR	state	SEFAZ Maranhao	sefaz.ma.gov.br	manual
+BR	state	SEFAZ Mato Grosso do Sul	sefaz.ms.gov.br	manual
+BR	state	SEFAZ Mato Grosso	sefaz.mt.gov.br	manual
+BR	state	SEFAZ Paraiba	sefaz.pb.gov.br	manual
+BR	state	SEFAZ Pernambuco	sefaz.pe.gov.br	manual
+BR	state	SEFAZ Piaui	sefaz.pi.gov.br	manual
+BR	state	SEFAZ Roraima	sefaz.rr.gov.br	manual
+BR	state	SEFAZ Sergipe	sefaz.se.gov.br	manual
+BR	state	SEFAZ Tocantins	sefaz.to.gov.br	manual
+BR	state	SEFAZ Rondonia	sefin.ro.gov.br	manual
+BR	state	SEFAZ Rio Grande do Norte	set.rn.gov.br	manual
+BS	national	from registry	inlandrevenue.finance.gov.bs	registry
+BS	national	Department of Inland Revenue	inlandrevenue.gov.bs	manual
+BT	national	Dept of Revenue and Customs	drc.gov.bt	manual
+BT	national	harvested host (1 mentions)	mof.gov.bt	harvest
+BT	national	from registry	portal.drc.gov.bt	registry
+BW	national	Botswana Unified Revenue Service	burs.org.bw	manual
+BY	national	from registry	lkfl.portal.nalog.gov.by	registry
+BY	national	Ministry of Taxes and Duties	nalog.gov.by	manual
+BZ	national	Belize Tax Service	bts.gov.bz	manual
+CA	national	from registry	apps.cra-arc.gc.ca	registry
+CA	national	from registry	brampton.ca	registry
+CA	national	Canada Revenue Agency	canada.ca	manual
+CA	national	CRA	cra-arc.gc.ca	manual
+CA	national	from registry	droitsmutation.longueuil.quebec	registry
+CA	national	harvested host (518 mentions)	laws-lois.justice.gc.ca	harvest
+CA	national	harvested host (2 mentions)	legisquebec.gouv.qc.ca	harvest
+CA	national	from registry	propertysearch.regina.ca	registry
+CA	national	harvested host (3 mentions)	publicationsduquebec.gouv.qc.ca	harvest
+CA	national	from registry	saskatoon.ca	registry
+CA	national	Service Canada	servicecanada.gc.ca	manual
+CA	national	from registry	stalbert.ca	registry
+CA	national	from registry	taxcalculator.hamilton.ca	registry
+CA	state	Alberta Treasury Board and Finance	alberta.ca	manual
+CA	state	New Brunswick Finance	gnb.ca	manual
+CA	state	British Columbia Ministry of Finance	gov.bc.ca	manual
+CA	state	Manitoba Finance	gov.mb.ca	manual
+CA	state	Newfoundland and Labrador Finance	gov.nl.ca	manual
+CA	state	Northwest Territories Finance	gov.nt.ca	manual
+CA	state	Nunavut Finance	gov.nu.ca	manual
+CA	state	Nova Scotia Finance	novascotia.ca	manual
+CA	state	Ontario Ministry of Finance	ontario.ca	manual
+CA	state	Prince Edward Island Finance	princeedwardisland.ca	manual
+CA	state	Revenu Quebec	revenuquebec.ca	manual
+CA	state	Saskatchewan Ministry of Finance	saskatchewan.ca	manual
+CA	state	Yukon Finance	yukon.ca	manual
+CD	national	Direction Generale des Impots	dgi.gouv.cd	manual
+CD	national	harvested host (1 mentions)	i-impots.dgirdc.cd	harvest
+CF	national	harvested host (1 mentions)	finances.gouv.cf	harvest
+CG	national	Direction Generale des Impots	dgi.cg	manual
+CH	national	AHV	ahv-iv.ch	manual
+CH	national	ESTV	estv.admin.ch	manual
+CH	national	harvested host (31 mentions)	fedlex.admin.ch	harvest
+CH	national	harvested host (22 mentions)	fedlex.data.admin.ch	harvest
+CH	national	from registry	steuerverwaltung.tg.ch	registry
+CH	national	ESTV Steuerrechner	swisstaxcalculator.estv.admin.ch	manual
+CH	state	Kanton Aargau Steueramt	ag.ch	manual
+CH	state	Kanton Appenzell Innerrhoden Steuerverwaltung	ai.ch	manual
+CH	state	Kanton Appenzell Ausserrhoden Steuerverwaltung	ar.ch	manual
+CH	state	Kanton Basel-Landschaft Steuerverwaltung	baselland.ch	manual
+CH	state	Kanton Bern Steuerverwaltung	be.ch	manual
+CH	state	Canton Fribourg Service cantonal des contributions	fr.ch	manual
+CH	state	Canton de Geneve Administration fiscale	ge.ch	manual
+CH	state	Kanton Glarus Steuerverwaltung	gl.ch	manual
+CH	state	Kanton Graubuenden Steuerverwaltung	gr.ch	manual
+CH	state	Canton du Jura Service des contributions	jura.ch	manual
+CH	state	Canton de Neuchatel Service des contributions	ne.ch	manual
+CH	state	Kanton Obwalden Steuerverwaltung	ow.ch	manual
+CH	state	Kanton St. Gallen Steueramt	sg.ch	manual
+CH	state	Kanton Schaffhausen Steuerverwaltung	sh.ch	manual
+CH	state	Kanton Solothurn Steueramt	so.ch	manual
+CH	state	Kanton Luzern Dienststelle Steuern	steuern.lu.ch	manual
+CH	state	Kanton Nidwalden Steuerverwaltung	steuern.nw.ch	manual
+CH	state	Kanton Basel-Stadt Steuerverwaltung	steuerverwaltung.bs.ch	manual
+CH	state	Kanton Schwyz Steuerverwaltung	sz.ch	manual
+CH	state	Kanton Thurgau Steuerverwaltung	tg.ch	manual
+CH	state	Cantone Ticino Divisione contribuzioni	ti.ch	manual
+CH	state	Kanton Uri Steueramt	ur.ch	manual
+CH	state	Canton de Vaud Administration cantonale des impots	vd.ch	manual
+CH	state	Canton du Valais Service cantonal des contributions	vs.ch	manual
+CH	state	Kanton Zug Steuerverwaltung	zg.ch	manual
+CH	state	Kanton Zuerich Steueramt	zh.ch	manual
+CI	national	Direction Generale des Impots	dgi.gouv.ci	manual
+CL	national	from registry	previsionsocial.gob.cl	registry
+CL	national	Servicio de Impuestos Internos	sii.cl	manual
+CL	national	harvested host (2 mentions)	suseso.gob.cl	harvest
+CM	national	Direction Generale des Impots	impots.cm	manual
+CN	national	State Taxation Administration	chinatax.gov.cn	manual
+CN	national	harvested host (2 mentions)	gov.cn	harvest
+CN	national	from registry	guangdong.chinatax.gov.cn	registry
+CO	national	DIAN	dian.gov.co	manual
+CO	national	harvested host (2 mentions)	normativa.colpensiones.gov.co	harvest
+CO	national	from registry	ugpp.gov.co	registry
+CR	national	Ministerio de Hacienda	hacienda.go.cr	manual
+CU	national	ONAT	onat.gob.cu	manual
+CV	national	Direcao Nacional de Receitas do Estado	mf.gov.cv	manual
+CW	national	Tax Authority Curacao	belastingdienst.cw	manual
+CY	national	Social Insurance	mlsi.gov.cy	manual
+CY	national	Tax Department	mof.gov.cy	manual
+CZ	national	CSSZ	cssz.cz	manual
+CZ	national	harvested host (6 mentions)	e-sbirka.gov.cz	harvest
+CZ	national	Financni sprava	financnisprava.gov.cz	manual
+CZ	national	from registry	mf.gov.cz	registry
+CZ	national	Ministerstvo financi	mfcr.cz	manual
+DE	national	from registry	bestellen.bayern.de	registry
+DE	national	from registry	bmf-steuerrechner.de	registry
+DE	national	Bundesfinanzministerium	bundesfinanzministerium.de	manual
+DE	national	from registry	bundesgesundheitsministerium.de	registry
+DE	national	BZSt	bzst.de	manual
+DE	national	Deutsche Rentenversicherung	deutsche-rentenversicherung.de	manual
+DE	national	ELSTER	elster.de	manual
+DE	national	from registry	erbsth.bundesfinanzministerium.de	registry
+DE	national	from registry	lfst.bayern.de	registry
+DE	national	harvested host (6 mentions)	steuerberechnung.bayern.de	harvest
+DE	national	from registry	zoll.de	registry
+DE	state	Berlin Senatsverwaltung Finanzen	berlin.de	manual
+DE	state	Bayern Landesamt fuer Steuern	finanzamt.bayern.de	manual
+DE	state	Bremen Senator Finanzen	finanzen.bremen.de	manual
+DE	state	Hessen Finanzen	finanzen.hessen.de	manual
+DE	state	Sachsen Finanzen	finanzen.sachsen.de	manual
+DE	state	Thueringen Finanzen	finanzen.thueringen.de	manual
+DE	state	NRW Finanzverwaltung	finanzverwaltung.nrw.de	manual
+DE	state	Baden-Wuerttemberg Finanzministerium	fm.baden-wuerttemberg.de	manual
+DE	state	Rheinland-Pfalz Finanzen	fm.rlp.de	manual
+DE	state	Hamburg Finanzbehoerde	hamburg.de	manual
+DE	state	Brandenburg Finanzministerium	mdfe.brandenburg.de	manual
+DE	state	Niedersachsen Finanzministerium	mf.niedersachsen.de	manual
+DE	state	Sachsen-Anhalt Finanzen	mf.sachsen-anhalt.de	manual
+DE	state	Mecklenburg-Vorpommern Finanzministerium	regierung-mv.de	manual
+DE	state	Saarland Finanzen	saarland.de	manual
+DE	state	Schleswig-Holstein Finanzen	schleswig-holstein.de	manual
+DJ	national	Direction des Impots	impots.dj	manual
+DK	national	Skattestyrelsen	skat.dk	manual
+DK	national	Skatteministeriet	skm.dk	manual
+DK	national	from registry	svmn.dk	registry
+DK	national	from registry	tastselv.skat.dk	registry
+DM	national	Inland Revenue Division	ird.gov.dm	manual
+DO	national	DGII	dgii.gov.do	manual
+DO	national	from registry	tss.gob.do	registry
+DZ	national	Direction Generale des Impots	mfdgi.gov.dz	manual
+DZ	national	from registry	moussahamatic.mfdgi.gov.dz	registry
+EC	national	Servicio de Rentas Internas	sri.gob.ec	manual
+EE	national	from registry	avalik.emta.ee	registry
+EE	national	Maksu- ja Tolliamet	emta.ee	manual
+EG	national	Egyptian Tax Authority	eta.gov.eg	manual
+ES	national	Agencia Tributaria	agenciatributaria.es	manual
+ES	national	from registry	agenciatributaria.gob.es	registry
+ES	national	from registry	portal.seg-social.gob.es	registry
+ES	national	from registry	sede.agenciatributaria.gob.es	registry
+ES	national	Seguridad Social	seg-social.es	manual
+ES	state	Hacienda Foral Alava	araba.eus	manual
+ES	state	Gobierno de Aragon Hacienda	aragon.es	manual
+ES	state	Generalitat Catalunya ATC	atc.gencat.cat	manual
+ES	state	Illes Balears Hacienda	atib.es	manual
+ES	state	Gobierno Vasco Hacienda Bizkaia	bizkaia.eus	manual
+ES	state	Region de Murcia Tributos	carm.es	manual
+ES	state	Comunidad de Madrid Hacienda	comunidad.madrid	manual
+ES	state	Xunta de Galicia Facenda	conselleriadefacenda.xunta.gal	manual
+ES	state	Hacienda Foral Gipuzkoa	gipuzkoa.eus	manual
+ES	state	Gobierno de Canarias Tributos	gobiernodecanarias.org	manual
+ES	state	Gobierno de Cantabria Hacienda	hacienda.cantabria.es	manual
+ES	state	Generalitat Valenciana Hacienda	hacienda.gva.es	manual
+ES	state	Hacienda Navarra	hacienda.navarra.es	manual
+ES	state	Junta de Andalucia Hacienda	juntadeandalucia.es	manual
+ES	state	Junta de Extremadura Hacienda	juntaex.es	manual
+ES	state	La Rioja Hacienda	larioja.org	manual
+ES	state	Principado de Asturias Hacienda	tributos.asturias.es	manual
+ES	state	Castilla-La Mancha Hacienda	tributos.castillalamancha.es	manual
+ES	state	Junta de Castilla y Leon Hacienda	tributos.jcyl.es	manual
+ET	national	Ethiopian Revenues Authority	erca.gov.et	manual
+ET	national	harvested host (11 mentions)	mor.gov.et	harvest
+ET	national	harvested host (3 mentions)	poessa.gov.et	harvest
+FI	national	from registry	avoinomavero.vero.fi	registry
+FI	national	from registry	finlex.fi	registry
+FI	national	Kela	kela.fi	manual
+FI	national	Vero	vero.fi	manual
+FJ	national	Fiji Revenue and Customs Service	frcs.org.fj	manual
+FJ	national	harvested host (4 mentions)	laws.gov.fj	harvest
+FR	national	from registry	anil.org	registry
+FR	national	Economie.gouv	economie.gouv.fr	manual
+FR	national	DGFiP impots.gouv	impots.gouv.fr	manual
+FR	national	harvested host (22 mentions)	legifrance.gouv.fr	harvest
+FR	national	Mon-entreprise	mon-entreprise.urssaf.fr	manual
+FR	national	Service-public	service-public.fr	manual
+FR	national	from registry	service-public.gouv.fr	registry
+FR	national	URSSAF	urssaf.fr	manual
+GA	national	Direction Generale des Impots	dgi.ga	manual
+GB	national	HMRC	gov.uk	manual
+GB	national	Welsh Revenue Authority	gov.wales	manual
+GB	national	HMRC	hmrc.gov.uk	manual
+GB	national	MoneyHelper	moneyhelper.org.uk	manual
+GB	national	Revenue Scotland	revenue.scot	manual
+GD	national	Inland Revenue Division	ird.gov.gd	manual
+GE	national	harvested host (2 mentions)	matsne.gov.ge	harvest
+GE	national	Revenue Service	rs.ge	manual
+GG	national	Revenue Service Guernsey	gov.gg	manual
+GH	national	Ghana Revenue Authority	gra.gov.gh	manual
+GI	national	Gibraltar Income Tax Office	gibraltar.gov.gi	manual
+GM	national	Gambia Revenue Authority	gra.gm	manual
+GN	national	Direction Nationale des Impots	dni.gov.gn	manual
+GR	national	AADE	aade.gr	manual
+GR	national	from registry	e-efka.gov.gr	registry
+GR	national	EFKA	efka.gov.gr	manual
+GR	national	harvested host (1 mentions)	gov.gr	harvest
+GT	national	SAT	sat.gob.gt	manual
+GY	national	Guyana Revenue Authority	gra.gov.gy	manual
+HK	national	harvested host (4 mentions)	gov.hk	harvest
+HK	national	Inland Revenue Department	ird.gov.hk	manual
+HK	national	harvested host (3 mentions)	legco.gov.hk	harvest
+HN	national	SAR	sar.gob.hn	manual
+HR	national	from registry	kalkulator.porezna-uprava.hr	registry
+HR	national	Porezna uprava	porezna-uprava.gov.hr	manual
+HT	national	DGI	dgi.gouv.ht	manual
+HU	national	NAV	nav.gov.hu	manual
+ID	national	from registry	beacukai.go.id	registry
+ID	national	from registry	kalkulator.pajak.go.id	registry
+ID	national	Direktorat Jenderal Pajak	pajak.go.id	manual
+ID	national	harvested host (1 mentions)	peraturan.bpk.go.id	harvest
+IE	national	Citizens Information	citizensinformation.ie	manual
+IE	national	Revenue	revenue.ie	manual
+IE	national	from registry	revisedacts.lawreform.ie	registry
+IL	national	Bituach Leumi	btl.gov.il	manual
+IL	national	Israel Tax Authority	gov.il	manual
+IM	national	Isle of Man Treasury	gov.im	manual
+IN	national	harvested host (4 mentions)	cbic-gst.gov.in	harvest
+IN	national	CBIC	cbic.gov.in	manual
+IN	national	harvested host (1 mentions)	cdnbbsr.s3waas.gov.in	harvest
+IN	national	harvested host (1 mentions)	chennaicorporation.gov.in	harvest
+IN	national	from registry	delhi.gov.in	registry
+IN	national	EPFO	epfindia.gov.in	manual
+IN	national	harvested host (1 mentions)	ghmc.gov.in	harvest
+IN	national	GST portal	gst.gov.in	manual
+IN	national	Income Tax Department	incometax.gov.in	manual
+IN	national	harvested host (3 mentions)	incometaxindia.gov.in	harvest
+IN	national	harvested host (18 mentions)	indiabudget.gov.in	harvest
+IN	national	harvested host (14 mentions)	indiacode.gov.in	harvest
+IN	national	harvested host (4 mentions)	legislative.gov.in	harvest
+IN	national	harvested host (2 mentions)	lj.maharashtra.gov.in	harvest
+IN	national	from registry	ptaxportal.mcgm.gov.in	registry
+IN	state	Bihar registration	biharregistration.bihar.gov.in	manual
+IN	state	Gujarat Garvi stamps	garvi.gujarat.gov.in	manual
+IN	state	Goa registration	goaonline.gov.in	manual
+IN	state	Maharashtra IGR (stamp and registration)	igrmaharashtra.gov.in	manual
+IN	state	Odisha registration	igrodisha.gov.in	manual
+IN	state	Punjab registration	igrpunjab.gov.in	manual
+IN	state	Rajasthan stamps registration	igrs.rajasthan.gov.in	manual
+IN	state	Uttar Pradesh stamps registration	igrsup.gov.in	manual
+IN	state	Haryana registration	jamabandi.nic.in	manual
+IN	state	Karnataka Kaveri stamps	kaverionline.karnataka.gov.in	manual
+IN	state	Kerala registration	keralaregistration.gov.in	manual
+IN	state	Madhya Pradesh registration	mpigr.gov.in	manual
+IN	state	Andhra Pradesh registration	registration.ap.gov.in	manual
+IN	state	Telangana registration stamps	registration.telangana.gov.in	manual
+IN	state	Delhi revenue stamp duty	revenue.delhi.gov.in	manual
+IN	state	Assam registration	revenueassam.nic.in	manual
+IN	state	Tamil Nadu registration	tnreginet.gov.in	manual
+IN	state	West Bengal e-registration	wbregistration.gov.in	manual
+IQ	national	General Commission for Taxes	tax.mof.gov.iq	manual
+IR	national	Iranian National Tax Administration	intamedia.ir	manual
+IR	national	harvested host (1 mentions)	tax.gov.ir	harvest
+IS	national	from registry	reiknivelarws.rsk.is	registry
+IS	national	Skatturinn	skatturinn.is	manual
+IT	national	Agenzia delle Entrate	agenziaentrate.gov.it	manual
+IT	national	Dipartimento Finanze	finanze.gov.it	manual
+IT	national	INPS	inps.it	manual
+IT	national	Ministero Economia e Finanze	mef.gov.it	manual
+JE	national	Revenue Jersey	gov.je	manual
+JM	national	Tax Administration Jamaica	jamaicatax.gov.jm	manual
+JM	national	harvested host (1 mentions)	jca.gov.jm	harvest
+JM	national	harvested host (1 mentions)	lipj.gov.jm	harvest
+JO	national	Income and Sales Tax Department	istd.gov.jo	manual
+JP	national	from registry	kyoukaikenpo.or.jp	registry
+JP	national	harvested host (362 mentions)	laws.e-gov.go.jp	harvest
+JP	national	Japan Pension Service	nenkin.go.jp	manual
+JP	national	National Tax Agency	nta.go.jp	manual
+KE	national	from registry	kra-paye-calculator.bolt.host	registry
+KE	national	Kenya Revenue Authority	kra.go.ke	manual
+KE	national	harvested host (1 mentions)	nita.go.ke	harvest
+KG	national	State Tax Service	salyk.kg	manual
+KH	national	General Department of Taxation	tax.gov.kh	manual
+KM	national	Direction Generale des Impots	impots.km	manual
+KN	national	Inland Revenue Department	sknird.com	manual
+KR	national	from registry	4insure.or.kr	registry
+KR	national	Hometax	hometax.go.kr	manual
+KR	national	from registry	law.go.kr	registry
+KR	national	National Pension Service	nps.or.kr	manual
+KR	national	National Tax Service	nts.go.kr	manual
+KR	national	from registry	teht.hometax.go.kr	registry
+KR	national	from registry	wetax.go.kr	registry
+KW	national	Ministry of Finance	mof.gov.kw	manual
+KY	national	Cayman Islands Government	gov.ky	manual
+KZ	national	State Revenue Committee	kgd.gov.kz	manual
+LA	national	Tax Department	tax.gov.la	manual
+LB	national	from registry	eservices.finance.gov.lb	registry
+LB	national	Ministry of Finance	finance.gov.lb	manual
+LC	national	Inland Revenue Department	ird.gov.lc	manual
+LC	national	harvested host (1 mentions)	irdstlucia.gov.lc	harvest
+LI	national	Steuerverwaltung	llv.li	manual
+LK	national	from registry	customs.gov.lk	registry
+LK	national	harvested host (2 mentions)	documents.gov.lk	harvest
+LK	national	Inland Revenue Department	ird.gov.lk	manual
+LR	national	Liberia Revenue Authority	lra.gov.lr	manual
+LS	national	Revenue Services Lesotho	rsl.org.ls	manual
+LT	national	Valstybine mokesciu inspekcija	vmi.lt	manual
+LU	national	harvested host (2 mentions)	ccss.public.lu	harvest
+LU	national	Guichet	guichet.public.lu	manual
+LU	national	Administration des contributions directes	impotsdirects.public.lu	manual
+LU	national	from registry	saturn.etat.lu	registry
+LV	national	State Revenue Service	vid.gov.lv	manual
+LY	national	harvested host (1 mentions)	tax.gov.ly	harvest
+MA	national	CNSS	cnss.ma	manual
+MA	national	harvested host (1 mentions)	sgg.gov.ma	harvest
+MA	national	Direction Generale des Impots	tax.gov.ma	manual
+MD	national	State Tax Service	sfs.md	manual
+ME	national	harvested host (1 mentions)	gov.me	harvest
+ME	national	Poreska uprava	tax.gov.me	manual
+MG	national	Direction Generale des Impots	impots.mg	manual
+MH	national	from registry	rmissa.net	registry
+MK	national	harvested host (1 mentions)	customs.gov.mk	harvest
+MK	national	harvested host (2 mentions)	ite.customs.gov.mk	harvest
+MK	national	Public Revenue Office	ujp.gov.mk	manual
+ML	national	Direction Generale des Impots	dgi.gouv.ml	manual
+MM	national	Internal Revenue Department	ird.gov.mm	manual
+MM	national	from registry	paye.ird.gov.mm	registry
+MN	national	General Department of Taxation	mta.gov.mn	manual
+MO	national	harvested host (9 mentions)	bo.dsaj.gov.mo	harvest
+MO	national	Financial Services Bureau	dsf.gov.mo	manual
+MR	national	Direction Generale des Impots	dgi.mr	manual
+MR	national	harvested host (1 mentions)	impots.gov.mr	harvest
+MT	national	Commissioner for Revenue	cfr.gov.mt	manual
+MU	national	Mauritius Revenue Authority	mra.mu	manual
+MV	national	Maldives Inland Revenue Authority	mira.gov.mv	manual
+MV	national	harvested host (1 mentions)	pension.gov.mv	harvest
+MW	national	Malawi Revenue Authority	mra.mw	manual
+MX	national	from registry	adodigital.imss.gob.mx	registry
+MX	national	Hacienda SHCP	gob.mx	manual
+MX	national	IMSS	imss.gob.mx	manual
+MX	national	SAT	sat.gob.mx	manual
+MX	state	SATEG Aguascalientes	aguascalientes.gob.mx	manual
+MX	state	Baja California Finanzas	bajacalifornia.gob.mx	manual
+MX	state	Chihuahua Hacienda	chihuahua.gob.mx	manual
+MX	state	Campeche Finanzas	finanzas.campeche.gob.mx	manual
+MX	state	CDMX Secretaria de Administracion y Finanzas	finanzas.cdmx.gob.mx	manual
+MX	state	Colima Finanzas	finanzas.col.gob.mx	manual
+MX	state	Durango Finanzas	finanzas.durango.gob.mx	manual
+MX	state	Edomex Finanzas	finanzas.edomex.gob.mx	manual
+MX	state	Guanajuato Finanzas	finanzas.guanajuato.gob.mx	manual
+MX	state	Hidalgo Finanzas	finanzas.hidalgo.gob.mx	manual
+MX	state	Tamaulipas Finanzas	finanzas.tamaulipas.gob.mx	manual
+MX	state	Tlaxcala Finanzas	finanzas.tlaxcala.gob.mx	manual
+MX	state	Baja California Sur Finanzas	finanzasbcs.gob.mx	manual
+MX	state	Guerrero Finanzas	finanzasguerrero.gob.mx	manual
+MX	state	Oaxaca Finanzas	finanzasoaxaca.gob.mx	manual
+MX	state	Morelos Hacienda	hacienda.morelos.gob.mx	manual
+MX	state	Sonora Hacienda	hacienda.sonora.gob.mx	manual
+MX	state	Chiapas Hacienda	haciendachiapas.gob.mx	manual
+MX	state	Puebla Finanzas	ingresos.puebla.gob.mx	manual
+MX	state	Nuevo Leon Finanzas	nl.gob.mx	manual
+MX	state	Queretaro Planeacion y Finanzas	queretaro.gob.mx	manual
+MX	state	Michoacan Finanzas	secfin.michoacan.gob.mx	manual
+MX	state	Nayarit Finanzas	sefin.nayarit.gob.mx	manual
+MX	state	Sinaloa Administracion y Finanzas	sefin.sinaloa.gob.mx	manual
+MX	state	Zacatecas Finanzas	sefin.zacatecas.gob.mx	manual
+MX	state	Quintana Roo SEFIPLAN	sefiplan.qroo.gob.mx	manual
+MX	state	Veracruz SEFIPLAN	sefiplan.veracruz.gob.mx	manual
+MX	state	Jalisco Finanzas	sepaf.jalisco.gob.mx	manual
+MX	state	Coahuila Finanzas	sfpcoahuila.gob.mx	manual
+MX	state	San Luis Potosi Finanzas	slp.gob.mx	manual
+MX	state	Tabasco Finanzas	tabasco.gob.mx	manual
+MX	state	Yucatan SAFET	yucatan.gob.mx	manual
+MY	national	from registry	calcpcbplus.hasil.gov.my	registry
+MY	national	Inland Revenue Board	hasil.gov.my	manual
+MY	national	EPF	kwsp.gov.my	manual
+MY	national	harvested host (33 mentions)	lom.agc.gov.my	harvest
+MZ	national	Autoridade Tributaria	at.gov.mz	manual
+NA	national	Namibia Revenue Agency	namra.org.na	manual
+NC	national	DRFiP Nouvelle-Caledonie	dgfip.nc	manual
+NE	national	Direction Generale des Impots	impots.gouv.ne	manual
+NG	national	Federal Inland Revenue Service	firs.gov.ng	manual
+NG	national	from registry	fiscalreforms.ng	registry
+NG	national	Nigeria Revenue Service	nrs.gov.ng	manual
+NI	national	DGI	dgi.gob.ni	manual
+NL	national	Belastingdienst	belastingdienst.nl	manual
+NL	national	from registry	download.belastingdienst.nl	registry
+NL	national	Rijksoverheid	rijksoverheid.nl	manual
+NL	national	SVB	svb.nl	manual
+NO	national	NAV	nav.no	manual
+NO	national	Skatteetaten	skatteetaten.no	manual
+NP	national	harvested host (3 mentions)	giwmscdnone.gov.np	harvest
+NP	national	Inland Revenue Department	ird.gov.np	manual
+NR	national	from registry	naurufinance.info	registry
+NZ	national	Inland Revenue	ird.govt.nz	manual
+NZ	national	harvested host (3 mentions)	legislation.govt.nz	harvest
+NZ	national	from registry	taxpolicy.ird.govt.nz	registry
+NZ	national	Work and Income	workandincome.govt.nz	manual
+OM	national	Oman Tax Authority	taxoman.gov.om	manual
+OM	national	from registry	tms.taxoman.gov.om	registry
+PA	national	DGI	dgi.mef.gob.pa	manual
+PE	national	from registry	orientacion.sunat.gob.pe	registry
+PE	national	SUNAT	sunat.gob.pe	manual
+PF	national	Direction des Impots Polynesie	impot-polynesie.gov.pf	manual
+PG	national	Internal Revenue Commission	irc.gov.pg	manual
+PH	national	Bureau of Internal Revenue	bir.gov.ph	manual
+PH	national	harvested host (1 mentions)	lto.gov.ph	harvest
+PH	national	harvested host (1 mentions)	pagibigfund.gov.ph	harvest
+PH	national	SSS	sss.gov.ph	manual
+PH	national	from registry	web-services.bir.gov.ph	registry
+PK	national	Federal Board of Revenue	fbr.gov.pk	manual
+PL	national	gov.pl	gov.pl	manual
+PL	national	Krajowa Administracja Skarbowa	podatki.gov.pl	manual
+PL	national	ZUS	zus.pl	manual
+PR	national	Hacienda Puerto Rico	hacienda.pr.gov	manual
+PT	national	from registry	info.portaldasfinancas.gov.pt	registry
+PT	national	Autoridade Tributaria	portaldasfinancas.gov.pt	manual
+PT	national	Seguranca Social	seg-social.pt	manual
+PW	national	from registry	palaugov.pw	registry
+PY	national	DNIT	dnit.gov.py	manual
+QA	national	General Tax Authority	gta.gov.qa	manual
+RO	national	ANAF	anaf.ro	manual
+RO	national	from registry	static.anaf.ro	registry
+RS	national	Poreska uprava	purs.gov.rs	manual
+RU	national	harvested host (1 mentions)	customs.gov.ru	harvest
+RU	national	FNS	nalog.gov.ru	manual
+RU	national	Pension Fund	sfr.gov.ru	manual
+RW	national	harvested host (16 mentions)	apis.amategeko.gov.rw	harvest
+RW	national	Rwanda Revenue Authority	rra.gov.rw	manual
+SA	national	GOSI	gosi.gov.sa	manual
+SA	national	harvested host (6 mentions)	laws.boe.gov.sa	harvest
+SA	national	from registry	zakaty.zatca.gov.sa	registry
+SA	national	ZATCA	zatca.gov.sa	manual
+SB	national	Inland Revenue Division	ird.gov.sb	manual
+SC	national	Seychelles Revenue Commission	src.gov.sc	manual
+SD	national	Sudan Taxation Chamber	stc.gov.sd	manual
+SD	national	from registry	tax.gov.sd	registry
+SE	national	Forsakringskassan	forsakringskassan.se	manual
+SE	national	Pensionsmyndigheten	pensionsmyndigheten.se	manual
+SE	national	harvested host (2 mentions)	rkrattsbaser.gov.se	harvest
+SE	national	from registry	skatteverket.entryscape.net	registry
+SE	national	Skatteverket	skatteverket.se	manual
+SG	national	CPF Board	cpf.gov.sg	manual
+SG	national	IRAS	iras.gov.sg	manual
+SG	national	harvested host (15 mentions)	sso.agc.gov.sg	harvest
+SI	national	FURS	fu.gov.si	manual
+SK	national	Financna sprava	financnasprava.sk	manual
+SK	national	Socialna poistovna	socpoist.sk	manual
+SK	national	from registry	vszp.sk	registry
+SL	national	National Revenue Authority	nra.gov.sl	manual
+SM	national	from registry	gov.sm	registry
+SN	national	harvested host (2 mentions)	apimfb.finances.gouv.sn	harvest
+SN	national	Direction Generale des Impots et Domaines	dgid.sn	manual
+SO	national	from registry	mof.gov.so	registry
+SR	national	Belastingdienst Suriname	belastingdienst.sr	manual
+SS	national	harvested host (1 mentions)	mofp.gov.ss	harvest
+SS	national	harvested host (1 mentions)	nra.gov.ss	harvest
+SS	national	South Sudan Revenue Authority	ssra.gov.ss	manual
+SV	national	Ministerio de Hacienda	mh.gob.sv	manual
+SZ	national	Eswatini Revenue Authority	sra.org.sz	manual
+TD	national	Ministere des Finances (DGI e-tax)	finances.gouv.td	websearch
+TG	national	Office Togolais des Recettes	otr.tg	manual
+TH	national	Revenue Department	rd.go.th	manual
+TJ	national	Tax Committee	andoz.tj	manual
+TL	national	from registry	attl.gov.tl	registry
+TL	national	harvested host (6 mentions)	mj.gov.tl	harvest
+TM	national	from registry	customs.gov.tm	registry
+TM	national	harvested host (7 mentions)	mejlis.gov.tm	harvest
+TN	national	harvested host (1 mentions)	finances.gov.tn	harvest
+TN	national	Direction Generale des Impots	impots.finances.gov.tn	manual
+TO	national	harvested host (2 mentions)	ago.gov.to	harvest
+TO	national	Ministry of Revenue	revenue.gov.to	manual
+TR	national	from registry	cdn.gib.gov.tr	registry
+TR	national	from registry	dijital.gib.gov.tr	registry
+TR	national	Gelir Idaresi Baskanligi	gib.gov.tr	manual
+TR	national	SGK	sgk.gov.tr	manual
+TT	national	Board of Inland Revenue	ird.gov.tt	manual
+TT	national	harvested host (2 mentions)	laws.gov.tt	harvest
+TW	national	from registry	bli.gov.tw	registry
+TW	national	from registry	etax.nat.gov.tw	registry
+TW	national	harvested host (3 mentions)	law.moj.gov.tw	harvest
+TW	national	Ministry of Finance	mof.gov.tw	manual
+TW	national	National Taxation Bureau	ntbna.gov.tw	manual
+TW	national	from registry	services.arpa.tpctax.dof.gov.taipei	registry
+TZ	national	Tanzania Revenue Authority	tra.go.tz	manual
+TZ	national	harvested host (2 mentions)	wcf.go.tz	harvest
+UA	national	State Tax Service	tax.gov.ua	manual
+UG	national	Uganda Revenue Authority	ura.go.ug	manual
+UK	national	from registry	services.wra.gov.wales	registry
+UK	national	from registry	tax.service.gov.uk	registry
+US	city	NYC Department of Finance	nyc.gov	manual
+US	national	CFPB	consumerfinance.gov	manual
+US	national	Dept of Labor	dol.gov	manual
+US	national	from registry	finance.lacity.gov	registry
+US	national	harvested host (1 mentions)	gov.idaho.gov	harvest
+US	national	harvested host (2 mentions)	incometax.utah.gov	harvest
+US	national	from registry	individual.tax.virginia.gov	registry
+US	national	from registry	interactive2.marylandtaxes.gov	registry
+US	national	Internal Revenue Service	irs.gov	manual
+US	national	harvested host (1 mentions)	mytax.mo.gov	harvest
+US	national	from registry	pa.gov	registry
+US	national	harvested host (7 mentions)	revenue.mt.gov	harvest
+US	national	from registry	revenuefiles.delaware.gov	registry
+US	national	harvested host (3 mentions)	revenuefiles.mt.gov	harvest
+US	national	harvested host (1 mentions)	sdgis.sd.gov	harvest
+US	national	Social Security Administration	ssa.gov	manual
+US	national	harvested host (2 mentions)	tax-mapper.iowa.gov	harvest
+US	national	Dept of Treasury	treasury.gov	manual
+US	national	from registry	web.culvercity.gov	registry
+US	national	from registry	ww2.revenue.wi.gov	registry
+US	state	AZ Department of Revenue	azdor.gov	manual
+US	state	CA Dept of Tax and Fee Administration	cdtfa.ca.gov	manual
+US	state	TX Comptroller	comptroller.texas.gov	manual
+US	state	AR Department of Finance and Administration	dfa.arkansas.gov	manual
+US	state	GA Department of Revenue	dor.georgia.gov	manual
+US	state	MO Department of Revenue	dor.mo.gov	manual
+US	state	MS Department of Revenue	dor.ms.gov	manual
+US	state	SC Department of Revenue	dor.sc.gov	manual
+US	state	SD Department of Revenue	dor.sd.gov	manual
+US	state	WA Department of Revenue	dor.wa.gov	manual
+US	state	CA Employment Development Department	edd.ca.gov	manual
+US	state	FL Department of Revenue	floridarevenue.com	manual
+US	state	CA Franchise Tax Board	ftb.ca.gov	manual
+US	state	IN Department of Revenue	in.gov	manual
+US	state	KS Department of Revenue	ksrevenue.gov	manual
+US	state	ME Revenue Services	maine.gov	manual
+US	state	MD Comptroller	marylandtaxes.gov	manual
+US	state	MA Department of Revenue	mass.gov	manual
+US	state	MI Department of Treasury	michigan.gov	manual
+US	state	MT Department of Revenue	mtrevenue.gov	manual
+US	state	NC Department of Revenue	ncdor.gov	manual
+US	state	NJ Division of Taxation	nj.gov	manual
+US	state	OK Tax Commission	oklahoma.gov	manual
+US	state	OR Department of Revenue	oregon.gov	manual
+US	state	DC Office of Tax and Revenue	otr.cfo.dc.gov	manual
+US	state	CT Department of Revenue Services	portal.ct.gov	manual
+US	state	AL Department of Revenue	revenue.alabama.gov	manual
+US	state	DE Division of Revenue	revenue.delaware.gov	manual
+US	state	IA Department of Revenue	revenue.iowa.gov	manual
+US	state	KY Department of Revenue	revenue.ky.gov	manual
+US	state	LA Department of Revenue	revenue.louisiana.gov	manual
+US	state	NE Department of Revenue	revenue.nebraska.gov	manual
+US	state	NH Department of Revenue Administration	revenue.nh.gov	manual
+US	state	PA Department of Revenue	revenue.pa.gov	manual
+US	state	MN Department of Revenue	revenue.state.mn.us	manual
+US	state	WI Department of Revenue	revenue.wi.gov	manual
+US	state	WY Department of Revenue	revenue.wyo.gov	manual
+US	state	AK Department of Revenue	tax.alaska.gov	manual
+US	state	CO Department of Revenue	tax.colorado.gov	manual
+US	state	HI Department of Taxation	tax.hawaii.gov	manual
+US	state	ID State Tax Commission	tax.idaho.gov	manual
+US	state	IL Department of Revenue	tax.illinois.gov	manual
+US	state	ND Office of State Tax Commissioner	tax.nd.gov	manual
+US	state	NM Taxation and Revenue Department	tax.newmexico.gov	manual
+US	state	NV Department of Taxation	tax.nv.gov	manual
+US	state	NY Department of Taxation and Finance	tax.ny.gov	manual
+US	state	OH Department of Taxation	tax.ohio.gov	manual
+US	state	RI Division of Taxation	tax.ri.gov	manual
+US	state	UT State Tax Commission	tax.utah.gov	manual
+US	state	VT Department of Taxes	tax.vermont.gov	manual
+US	state	VA Department of Taxation	tax.virginia.gov	manual
+US	state	WV State Tax Department	tax.wv.gov	manual
+US	state	TN Department of Revenue	tn.gov	manual
+UY	national	BPS	bps.gub.uy	manual
+UY	national	DGI	dgi.gub.uy	manual
+UY	national	from registry	gub.uy	registry
+UZ	national	State Tax Committee	soliq.uz	manual
+VC	national	Inland Revenue Department	ird.gov.vc	manual
+VE	national	SENIAT	seniat.gob.ve	manual
+VG	national	Inland Revenue Dept BVI	bvi.gov.vg	manual
+VN	national	General Department of Taxation	gdt.gov.vn	manual
+VU	national	Dept of Customs and Inland Revenue	customsinlandrevenue.gov.vu	manual
+VU	national	from registry	vanuatucustoms.gov.vu	registry
+VU	national	from registry	vnpf.com.vu	registry
+WS	national	Ministry for Revenue	revenue.gov.ws	manual
+XK	national	Tax Administration of Kosovo	atk-ks.org	manual
+ZA	national	harvested host (2 mentions)	gov.za	harvest
+ZA	national	Dept of Employment and Labour	labour.gov.za	manual
+ZA	national	SARS	sars.gov.za	manual
+ZM	national	harvested host (14 mentions)	parliament.gov.zm	harvest
+ZM	national	Zambia Revenue Authority	zra.org.zm	manual
+ZW	national	ZIMRA	zimra.co.zw	manual

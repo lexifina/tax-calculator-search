@@ -1,0 +1,36 @@
+rank	share	id	country	tax	tax_year	url	why_refused
+3	0.0045	GB_ukinheritanc	GB	inheritance tax	unknown	https://www.gov.uk/inheritance-tax-reduced-rate-calculator	not machine-readable
+6	0.0034	MX_datacalculo	MX	motor vehicle tax	unknown	http://data.finanzas.cdmx.gob.mx/formato_lc/lc_new/tenencia/calculo/	Endpoint returns 301 redirect loop and HTTP 404 Not Found
+9	0.0025	TR_dijitalmtvhesapla	TR	motor vehicle tax	unknown	https://dijital.gib.gov.tr/hesaplamalar/MTVHesaplama	rate limit: Servis Istek Limiti Asildi Lutfen Daha Sonra Deneyiniz
+12	0.0017	US_irs_1c16_2026	US	income tax (EITC)	2026	https://www.irs.gov/pub/irs-dft/p596--dft.pdf	not machine-readable
+15	0.0014	US_eservices	US	motor vehicle tax	unknown	https://eservices.drives.ga.gov/?Link=AAVT	HTTP 404 endpoint not found
+18	0.0011	AU_amunwdptcalc	AU	payroll tax	unknown	http://amun.osr.qld.gov.au/sap/osrqld/wd_pt_calc_dedu	not machine-readable
+21	0.0011	IE_flcitizensin0	IE	Income tax		https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/how-to-calculate-your-income-tax/	HTTP 404 page not found
+24	0.0010	DZ_irg	DZ	IRG simulator (income tax on salaries and property income), 	unknown	https://moussahamatic.mfdgi.gov.dz/CalculateIRGL/index.php	not machine-readable
+27	0.0008	AU_apps07monthlypay	AU	payroll tax	unknown	https://www.apps07.osr.nsw.gov.au/mars-online/pages/payrollTax/monthlyPaymentCalculator.jsf	not machine-readable
+30	0.0008	TW_flnhigovtw4	TW	National Health Insurance		https://www.nhi.gov.tw/ch/cp-1130-ba95e-2693-1.html	prep_adapter 2026-11-29: www.nhi.gov.tw is not machine-readable
+33	0.0007	IE_flgovie1	IE	PRSI (Pay Related Social Insurance)		https://www.gov.ie/en/publication/14299b-the-prsi-contribution-rates-and-user-guide-sw14/	not machine-readable
+36	0.0007	FR_simulateurindexhtm3	FR	wealth tax	2026	https://simulateur-ir-ifi.impots.gouv.fr/ifi/2026/calcul_ifi/index.htm	simulateur-ir-ifi.impots.gouv.fr is not machine-readable
+39	0.0006	ID_pph21	ID	DJP PPh 21 calculator (TER method, gross-up option)	2026	https://kalkulator.pajak.go.id/	https://kalkulator.pajak.go.id/ returns HTTP 200 Content-Length 0 empty body
+42	0.0006	MA_flportailtax2	MA	Personal income tax (IR)		https://portail.tax.gov.ma/wps/portal/dgi/fiscalite-marocaine/bareme-ir	prep_adapter 2026-11-29: portail.tax.gov.ma is not machine-readable
+45	0.0005	KZ_portalcalculator2	KZ	personal income tax	unknown	http://portal.kgd.gov.kz:443/pages/calculators/calculator	HTTP 400 plain HTTP to HTTPS port
+48	0.0005	IL_flgovil0	IL	Income tax / payroll withholding (PAYE)		https://www.gov.il/he/service/tax-deduction-from-salary-credit-points-calculator	not machine-readable
+51	0.0005	EC_sricalculador	EC	personal income tax	unknown	https://www.sri.gob.ec/calculadora-ley-economica-familiar	not machine-readable
+54	0.0004	CL_flspensiones0	CL	Social security (pension / AFP contributions and retirement 		https://www.spensiones.cl/apps/simuladorPensiones/	not machine-readable
+57	0.0004	AU_flatogovau2	AU	PAYG withholding		https://www.ato.gov.au/rates-and-codes/tax-tables	not machine-readable
+60	0.0004	CH_sgsteuerkalk2	CH	shipping tax	unknown	https://www.sg.ch/verkehr/schifffahrt/steuern-und-gebuehren/steuerkalkulator.html	www.sg.ch is not machine-readable to sendCQForm.html
+63	0.0003	GR_flgovgr0	GR	Income tax		https://www.gov.gr/ipiresies/periousia-kai-phorologia/phorologia-politon/endeiktikos-upologismos-phorou	not machine-readable
+66	0.0003	PT_flportaldasf0	PT	IRS (Personal Income Tax / PAYE withholding)		https://www.portaldasfinancas.gov.pt/pt/apoioContribuinte/tabelasRetencao.action	redirects to www.acesso.gov.pt loginForm
+69	0.0002	KE_kra	KE	Kenya Revenue Authority (KRA) Official PAYE Calculator (PAYE		https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye	prep_adapter 2026-11-30: www.kra.go.ke answered 200
+72	0.0002	GT_flportalsatg2	GT	vehicle tax		https://portal.sat.gob.gt/portal/tablas-y-acuerdos-de-vehiculos/	not machine-readable
+75	0.0002	US_mytax04sj9cpyk3	US	personal income tax	unknown	https://mytax.mo.gov/rptp/portal/home/withholding-calculator/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQwNjAw9nA38DcICTQwCgZRfsJeZgYGnqX5BtqMiAP1utrU!/	not machine-readable
+78	0.0002	KE_krapaye	KE	personal income tax	unknown	https://www.kra.go.ke/individual/calculate-tax/calculating-tax/paye	prep_adapter 2026-11-30: www.kra.go.ke answered 404
+81	0.0001	LU_fllegiluxpub2	LU	Wage tax / payroll withholding tax (PAYE)		https://legilux.public.lu/eli/etat/leg/rgd/2024/12/20/a590/jo	not machine-readable
+84	0.0001	GT_flportalsatg3	GT	vehicle tax		https://portal.sat.gob.gt/portal/descarga/12693/	not machine-readable
+87	0.0001	AO_flquiosqueag0	AO	Imposto sobre o Rendimento do Trabalho (IRT)		https://quiosqueagt.minfin.gov.ao/simulador/irt	backend api capupa-service.minfin.gov.ao returns 300 Nao e permetido fazer esta requisicao
+90	0.0000	MT_flcfrgovmt1	MT	PAYE / Final Settlement System (FSS)		https://cfr.gov.mt/en/inlandrevenue/fss/Pages/FSS-Tax-Deduction-and-Exemption-Forms.aspx	not machine-readable
+93	0.0000	BZ_bts	BZ	personal_income_tax	undated	https://www.bts.gov.bz/	Stopped immediately
+96	0.0000	SC_srctaxcalcul	SC	personal income tax	unknown	https://src.gov.sc/tax-calculator/	prep_adapter 2026-11-30: src.gov.sc is not machine-readable
+99	0.0018	US_irs	US	Federal individual income tax — required minimum distributio	2025	https://www.irs.gov/pub/irs-pdf/p590b.pdf	not machine-readable
+102	0.0002	FI_finlex_010c	FI	personal income tax (työtulovähennys / work income tax credi	2025	https://www.finlex.fi/fi/hallituksen-esitykset/2025/98	not machine-readable
+105	0.0001	ZM_paye_calc	ZM	withholding	2025	https://www.zra.org.zm/paye-calculator/	zra.org.zm SSL CERTIFICATE_VERIFY_FAILED via net.py and listed as 2025

@@ -1,0 +1,17 @@
+rank	share	id	country	tax	tax_year	url	why_refused
+1	0.0014	KR_flhometaxgok9	KR	Property transfer (Capital gains tax on real estate transfer		https://www.hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=5104000000	
+2	0.0010	NO_flskatteetat3	NO	Vehicle tax (one-off registration tax / engangsavgift and im		https://www.skatteetaten.no/person/avgifter/bil/importere/regn-ut/	not machine-readable
+3	0.0005	ZA_sars_f9c1	ZA	SARS 2027 Monthly Tax Deduction Tables	2027	https://www.sars.gov.za/wp-content/uploads/Docs/PAYE/Tables/tables2026/PAYE-GEN-01-G01-A03-Monthly-Tax-Deduction-Tables-2027-External-Annexure.pdf	not machine-readable
+4	0.0005	GR_flgovgr2	GR	Vehicle transfer tax / fee		https://www.gov.gr/ipiresies/polites-kai-kathemerinoteta/metakineseis/upologismos-telon-gia-metabibase-epibatikou-e-dikuklou-ikh	www.gov.gr is not machine-readable
+5	0.0005	NO_flskatteetat4	NO	Vehicle tax (engangsavgift for vehicle rebuild / modificatio		https://www.skatteetaten.no/person/avgifter/bil/bygge-om/regn-ut/	not machine-readable
+6	0.0004	TW_flnettaxnatg6	TW	Stamp Duty		https://net.tax.nat.gov.tw/PLRX/Lrx/stamp1.html	not machine-readable
+7	0.0004	SG_mytaxdefaultas3	SG	withholding tax	unknown	https://mytax.iras.gov.sg/ESVWeb/default.aspx?target=MS45TaxTreatyCalculator	not machine-readable
+8	0.0004	FI_avoinomave	FI	excise tax	unknown	https://avoinomavero.vero.fi/?Language=FIN&Link=AlcTaxCalculator	avoinomavero.vero.fi AlcTaxCalculator cookie/JS-gated
+9	0.0004	US_revenuelegenddru	US	healthcare provider tax	unknown	https://www.revenue.state.mn.us/legend-drug-exemption-calculator	
+10	0.0004	SG_irasinteractiv	SG	property tax	unknown	https://www.iras.gov.sg/taxes/property-tax/other-services/interactive-property-tax-calculators	IRAS guide linking to mytax.iras.gov.sg
+11	0.0003	ZA_sarstabcalc01	ZA	capital gains tax	unknown	https://www.sars.gov.za/tabcalc-01-time-apportionment-basis-calculator-external-form/	not machine-readable
+12	0.0003	ZA_sarsdividends	ZA	withholding tax	unknown	https://www.sars.gov.za/dividends-tax-tables-summary-of-dta-rates-africa/	not machine-readable
+13	0.0002	KE_kravatcalcul	KE	VAT	unknown	https://www.kra.go.ke/individual/calculate-tax/calculating-tax/vat-calculator	not machine-readable
+14	0.0002	ZA_sarstabcalc02	ZA	capital gains tax	unknown	https://www.sars.gov.za/tabcalc-02-time-apportionment-basis-calculator-pbos-and-recreational-clubs-external-form/	not machine-readable
+15	0.0002	ZA_sarstimeappor	ZA	capital gains tax	unknown	https://www.sars.gov.za/types-of-tax/capital-gains-tax/time-apportionment-base-cost-calculators/	not machine-readable
+16	0.0002	FI_avoinomave6	FI	personal income tax	unknown	https://avoinomavero.vero.fi/?Language=FIN&Link=ForeignTaxCalculator	avoinomavero.vero.fi ForeignTaxCalculator cookie/JS-gated
