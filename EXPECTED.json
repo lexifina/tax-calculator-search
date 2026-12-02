@@ -1,0 +1,253 @@
+{
+ "registry": {
+  "rows": 2014,
+  "country_codes": 155,
+  "distinct_urls": 1624,
+  "rows_by_adapter_status": {
+   "ready": 793,
+   "manual": 473,
+   "model_gap": 361,
+   "not_calculator": 303,
+   "todo": 49,
+   "refused": 22,
+   "login": 13
+  }
+ },
+ "patterns": {
+  "patterns": 2418,
+  "adapters_with_a_pattern": 496,
+  "differing_cases_in_patterns": 24325,
+  "by_latest_verdict": {
+   "withdrawn": 1787,
+   "model_error": 304,
+   "held": 211,
+   "not_verified": 71,
+   "confirmed": 45
+  },
+  "judged": 2207,
+  "held_not_judged": 211
+ },
+ "mistakes": {
+  "open_distinct": 671,
+  "open_calculators": 336,
+  "open_countries": 102,
+  "by_rung": {
+   "confirmed": {
+    "mistakes": 114,
+    "calculators": 97,
+    "countries": 44
+   },
+   "audited by a senior": {
+    "mistakes": 49,
+    "calculators": 47,
+    "countries": 32
+   },
+   "second-checked": {
+    "mistakes": 93,
+    "calculators": 70,
+    "countries": 31
+   },
+   "raw": {
+    "mistakes": 415,
+    "calculators": 134,
+    "countries": 53
+   }
+  },
+  "not_counted": {
+   "duplicates": 66,
+   "withdrawn": 2058,
+   "merged_into_another_open_record": 2
+  },
+  "all_registry_records": 2797,
+  "by_source": {
+   "confirmed": {
+    "pattern_pipeline": 0,
+    "earlier_per_record_reviews": 114
+   },
+   "audited by a senior": {
+    "pattern_pipeline": 0,
+    "earlier_per_record_reviews": 49
+   },
+   "second-checked": {
+    "pattern_pipeline": 64,
+    "earlier_per_record_reviews": 29
+   },
+   "raw": {
+    "pattern_pipeline": 368,
+    "earlier_per_record_reviews": 47
+   }
+  },
+  "found_unchecked_by_kind": {
+   "calculator_wrong": 55,
+   "not_settled": 92,
+   "model_error": 268
+  },
+  "calculator_wrong_patterns": {
+   "patterns": 45,
+   "calculators": 21,
+   "now_in_registry_as": {
+    "second-checked": 41,
+    "raw": 1,
+    "withdrawn": 1,
+    "duplicate": 2
+   }
+  },
+  "by_severity [open, confirmed, second-checked or senior-audited, found]": {
+   "minor (under 1 %)": [
+    56,
+    3,
+    7,
+    46
+   ],
+   "size not recorded": [
+    229,
+    85,
+    89,
+    55
+   ],
+   "major (10 % or more of the figure)": [
+    246,
+    22,
+    24,
+    200
+   ],
+   "moderate (1-10 %)": [
+    140,
+    4,
+    22,
+    114
+   ]
+  },
+  "by_type_of_tax [open, confirmed, second-checked or senior-audited, found]": {
+   "income tax and pay withholding": [
+    372,
+    50,
+    52,
+    270
+   ],
+   "social contributions": [
+    55,
+    13,
+    12,
+    30
+   ],
+   "other or not stated": [
+    155,
+    33,
+    71,
+    51
+   ],
+   "vehicle tax": [
+    41,
+    3,
+    1,
+    37
+   ],
+   "property, transfer and stamp duty": [
+    33,
+    7,
+    4,
+    22
+   ],
+   "VAT and sales tax": [
+    9,
+    7,
+    1,
+    1
+   ],
+   "inheritance and gift tax": [
+    5,
+    1,
+    0,
+    4
+   ],
+   "company tax": [
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  "confirmed_with_a_quotation": 114
+ },
+ "value_covered": {
+  "distinct_adaptable_calculators_with_a_ready_adapter": 759,
+  "share_of_value_with_a_ready_adapter": 0.939,
+  "frozen_bundle": {
+   "working": 0.668,
+   "broken": 0.025,
+   "suspect": 0.239
+  },
+  "frozen_bundle_adapters": {
+   "working": 375,
+   "suspect": 332,
+   "broken": 49
+  },
+  "kept_builds": {
+   "working": 0.74,
+   "broken": 0.023,
+   "suspect": 0.17,
+   "not_reswept": 0.003
+  },
+  "kept_counts": {
+   "kept_swept": 734,
+   "not_reswept": 22,
+   "newly_working": 50,
+   "regressions": 2,
+   "kept_only": 0
+  }
+ },
+ "test_cases": {
+  "cases_compared": 40178,
+  "cases_differing": 21135,
+  "adapters_matching_in_every_case": 283,
+  "adapters_swept": 756,
+  "sweep_files_frozen_bundle": 786,
+  "sweep_files_kept_builds": 765
+ },
+ "verifier": {
+  "recheck_lines": 169,
+  "lines_passed": 149,
+  "distinct_mistakes": 126,
+  "distinct_mistakes_passed": 119
+ },
+ "statute_spot_checks": {
+  "calculators_checked": 243,
+  "agree": 151,
+  "calculator_wrong": 20,
+  "adapter_wrong": 5,
+  "unclear": 67,
+  "share_of_value_agree_or_wrong": 0.112
+ },
+ "worked_examples": {
+  "examples": 55,
+  "countries": 17,
+  "calculators_compared": 29,
+  "calculators_agree_on_every_example": 26,
+  "calculators_differ": 3,
+  "examples_model_priced": 55,
+  "examples_model_differs": 25
+ },
+ "statutes": {
+  "official_urls": 465,
+  "with_a_held_copy_and_sha256": 385,
+  "texts_in_repo": 369,
+  "countries": 104
+ },
+ "model_builds_used_by_sweeps": {
+  "diffs: XB4-d14e319b7e90": 87,
+  "diffs: XB7-46698e150af8": 699,
+  "diffs_kept: KEPT": 764,
+  "diffs_kept: XB4-d14e319b7e90": 1
+ },
+ "integrity": {
+  "statute_texts_matching_their_sha256": 369,
+  "raw_cache_archives_matching_their_sha256": 147,
+  "cached_calculator_responses_in_archives": 45576,
+  "bad": []
+ },
+ "evidence_references": {
+  "verdict_line_references_of_open_mistakes": 1363,
+  "not_resolving_in_this_repo": 1
+ }
+}
