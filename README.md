@@ -35,7 +35,7 @@ Each figure is recomputed from this repository by `python check.py` and compared
 | Found, no independent check yet | 52 | in 46 calculators, 19 countries |
 | Not counted as open | 268 + 81 | 268 differences a reviewer put down to the Lean model, 81 a reviewer could not settle |
 | Withdrawn / duplicates | 2,061 / 66 | not counted above |
-| Calculator value under a working check | 74 % | share of value, current model builds (67 % on the frozen bundle; 94 % has a ready adapter) |
+| Calculator value under a working check | 75 % | share of value, current model builds (68 % on the frozen bundle; 95 % has a ready adapter) |
 
 The registry rows by status: ready 797, not a calculator 698, model does not price the tax 445, not machine-readable 34, needs a login 14, cannot be run by script 14, only an edition before 2026 is published 14, adapter to write 1.
 
@@ -104,8 +104,10 @@ The registry rows by status: ready 797, not a calculator 698, model does not pri
 - 465 statute URLs are indexed; 385 have a held copy with a hash and 369 texts are included. Older reviews
   recorded their statute source inside the quotation only, so they have no index row. Where a note or adapter names
   a file with no URL, the copy is not in this repository and the official URL is the source.
-- Country codes: the United Kingdom was recorded as `UK` on 25 registry rows and `GB` on 6, and ids start with either.
-  Counts treat both as one country. The registry column is left as recorded, because the value method ranks calculators
-  within a country code and merging the two would move the value shares by about one point.
+- Country codes: the United Kingdom is `UK` in the registry's country column. Six rows first recorded as `GB` were merged into it, so its calculators are ranked as one country in the value method. Ids keep the prefix they were given (`GB_` or `UK_`), and some finding records still say `GB`; counts treat both as one country.
 - The 698 not-a-calculator rows stay in the registry so that a page is not looked at twice. The value method leaves out
   the 546 of them that were triaged when it was set; the others are still inside the value total.
+
+## Licence
+
+CC0 1.0 Universal (public domain dedication); see `LICENSE`.

@@ -984,12 +984,6 @@ FR_simulateurindexhtm3	FR	Impôt sur la fortune immobilière (IFI)	2026	https://
 FR_urssaf	FR	URSSAF mon-entreprise: salaire brut, net, cotisations, PAS	2026	https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net	json-api	ready	2026-11-30
 FR_urssafae	FR	URSSAF mon-entreprise: auto-entrepreneur contributions and income tax	2026	https://mon-entreprise.urssaf.fr/simulateurs/auto-entrepreneur	js-app	ready	2026-11-30
 FR_urssafind	FR	URSSAF mon-entreprise: independant (TNS) contributions	2026	https://mon-entreprise.urssaf.fr/simulateurs/ind%C3%A9pendant	json-api	ready	2026-11-30
-GB_hmrcest	GB	HMRC Estimate your Income Tax and National Insurance for the current year	2026-27	https://www.gov.uk/estimate-income-tax	html-form	not_calculator	
-GB_revenuetransition	GB	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt6001-leases/lbtt6030-lease-worked-examples/transitional-lease-variation-extend-term	table	model_gap	
-GB_revenuetransition2	GB	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt6001-leases/lbtt6030-lease-worked-examples/transitional-lease-variation-increase-rent-term	table	model_gap	
-GB_revenuetransition3	GB	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt6001-leases/lbtt6030-lease-worked-examples/transitional-lease-variation-increase-rent-term-0	table	model_gap	
-GB_revenueworkedexa	GB	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/worked-examples-lbtt	table	not_calculator	
-GB_waleswelshrate	GB	personal income tax	2027	https://gov.wales/welsh-rates-of-income-tax-ready-reckoner-2027-to-2028	table	not_calculator	
 GE_rs	GE	Vehicle customs clearance (excise tax Aqcizi and import duty Sabgad, rs.ge)	2026	https://www.rs.ge/CarClearance?cat=2&tab=1	html-form	ready	2026-12-01
 GE_rseservicest	GE	customs duties	unknown	https://rs.ge/EservicesTaxCalculator?cat=1&tab=1	form	model_gap	
 GG_2026impac	GG	personal income tax	2026	https://2026-impact-calc-updates.gov.gg/	js-app	ready	2026-11-30
@@ -1740,16 +1734,22 @@ GB_flgovuk8	UK	vehicle excise duty (cars)	2026-27 (rates from 1 April 2026)	http
 GB_flgovuk9	UK	VAT	2025-26 (rates unchanged since 2011)	https://www.gov.uk/vat-rates	table	ready	2026-11-30
 GB_fltaxservice5	UK	HMRC Stamp Duty Land Tax (SDLT) calculator	2025 to 2026	https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/	html-form	ready	2026-11-30
 GB_hmrcdir	UK	HMRC director National Insurance calculator (Class 1 Primary & Secondary)	2026-27	https://www.gov.uk/guidance/work-out-directors-national-insurance-contributions	html-form	ready	2026-11-29
+GB_hmrcest	UK	HMRC Estimate your Income Tax and National Insurance for the current year	2026-27	https://www.gov.uk/estimate-income-tax	html-form	not_calculator	
 GB_hmrcni	UK	HMRC employee National Insurance calculator	2026 to 2027	https://www.tax.service.gov.uk/guidance/work-out-employer-employee-national-insurance-contributions	html-form	ready	2026-11-30
 GB_revenuefirsttime	UK	Land and Buildings Transaction Tax (Scotland) - Residential and First-Time Buyer Relief	2025-26	https://www.legislation.gov.uk/ssi/2018/221/made	table	ready	2026-11-30
 GB_revenuelbttlease	UK	Revenue Scotland LBTT (Lease Transactions)	2026-2027	https://revenue.scot/calculate-tax/calculate-lease-transactions	html-form	ready	2026-12-02
 GB_revenuelbttprope	UK	Revenue Scotland Land and Buildings Transaction Tax (LBTT)	2025-2026	https://revenue.scot/calculate-tax/calculate-property-transactions	html-form	ready	2026-11-30
+GB_revenuetransition	UK	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt6001-leases/lbtt6030-lease-worked-examples/transitional-lease-variation-extend-term	table	model_gap	
+GB_revenuetransition2	UK	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt6001-leases/lbtt6030-lease-worked-examples/transitional-lease-variation-increase-rent-term	table	model_gap	
+GB_revenuetransition3	UK	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt6001-leases/lbtt6030-lease-worked-examples/transitional-lease-variation-increase-rent-term-0	table	model_gap	
+GB_revenueworkedexa	UK	property transfer tax	unknown	https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/worked-examples-lbtt	table	not_calculator	
 GB_ukchildbene	UK	UK High Income Child Benefit Charge (HICBC) calculator	2026-27	https://www.gov.uk/child-benefit-tax-calculator	html-form	ready	2026-11-30
 GB_ukinheritanc	UK	Inheritance Tax (standard 40 % and Sch. 1A 36 % charity reduced rate)	2026-27	https://www.gov.uk/inheritance-tax-reduced-rate-calculator	table	ready	2026-12-02
 GB_ukothervehi	UK	vehicle excise duty (other vehicles)	2026-27 (rates from 1 April 2026)	https://www.gov.uk/vehicle-tax-rate-tables/other-vehicle-tax-rates	table	ready	2026-11-30
 GB_ukprint	UK	vehicle excise duty (cars)	2026-27 (rates from 1 April 2026)	https://www.gov.uk/vehicle-tax-rate-tables/print	table	ready	2026-11-30
 GB_ukratesfor	UK	vehicle excise duty (motorhomes)	2026-27 (rates from 1 April 2026)	https://www.gov.uk/vehicle-tax-rate-tables/rates-for-motorhomes	table	ready	2026-11-30
 GB_ukselfasses	UK	HMRC Estimate your Self Assessment tax bill (Income Tax)	2025/26	https://www.gov.uk/self-assessment-tax-calculator	html-form	ready	2026-11-29
+GB_waleswelshrate	UK	personal income tax	2027	https://gov.wales/welsh-rates-of-income-tax-ready-reckoner-2027-to-2028	table	not_calculator	
 UK_965e7	UK	Wales Land Transaction Tax (LTT) Multiple Dwellings Relief (			html-form	not_calculator	
 UK_a4815	UK	vehicle excise duty (other vehicles)			html-form	not_calculator	
 UK_f00b7	UK	HMRC VAT rates on different goods and services: Power table			html-form	not_calculator	

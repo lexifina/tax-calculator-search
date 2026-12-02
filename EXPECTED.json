@@ -180,11 +180,11 @@
  },
  "value_covered": {
   "distinct_adaptable_calculators_with_a_ready_adapter": 763,
-  "share_of_value_with_a_ready_adapter": 0.94,
+  "share_of_value_with_a_ready_adapter": 0.951,
   "frozen_bundle": {
-   "working": 0.668,
-   "broken": 0.025,
-   "suspect": 0.24
+   "working": 0.676,
+   "broken": 0.026,
+   "suspect": 0.242
   },
   "frozen_bundle_adapters": {
    "working": 375,
@@ -192,9 +192,9 @@
    "broken": 49
   },
   "kept_builds": {
-   "working": 0.738,
+   "working": 0.747,
    "broken": 0.023,
-   "suspect": 0.172,
+   "suspect": 0.174,
    "not_reswept": 0.003
   },
   "kept_counts": {

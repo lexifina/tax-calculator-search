@@ -25,8 +25,8 @@ with `EXPECTED.json`; exit code 0 and `OK` mean every figure matches.
 | 10 | senior-audited / second-checked / found | 49 / 104 / 52 | `findings/senior_audited.jsonl`, `second_checked.jsonl`, `found_unchecked.jsonl` |
 | 11 | not counted as open: put down to the model / not settled | 268 / 81 | `findings/model_errors.jsonl`, `findings/unsettled.jsonl` |
 | 12 | withdrawn / duplicates / all records | 2,061 / 66 / 2,797 | `findings/withdrawn.tsv`, `duplicates_of_open.tsv` |
-| 13 | share of value with a ready adapter | 0.94 | `registry/`, `tools/priority.py` |
-| 14 | value under a working check: frozen bundle / kept builds | 0.668 / 0.738 | `data/diffs`, `data/diffs_kept`, `data/adapters_on_repair_list.tsv` |
+| 13 | share of value with a ready adapter | 0.951 | `registry/`, `tools/priority.py` |
+| 14 | value under a working check: frozen bundle / kept builds | 0.676 / 0.747 | `data/diffs`, `data/diffs_kept`, `data/adapters_on_repair_list.tsv` |
 | 15 | verifier: re-check lines passed / distinct mistakes passed | 149 of 169 / 119 of 126 | `findings/verifier.jsonl` |
 | 16 | statute spot checks: calculators / agree / wrong / adapter wrong / unclear | 243 / 151 / 20 / 5 / 67 | `data/statute_spot_checks.tsv` |
 | 17 | worked examples / countries / calculators agree / differ | 55 / 17 / 26 / 3 | `data/worked_examples.tsv` |
