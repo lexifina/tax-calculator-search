@@ -6,6 +6,18 @@ a calculator mistake.
 
 Snapshot: 2 December 2026, evening. Models: [lean-tax-models](https://github.com/lexifina/lean-tax-models).
 
+## Related repositories
+
+Three repositories share one set of formal tax models and one source of law.
+
+| Repository | What it holds | How it relates to this one |
+|---|---|---|
+| [lean-tax-models](https://github.com/lexifina/lean-tax-models) | Lean 4 models of 202 tax systems and their shared kernel | the model side of every comparison here; `versions/` names the model commit behind each sweep |
+| **tax-calculator-search** (this repository) | official tax calculators run against those models, and the calculator mistakes found | |
+| [tax-code-search](https://github.com/lexifina/tax-code-search) | drafting faults in the text of tax laws: dead references, contradictions, language versions that differ | the same statutes read for faults in the law itself rather than in the tools built on it |
+
+The statutes all three read come from [Global law](https://github.com/lexifina/global-law), the world's law in git.
+
 ## Headline results
 
 Each figure is recomputed from this repository by `python check.py` and compared with `EXPECTED.json`.
