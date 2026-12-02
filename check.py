@@ -41,7 +41,8 @@ OUT = collections.OrderedDict()
 
 # ---------------------------------------------------------------- 1 registry
 REG = tsv('registry/registry.tsv')
-OUT['registry'] = {'rows': len(REG), 'country_codes': len({r['country'] for r in REG}),
+GB = lambda c: 'GB' if c == 'UK' else c       # the United Kingdom was recorded under both codes; counted once, as GB
+OUT['registry'] = {'rows': len(REG), 'country_codes': len({GB(r['country']) for r in REG}),
                    'distinct_urls': len({norm_url(r['url']) for r in REG if (r['url'] or '').strip()}),
                    'rows_by_adapter_status': dict(collections.Counter(r['adapter_status'] for r in REG).most_common())}
 
@@ -54,12 +55,34 @@ OUT['patterns'] = {'patterns': len(Q), 'adapters_with_a_pattern': len({r['id'] f
 
 # ---------------------------------------------------------------- 3 mistakes (findings/)
 RUNGS = [('confirmed', 'confirmed'), ('audited by a senior', 'senior_audited'), ('second-checked', 'second_checked'), ('raw', 'found_unchecked')]
-REC = []
+# A record on the lowest rung ('raw': one reviewer's verdict only) is an open mistake only if that verdict says the calculator is wrong.
+# The other two kinds are kept in their own files and are NOT counted as open mistakes:
+#   findings/model_errors.jsonl  the reviewer put the difference down to the Lean model, not the calculator
+#   findings/unsettled.jsonl     the reviewer could not settle it (not verified, unclear, or no verdict text)
+NOT_OPEN = [('model_error', 'model_errors'), ('not_settled', 'unsettled')]
+PIPE = re.compile(r'^CALC-([A-Z]{2})-(.+)-(P\d+)$')
+pipe = lambda d: bool(PIPE.match(str(d.get('id', ''))) or str(d.get('id', '')).startswith('CALC-'))
+
+
+def raw_kind(d):
+    if not pipe(d): return 'calculator_wrong'       # the earlier per-record reviews only recorded calculator-wrong claims
+    t = ((d.get('source_status') or [''])[-1]).lower()
+    m = re.search(r'model[_ ]error|not[_ ]verified|unclear|confirmed', t)
+    return {'model_error': 'model_error', 'model error': 'model_error', 'confirmed': 'calculator_wrong'}.get(m.group(0), 'not_settled') if m else 'not_settled'
+
+
+REC = []; SIDE = {}
 for st, fn in RUNGS:
     for d in jsonl('findings/%s.jsonl' % fn):
-        assert d['status'] == st, (fn, d['id']); REC.append(d)
+        assert d['status'] == st, (fn, d['id'])
+        if st == 'raw': assert raw_kind(d) == 'calculator_wrong', (fn, d['id'])
+        REC.append(d)
+for kind, fn in NOT_OPEN:
+    SIDE[kind] = jsonl('findings/%s.jsonl' % fn)
+    for d in SIDE[kind]: assert d['status'] == 'raw' and raw_kind(d) == kind, (fn, d['id'])
 WD = tsv('findings/withdrawn.tsv'); DUP = tsv('findings/duplicates_of_open.tsv')
 status_of = {d['id']: d['status'] for d in REC}
+status_of.update({d['id']: 'not open: ' + k.replace('_', ' ') for k, v in SIDE.items() for d in v})
 status_of.update({r['id']: 'withdrawn' for r in WD}); status_of.update({r['id']: 'duplicate' for r in DUP})
 live = [d for d in REC if not d.get('merged_into')]       # a record merged into another is the same mistake, counted once
 qmap = {(r['id'], r['pattern']): r for r in Q}
@@ -81,7 +104,7 @@ def countries(d):
     c = d.get('countries')
     if not c:
         m = re.match(r'^[A-Z0-9]+-([A-Z]{2})-', str(d.get('id', ''))); c = [m.group(1)] if m else []
-    return [str(x).split('-')[0][:2].upper() for x in (c or [])] or ['??']
+    return [GB(str(x).split('-')[0][:2].upper()) for x in (c or [])] or ['??']
 
 
 TYPES = [('income tax and pay withholding', r'income|pit\b|paye|payroll|withhold|lohnsteuer|salar|wage|irpf|ir\b|impôt sur le revenu|einkommen'),
@@ -91,9 +114,6 @@ TYPES = [('income tax and pay withholding', r'income|pit\b|paye|payroll|withhold
          ('vehicle tax', r'vehicle|motor|car\b|ipva|ved\b|kfz'),
          ('inheritance and gift tax', r'inherit|gift|estate duty|erbschaft|schenk|succession'),
          ('company tax', r'corporat|company|business income|cit\b')]
-PIPE = re.compile(r'^CALC-([A-Z]{2})-(.+)-(P\d+)$')
-
-
 def tax_type(d):
     m = PIPE.match(str(d.get('id', ''))); a = m.group(2) if m else None
     t = ' '.join(str(d.get(k) or '') for k in ('tax', 'calculator', 'title')) + ' ' + ((regmap.get(a) or {}).get('tax', '') if a else '')
@@ -136,25 +156,19 @@ for d in live:
     m = PIPE.match(str(d.get('id', '')))
     calcs[m.group(2) if m else str(d.get('calculator') or d.get('title') or d.get('id'))[:70]][st] += 1
 tab = lambda dd: {k: [sum(v.values()), v.get('confirmed', 0), v.get('second-checked', 0) + v.get('audited by a senior', 0), v.get('raw', 0)] for k, v in dd.items()}
-pipe = lambda d: bool(PIPE.match(str(d.get('id', ''))) or str(d.get('id', '')).startswith('CALC-'))
-
-
-def raw_kind(d):
-    if not pipe(d): return 'calculator_wrong'       # the earlier per-record reviews only recorded calculator-wrong claims
-    t = ((d.get('source_status') or [''])[-1]).lower()
-    m = re.search(r'model[_ ]error|not[_ ]verified|unclear|confirmed', t)
-    return {'model_error': 'model_error', 'model error': 'model_error', 'confirmed': 'calculator_wrong'}.get(m.group(0), 'not_settled') if m else 'not_settled'
-
-
 qc = [r for r in Q if r.get('status') == 'confirmed']
 OUT['mistakes'] = {
     'open_distinct': len(live), 'open_calculators': len(calcs), 'open_countries': len([c for c in by_country if c != '??']),
     'by_rung': {st: {'mistakes': sum(1 for d in live if d['status'] == st), 'calculators': sum(1 for c in calcs.values() if c.get(st)),
                      'countries': sum(1 for k, c in by_country.items() if k != '??' and c.get(st))} for st, _ in RUNGS},
-    'not_counted': {'duplicates': len(DUP), 'withdrawn': len(WD), 'merged_into_another_open_record': sum(1 for d in REC if d.get('merged_into'))},
-    'all_registry_records': len(REC) + len(WD) + len(DUP),
+    'not_counted': {'duplicates': len(DUP), 'withdrawn': len(WD), 'merged_into_another_open_record': sum(1 for d in REC if d.get('merged_into')),
+                    'put_down_to_the_model': len(SIDE['model_error']), 'not_settled': len(SIDE['not_settled'])},
+    'not_counted_model_errors': {'records': len(SIDE['model_error']), 'calculators': len({PIPE.match(d['id']).group(2) for d in SIDE['model_error'] if PIPE.match(d['id'])}),
+                                 'countries': len({c for d in SIDE['model_error'] for c in countries(d)})},
+    'not_counted_not_settled': {'records': len(SIDE['not_settled']), 'calculators': len({PIPE.match(d['id']).group(2) for d in SIDE['not_settled'] if PIPE.match(d['id'])}),
+                                'countries': len({c for d in SIDE['not_settled'] for c in countries(d)})},
+    'all_registry_records': len(REC) + len(WD) + len(DUP) + sum(len(v) for v in SIDE.values()),
     'by_source': {st: {'pattern_pipeline': sum(1 for d in live if d['status'] == st and pipe(d)), 'earlier_per_record_reviews': sum(1 for d in live if d['status'] == st and not pipe(d))} for st, _ in RUNGS},
-    'found_unchecked_by_kind': dict(collections.Counter(raw_kind(d) for d in live if d['status'] == 'raw')),
     'calculator_wrong_patterns': {'patterns': len(qc), 'calculators': len({r['id'] for r in qc}),
                                   'now_in_registry_as': dict(collections.Counter(status_of.get('CALC-%s-%s-%s' % (r['country'], r['id'], r['pattern']), 'no record') for r in qc))},
     'by_severity [open, confirmed, second-checked or senior-audited, found]': tab(by_sev),
@@ -168,7 +182,7 @@ order = {'ready': 0, 'todo': 1}; best = {}
 for r in REG:
     u = norm_url(r.get('url'))
     if u and (u not in best or order.get(r['adapter_status'], 2) < order.get(best[u]['adapter_status'], 2)): best[u] = r
-NC = {l.split('\t')[0] for l in open('registry/not_calculators.tsv', encoding='utf-8', errors='replace')} - {'id'}
+NC = {r['id'] for r in tsv('registry/status_reasons.tsv') if r.get('triage_category')}   # rows triaged as not a calculator when the value method was set
 ALT = {l.split('\t')[0] for l in open('registry/secondary_sources.tsv', encoding='utf-8', errors='replace') if len(l.split('\t')) > 1 and l.split('\t')[1].startswith('duplicate-of-')}
 rows = [r for r in best.values() if not (r['id'] in (NC | ALT) and (r['adapter_status'] != 'ready' or r['id'] in ALT))]
 P.rank_within(rows)
@@ -322,6 +336,7 @@ print('registry rows %d (%d distinct URLs, %d country codes), ready adapters %d'
 print('difference patterns %d from %d adapters; judged %d; calculator-wrong verdicts %d' % (OUT['patterns']['patterns'], OUT['patterns']['adapters_with_a_pattern'], OUT['patterns']['judged'], qs.get('confirmed', 0)))
 print('open mistakes %d = confirmed %d + senior-audited %d + second-checked %d + found %d; duplicates %d, withdrawn %d' % (
     m['open_distinct'], r['confirmed']['mistakes'], r['audited by a senior']['mistakes'], r['second-checked']['mistakes'], r['raw']['mistakes'], len(DUP), len(WD)))
+print('not counted as open: %d put down to the model, %d not settled' % (len(SIDE['model_error']), len(SIDE['not_settled'])))
 print('confirmed mistakes: %d in %d calculators, %d countries' % (r['confirmed']['mistakes'], r['confirmed']['calculators'], r['confirmed']['countries']))
 print('value under a working check: kept builds %.1f %%, frozen bundle %.1f %%; with a ready adapter %.1f %%' % (100 * OUT['value_covered']['kept_builds']['working'], 100 * OUT['value_covered']['frozen_bundle']['working'], 100 * OUT['value_covered']['share_of_value_with_a_ready_adapter']))
 print('test cases compared %d, differing %d' % (cmp_n, dif_n))
