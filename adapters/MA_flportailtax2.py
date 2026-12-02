@@ -28,7 +28,7 @@ META = {
     'url': 'https://portail.tax.gov.ma/wps/portal/dgi/fiscalite-marocaine/bareme-ir',
     'secondary_source': {
         'route': 3,
-        'url': 'cgi2025fr.txt',
+        'url': 'cgi2025fr.txt (official text, not in this repository)',
         'snapshot': 'sha256:8640e6da3c9405e171157dfc468139833a27455840b7f7db9cf64212cf976df2',
         'note': (
             'CGI 2025 (LF 60-24) Art. 73-I barème IR (0/10/20/30/34/37%), '

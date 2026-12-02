@@ -1,16 +1,16 @@
 """Chile: Superintendencia de Pensiones Simulador de Pensiones / 2026 Social Security Tables.
 Route 3:
-- DL 3500 Art. 17 & Art. 90 (held: cl_bcn_dl3500_7147.xml,
+- DL 3500 Art. 17 & Art. 90 (held copy cl_bcn_dl3500_7147.xml, not in this repository,
   cl_suseso_dl3500_art17_adj4.html, cl_suseso_dl3500_art90_adj4.html): mandatory 10% AFP + 7% health.
   (Note: AFP commission ~0.49%-1.45% varies by AFP and is omitted in model; employeeSocial = 10% + 7% + 0.6% AFC.)
-- Ley 19.728 Art. 2 & Art. 5 (held: leychile_l19728_2026-11-01.json):
+- Ley 19.728 Art. 2 & Art. 5 (held copy leychile_l19728_2026-11-01.json, not in this repository):
   AFC 0.6% employee + 2.4% employer up to AFC taxable cap.
-- Ley 21.735 (held: leychile_l21735_latest.json): employer
+- Ley 21.735 (held copy leychile_l21735_latest.json, not in this repository): employer
   contribution 1.0% Jan-Jul 2026 and 3.5% Aug-Dec 2026; SIS (DL 3500 Art. 59) 1.54% Jan-Jul 2026
-  and 0% Aug-Dec 2026 (held: sp_sis_9917_wb20261022223053.html).
+  and 0% Aug-Dec 2026 (held copy sp_sis_9917_wb20261022223053.html, not in this repository).
 - 2026 taxable caps: 89.9 UF (Jan 2026) / 90.0 UF (Feb-Dec 2026) for AFP/health/SIS/Ley 21.735;
   135.1 UF (Jan 2026) / 135.2 UF (Feb-Dec 2026) for AFC (held: sp_cotprev_topes.html, SP notices 16885/16921).
-- 2026 monthly prior-month-end UF values: SII uf2025.htm / uf2026.htm (held: cl_uf2026_adj37.html).
+- 2026 monthly prior-month-end UF values: SII uf2025.htm / uf2026.htm (held copy cl_uf2026_adj37.html, not in this repository).
 - Independent (honorarios, DL 3500 Art. 89-92 & Ley 21.133 / Ley 21.830 IMM CLP 553,553):
   floor = 5 * IMM = CLP 2,767,765; base = min(80% * gross, 12 * 90.0 UF at Dec 31 2026);
   7% health + 10% AFP.

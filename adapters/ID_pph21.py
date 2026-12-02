@@ -2,7 +2,7 @@
 Original refusing URL: https://kalkulator.pajak.go.id/.
 Route 3 secondary official source:
   - UU No. 7 Tahun 2021 (HPP) Pasal 7 ayat (1) PTKP & Pasal 17 ayat (1) huruf a tarif PPh OP
-    (held official statute copy: uu_7_2021.txt).
+    (held copy uu_7_2021.txt, not in this repository).
   - PMK No. 168 Tahun 2023 (JDIH Kemenkeu PDF:
     https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf;
     saved locally at raw/ID_pph21/pmk168_2023.pdf and raw/ID_pph21/pmk168.txt):

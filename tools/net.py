@@ -42,7 +42,8 @@ def blocked(url, block_file=None):
 
 def _log_refusal(url, why):
     os.makedirs(CALC, exist_ok=True)
-    with open(CALC + '/registry/refused.tsv', 'a') as f:
+    os.makedirs(CALC + '/out', exist_ok=True)
+    with open(CALC + '/out/refused.tsv', 'a') as f:
         f.write('%s\t%s\t%s\n' % (time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), url[:200], why))
 
 

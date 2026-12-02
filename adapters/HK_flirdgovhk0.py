@@ -15,7 +15,7 @@ STC_URL = BASE + 'stc.htm'
 
 META = {
     'id': ID,
-    'country': 'CN-HK',
+    'country': 'HK',
     'tax': 'Salaries Tax / Personal Assessment',
     'tax_year': '2026-2027',
     'url': URL,

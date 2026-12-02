@@ -5,7 +5,7 @@ Original calculator:
   (redirects to https://www.individual.tax.virginia.gov/spouse-tax-adjustment)
 
 Official statutory source (Code of Virginia, Title 58.1, Chapter 3, Article 2, held in
-US/ and cached in raw/US_taxspousetax/va_statutes_excerpt.txt):
+cached in raw/US_taxspousetax/va_statutes_excerpt.txt):
   - Va. Code § 58.1-320: Rate of tax: 2% up to $3,000; 3% on $3,000-$5,000; 5% on $5,000-$17,000;
     5.75% in excess of $17,000.
   - Va. Code § 58.1-321(A): Filing threshold / no tax if Virginia AGI plus § 58.1-322.03(5) age
@@ -71,8 +71,8 @@ META = {
         'url': 'https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-324/',
         'snapshot': '2026-11-27',
         'note': (
-            'Code of Virginia §§ 58.1-320, 58.1-321, 58.1-322.03, 58.1-324(B)(2) held locally in '
-            'US/ and raw/US_taxspousetax/va_statutes_excerpt.txt. '
+            'Code of Virginia §§ 58.1-320, 58.1-321, 58.1-322.03, 58.1-324(B)(2) held in '
+            'raw/US_taxspousetax/va_statutes_excerpt.txt. '
             'Original tax.virginia.gov spouse-tax-adjustment JS bundle refused.'
         ),
     },

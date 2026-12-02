@@ -1,7 +1,7 @@
 """Portugal: Social Security Contributions (Taxa Social Única / Código dos Regimes Contributivos, 2026).
 Original URL (requires Segurança Social Direta login):
   https://www.seg-social.pt/ptss/pssd/menu/trabalho/remuneracoes-contribuicoes/calculo-contribuicoes
-Official alternative URL (Diário da República consolidated law, Lei n.º 110/2009, last version 2026-01-01, held in portugal-law.git):
+Official alternative URL (Diário da República consolidated law, Lei n.º 110/2009, last version 2026-01-01, official consolidated text; the copy used is not in this repository):
   https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34514575
   - Artigo 53.º (Valor da taxa contributiva global): 34.75% total = 23.75% employer (2200) + 11.00% employee (2100).
   - Artigo 46.º (Delimitação da base de incidência contributiva): gross remuneration, no upper ceiling.

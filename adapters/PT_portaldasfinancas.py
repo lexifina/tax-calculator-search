@@ -119,7 +119,9 @@ def _ensure_source():
     if os.path.exists(DOC_PATH) and os.path.getsize(DOC_PATH) > 10000:
         return DOC_PATH
     os.makedirs(RAW_DIR, exist_ok=True)
-    lawget = os.path.expanduser("lawget.sh")
+    lawget = os.environ.get("CALC_LAWGET")   # optional fetch script (url, output path); the cached source under raw/ is used when present
+    if not lawget:
+        raise FetchError(f"source text of {URL} is not cached (no-net)")
     rc = subprocess.run(["bash", lawget, URL, TXT_PATH], capture_output=True, text=True)
     if rc.returncode != 0 or not os.path.exists(TXT_PATH):
         raise FetchError(f"Failed to download {URL}")

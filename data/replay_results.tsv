@@ -1,0 +1,1561 @@
+sweep_set	adapter	country	cases	same	different	not_cached	error	result
+frozen bundle	AD_flimpostosad0	AD	22	22	0	0	0	every case the same
+frozen bundle	AE_ftavat	AE	12	12	0	0	0	every case the same
+frozen bundle	AG_ird_9181	AG	12	12	0	0	0	every case the same
+frozen bundle	AG_irdappendixa	AG	12	12	0	0	0	every case the same
+frozen bundle	AG_irdappendixa2	AG	12	12	0	0	0	every case the same
+frozen bundle	AO_flquiosqueag0	AO	20	20	0	0	0	every case the same
+frozen bundle	AO_flquiosqueag1	AO						not replayed: drives a browser and has no no-network switch
+frozen bundle	AR_rg830	AR						not replayed: drives a browser and has no no-network switch
+frozen bundle	AT_haude	AT	120	120	0	0	0	every case the same
+frozen bundle	AT_oecd	AT	8	8	0	0	0	every case the same
+frozen bundle	AT_sozialverstarifrechn	AT	12	12	0	0	0	every case the same
+frozen bundle	AU_amunwdltaxca	AU	32	32	0	0	0	every case the same
+frozen bundle	AU_amunwdprtcal	AU	15	15	0	0	0	every case the same
+frozen bundle	AU_amunwdptcalc	AU	15	15	0	0	0	every case the same
+frozen bundle	AU_amunwdptcalc2	AU	14	14	0	0	0	every case the same
+frozen bundle	AU_amunwdtfrcal	AU	30	30	0	0	0	every case the same
+frozen bundle	AU_amunwdutical	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_apps09cdlphp	AU	116	116	0	0	0	every case the same
+frozen bundle	AU_apps09fhbaphp	AU	104	104	0	0	0	every case the same
+frozen bundle	AU_apps09landtaxph	AU	12	12	0	0	0	every case the same
+frozen bundle	AU_apps09surcharged	AU	120	120	0	0	0	every case the same
+frozen bundle	AU_ebusinessemergency	AU	24	24	0	0	0	every case the same
+frozen bundle	AU_ebusinesslandtax	AU	20	20	0	0	0	every case the same
+frozen bundle	AU_ebusinessvacantland	AU	12	12	0	0	0	every case the same
+frozen bundle	AU_flatogovau1	AU	17	17	0	0	0	every case the same
+frozen bundle	AU_flatogovau2	AU	17	17	0	0	0	every case the same
+frozen bundle	AU_moneysmart	AU						not replayed: drives a browser and has no no-network switch
+frozen bundle	AU_nsw	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_nsw_fb9c	AU	107	107	0	0	0	every case the same
+frozen bundle	AU_oecd	AU	8	8	0	0	0	every case the same
+frozen bundle	AU_qroconcession	AU	28	28	0	0	0	every case the same
+frozen bundle	AU_qrorates	AU	19	19	0	0	0	every case the same
+frozen bundle	AU_qrorates2	AU	29	29	0	0	0	every case the same
+frozen bundle	AU_qrorates3	AU	14	14	0	0	0	every case the same
+frozen bundle	AU_qroratesthre	AU	15	15	0	0	0	every case the same
+frozen bundle	AU_qrotransferd	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_qrotransferd2	AU	120	120	0	0	0	every case the same
+frozen bundle	AU_qrotransferd_2026	AU	118	118	0	0	0	every case the same
+frozen bundle	AU_revenuelevyrates	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_revenuepastthres	AU	42	42	0	0	0	every case the same
+frozen bundle	AU_revenueratesand	AU	12	12	0	0	0	every case the same
+frozen bundle	AU_revenuesa202627ge	AU	9	9	0	0	0	every case the same
+frozen bundle	AU_revenuesa202627tr	AU	10	10	0	0	0	every case the same
+frozen bundle	AU_revenuesa_2026	AU	60	60	0	0	0	every case the same
+frozen bundle	AU_sa	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_simple	AU	17	17	0	0	0	every case the same
+frozen bundle	AU_sromotorvehi	AU	107	107	0	0	0	every case the same
+frozen bundle	AU_sropensioner	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_taxtab	AU	36	36	0	0	0	every case the same
+frozen bundle	AU_trocalculator	AU	28	28	0	0	0	every case the same
+frozen bundle	AU_trocalculator2	AU	14	14	0	0	0	every case the same
+frozen bundle	AU_trocalculator3	AU	110	110	0	0	0	every case the same
+frozen bundle	AU_trocalculator3_2026	AU	110	110	0	0	0	every case the same
+frozen bundle	AU_troduty	AU	24	24	0	0	0	every case the same
+frozen bundle	AU_troduty_2026	AU	101	101	0	0	0	every case the same
+frozen bundle	AU_tromultiplepr	AU	21	21	0	0	0	every case the same
+frozen bundle	AU_twc	AU	48	48	0	0	0	every case the same
+frozen bundle	AU_vic	AU	0	0	0	0	0	no comparable case
+frozen bundle	AU_vic_2026	AU	120	120	0	0	0	every case the same
+frozen bundle	AU_wa_2026	AU	63	63	0	0	0	every case the same
+frozen bundle	AZ_flnewetaxesg1	AZ	20	20	0	0	0	every case the same
+frozen bundle	BB_c3fe3	BB	34	34	0	0	0	every case the same
+frozen bundle	BD_it_circular_2026	BD	21	21	0	0	0	every case the same
+frozen bundle	BD_it_guide_2026	BD	24	24	0	0	0	every case the same
+frozen bundle	BD_nbrvat	BD	16	16	0	0	0	every case the same
+frozen bundle	BE_finances700bareme	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_finances700bareme2	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_finances700bareme3	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_finances700bareme4	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_finances700bareme5	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesbarc3a8m	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesbarc3a8m2	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesbarmes20	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesbarmes202	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesbarmes203	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesschaal1012	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financesschaal1512	BE	40	40	0	0	0	every case the same
+frozen bundle	BE_financessimulateur	BE	33	33	0	0	0	every case the same
+frozen bundle	BE_minfin	BE						not replayed: drives a browser and has no no-network switch
+frozen bundle	BE_oecd	BE	8	8	0	0	0	every case the same
+frozen bundle	BR_fazenda	BR						not replayed: drives a browser and has no no-network switch
+frozen bundle	BR_fazendaacessara	BR	98	98	0	0	0	every case the same
+frozen bundle	BR_flgovbr0	BR	4	0	4	0	0	differs
+frozen bundle	BR_flgovbr1	BR						not replayed: drives a browser and has no no-network switch
+frozen bundle	BR_pe	BR	119	119	0	0	0	every case the same
+frozen bundle	BW_burs	BW	20	20	0	0	0	every case the same
+frozen bundle	BW_burstaxdownlo	BW	20	20	0	0	0	every case the same
+frozen bundle	BY_lkflnalogcalc	BY	120	120	0	0	0	every case the same
+frozen bundle	BY_nalog	BY	120	120	0	0	0	every case the same
+frozen bundle	BZ_bts	BZ	17	17	0	0	0	every case the same
+frozen bundle	CA_brampton	CA	25	25	0	0	0	every case the same
+frozen bundle	CA_canada	CA	17	17	0	0	0	every case the same
+frozen bundle	CA_canada_16de	CA	20	0	20	0	0	differs
+frozen bundle	CA_canada_8895	CA	20	20	0	0	0	every case the same
+frozen bundle	CA_canada_8beb	CA	20	0	20	0	0	differs
+frozen bundle	CA_canada_9279	CA	20	0	20	0	0	differs
+frozen bundle	CA_canada_a23a	CA	20	0	20	0	0	differs
+frozen bundle	CA_canada_bf93	CA	20	20	0	0	0	every case the same
+frozen bundle	CA_canada_d164	CA	20	20	0	0	0	every case the same
+frozen bundle	CA_canada_f4cc	CA	20	20	0	0	0	every case the same
+frozen bundle	CA_longueuil	CA	115	115	0	0	0	every case the same
+frozen bundle	CA_oecd	CA	8	8	0	0	0	every case the same
+frozen bundle	CA_pdoc	CA	120	120	0	0	0	every case the same
+frozen bundle	CA_regina	CA	120	120	0	0	0	every case the same
+frozen bundle	CA_stalbert	CA	15	15	0	0	0	every case the same
+frozen bundle	CH_1628a	CH	306	306	0	0	0	every case the same
+frozen bundle	CH_ahvivcalcolode	CH	74	74	0	0	0	every case the same
+frozen bundle	CH_ahvivcalcolode2	CH	108	108	0	0	0	every case the same
+frozen bundle	CH_ahvivcalcolode3	CH	61	61	0	0	0	every case the same
+frozen bundle	CH_ahvivcalculdes	CH	108	108	0	0	0	every case the same
+frozen bundle	CH_ahvivcalculdes2	CH	17	17	0	0	0	every case the same
+frozen bundle	CH_ahvivcalculdes3	CH	19	19	0	0	0	every case the same
+frozen bundle	CH_ahvivnettolohn	CH	17	17	0	0	0	every case the same
+frozen bundle	CH_ahvivrechnerar	CH	16	16	0	0	0	every case the same
+frozen bundle	CH_ahvivrechnerni	CH	61	61	0	0	0	every case the same
+frozen bundle	CH_ahvivrechnerse	CH	74	74	0	0	0	every case the same
+frozen bundle	CH_ahvivselbststae	CH	17	17	0	0	0	every case the same
+frozen bundle	CH_aisteuerbere	CH	65	65	0	0	0	every case the same
+frozen bundle	CH_estv	CH	62	62	0	0	0	every case the same
+frozen bundle	CH_estv2026	CH	336	336	0	0	0	every case the same
+frozen bundle	CH_f565d	CH	116	116	0	0	0	every case the same
+frozen bundle	CH_flahvivch2	CH	16	16	0	0	0	every case the same
+frozen bundle	CH_fr121756	CH	28	28	0	0	0	every case the same
+frozen bundle	CH_fr516181	CH	33	33	0	0	0	every case the same
+frozen bundle	CH_fr516191	CH	42	42	0	0	0	every case the same
+frozen bundle	CH_fr516201	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr542166	CH	33	33	0	0	0	every case the same
+frozen bundle	CH_fr542171	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr542176	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr542181	CH	20	20	0	0	0	every case the same
+frozen bundle	CH_fr542186	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr574966	CH	32	32	0	0	0	every case the same
+frozen bundle	CH_fr574971	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr574976	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr574981	CH	20	20	0	0	0	every case the same
+frozen bundle	CH_fr574986	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_fr583511	CH	26	26	0	0	0	every case the same
+frozen bundle	CH_fr583531	CH	20	20	0	0	0	every case the same
+frozen bundle	CH_fr610216	CH	32	32	0	0	0	every case the same
+frozen bundle	CH_fr610221	CH	36	36	0	0	0	every case the same
+frozen bundle	CH_fr610226	CH	20	20	0	0	0	every case the same
+frozen bundle	CH_fr610231	CH	0	0	0	0	0	no comparable case
+frozen bundle	CH_fr610236	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_frcalculerl	CH	114	114	0	0	0	every case the same
+frozen bundle	CH_gecalculette	CH	47	47	0	0	0	every case the same
+frozen bundle	CH_getelecharge	CH	8	8	0	0	0	every case the same
+frozen bundle	CH_getelecharge2	CH	8	8	0	0	0	every case the same
+frozen bundle	CH_jurabaremebe	CH	38	38	0	0	0	every case the same
+frozen bundle	CH_jurabaremebe2	CH	38	38	0	0	0	every case the same
+frozen bundle	CH_jurabaremebe3	CH	38	38	0	0	0	every case the same
+frozen bundle	CH_jurabaremebe4	CH	38	38	0	0	0	every case the same
+frozen bundle	CH_jurabaremece	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremece2	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremece3	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremece4	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremedes	CH	10	10	0	0	0	every case the same
+frozen bundle	CH_jurabaremedes3	CH	10	10	0	0	0	every case the same
+frozen bundle	CH_jurabaremege	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremege2	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremege3	CH	21	21	0	0	0	every case the same
+frozen bundle	CH_jurabaremege4	CH	21	21	0	0	0	every case the same
+frozen bundle	CH_jurabaremesa0	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremesa02	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremesa03	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_jurabaremesa04	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_necalculette	CH	81	80	1	0	0	differs
+frozen bundle	CH_nesccobarem	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_nesccobarem10	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_nesccobarem13	CH	44	44	0	0	0	every case the same
+frozen bundle	CH_nesccobarem14	CH	48	48	0	0	0	every case the same
+frozen bundle	CH_nesccobarem15	CH	48	48	0	0	0	every case the same
+frozen bundle	CH_nesccobarem2	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_nesccobarem3	CH	41	41	0	0	0	every case the same
+frozen bundle	CH_nesccobarem4	CH	42	42	0	0	0	every case the same
+frozen bundle	CH_nesccobarem5	CH	40	40	0	0	0	every case the same
+frozen bundle	CH_nesccobarem6	CH	44	44	0	0	0	every case the same
+frozen bundle	CH_nesccobarem7	CH	46	46	0	0	0	every case the same
+frozen bundle	CH_nesccobarem8	CH	43	43	0	0	0	every case the same
+frozen bundle	CH_nesccobarem9	CH	41	41	0	0	0	every case the same
+frozen bundle	CH_nesccocalcu	CH	11	11	0	0	0	every case the same
+frozen bundle	CH_oecd	CH	8	8	0	0	0	every case the same
+frozen bundle	CH_portaltaxcalcul	CH	108	108	0	0	0	every case the same
+frozen bundle	CH_sccoonline	CH	112	112	0	0	0	every case the same
+frozen bundle	CH_sccoonline2	CH	99	99	0	0	0	every case the same
+frozen bundle	CH_sgkapitallei	CH	79	79	0	0	0	every case the same
+frozen bundle	CH_steuerncalculator	CH						not replayed: drives a browser and has no no-network switch
+frozen bundle	CH_steuerneinkommens	CH	93	93	0	0	0	every case the same
+frozen bundle	CH_steuernkapitalges	CH						not replayed: drives a browser and has no no-network switch
+frozen bundle	CH_steuernkapitallei	CH	43	0	43	0	0	differs
+frozen bundle	CH_steuernliquidatio	CH	100	100	0	0	0	every case the same
+frozen bundle	CH_steuernvereinest	CH	97	97	0	0	0	every case the same
+frozen bundle	CH_sz875687582	CH	75	75	0	0	0	every case the same
+frozen bundle	CH_sz875687583	CH	106	106	0	0	0	every case the same
+frozen bundle	CH_taxcalceingabeggs	CH	94	94	0	0	0	every case the same
+frozen bundle	CH_taxcalceingabejp	CH	0	0	0	0	0	no comparable case
+frozen bundle	CH_taxcalceingabekap	CH	89	89	0	0	0	every case the same
+frozen bundle	CH_taxcalceingabenp	CH	65	65	0	0	0	every case the same
+frozen bundle	CH_taxcalculaordinary	CH	65	65	0	0	0	every case the same
+frozen bundle	CH_ticalcolator	CH	115	115	0	0	0	every case the same
+frozen bundle	CH_ticalcoloim	CH	97	97	0	0	0	every case the same
+frozen bundle	CH_tiisui	CH	93	93	0	0	0	every case the same
+frozen bundle	CH_vs7107a82fd	CH	39	39	0	0	0	every case the same
+frozen bundle	CH_zh	CH	63	63	0	0	0	every case the same
+frozen bundle	CL_flspensiones0	CL	27	27	0	0	0	every case the same
+frozen bundle	CL_oecd	CL	8	8	0	0	0	every case the same
+frozen bundle	CL_previsionsocial	CL	120	120	0	0	0	every case the same
+frozen bundle	CM_impots	CM	26	26	0	0	0	every case the same
+frozen bundle	CM_impotsbareme20t	CM	21	21	0	0	0	every case the same
+frozen bundle	CN-HK_ird	HK						not replayed: drives a browser and has no no-network switch
+frozen bundle	CN-MO_dsf	MO						not replayed: drives a browser and has no no-network switch
+frozen bundle	CN_satsmallprofit	CN	13	13	0	0	0	every case the same
+frozen bundle	CO_dian	CO	8	8	0	0	0	every case the same
+frozen bundle	CO_oecd	CO	8	8	0	0	0	every case the same
+frozen bundle	CO_ugpp	CO						not replayed: drives a browser and has no no-network switch
+frozen bundle	CR_oecd	CR	8	8	0	0	0	every case the same
+frozen bundle	CY_flportaldlsm1	CY	105	105	0	0	0	every case the same
+frozen bundle	CY_fltaxtoolsmo0	CY	42	42	0	0	0	every case the same
+frozen bundle	CZ_mf	CZ						not replayed: drives a browser and has no no-network switch
+frozen bundle	CZ_mf_2026	CZ	24	24	0	0	0	every case the same
+frozen bundle	CZ_oecd	CZ	8	8	0	0	0	every case the same
+frozen bundle	DE_bayern	DE	10	10	0	0	0	every case the same
+frozen bundle	DE_bayern_5bc5	DE	97	97	0	0	0	every case the same
+frozen bundle	DE_bayern_5bc5_2026	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfapi	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfest	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmflst	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuer20251014	DE	30	30	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor10	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor11	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor12	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor13	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor14	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor15	DE	37	37	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor16	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor17	DE	35	35	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor18	DE	9	9	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor19	DE	48	48	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor2	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor20	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor21	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor22	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor23	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor24	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor25	DE	2	2	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor26	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor27	DE	118	118	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor28	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor29	DE	23	23	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor3	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor30	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor31	DE	118	118	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor32	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor33	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor34	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor35	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor36	DE	27	27	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor37	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor38	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor39	DE	0	0	0	0	0	no comparable case
+frozen bundle	DE_bmfsteuereingabefor4	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor40	DE	48	48	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor41	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor42	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor43	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor44	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor45	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor46	DE	0	0	0	0	0	no comparable case
+frozen bundle	DE_bmfsteuereingabefor48	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor5	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor53	DE	118	118	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor54	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor55	DE	118	118	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor56	DE	118	118	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor57	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor58	DE	116	116	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor59	DE	76	76	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor6	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuereingabefor60	DE	79	79	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor61	DE	0	0	0	0	0	no comparable case
+frozen bundle	DE_bmfsteuereingabefor62	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor63	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor64	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor65	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor66	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor67	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor68	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor7	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor8	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_bmfsteuereingabefor9	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_bmfsteuerrechner_e982	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_flbmfsteuerr0	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DE_flbundesfina6	DE	12	12	0	0	0	every case the same
+frozen bundle	DE_lfsteinkommens	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_lfstprogressio	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_oecd	DE	8	8	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu2	DE	117	117	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu3	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu4	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu5	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu6	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu7	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_steuerbereaekrformu8	DE	120	120	0	0	0	every case the same
+frozen bundle	DE_zoll	DE						not replayed: drives a browser and has no no-network switch
+frozen bundle	DK_flskatdk0	DK	120	120	0	0	0	every case the same
+frozen bundle	DK_oecd	DK	8	8	0	0	0	every case the same
+frozen bundle	DK_skat	DK	116	116	0	0	0	every case the same
+frozen bundle	DM_ird	DM						not replayed: drives a browser and has no no-network switch
+frozen bundle	DM_ird2018taxt	DM	26	26	0	0	0	every case the same
+frozen bundle	DZ_irg	DZ	17	17	0	0	0	every case the same
+frozen bundle	DZ_irgtab	DZ	17	17	0	0	0	every case the same
+frozen bundle	EC_herencias_tablas_2026	EC	16	16	0	0	0	every case the same
+frozen bundle	EC_ir_tablas_2026	EC	21	21	0	0	0	every case the same
+frozen bundle	EC_sricalculador	EC	40	40	0	0	0	every case the same
+frozen bundle	EE_avalikmootorsoid	EE	96	96	0	0	0	every case the same
+frozen bundle	EE_emta	EE	14	14	0	0	0	every case the same
+frozen bundle	EE_oecd	EE	8	8	0	0	0	every case the same
+frozen bundle	ES_aeat	ES	119	60	6	53	0	differs
+frozen bundle	ES_flsegsociale4	ES	23	23	0	0	0	every case the same
+frozen bundle	ES_oecd	ES	8	8	0	0	0	every case the same
+frozen bundle	ES_portal04sj9cpyk	ES	22	22	0	0	0	every case the same
+frozen bundle	ES_portal04sj9cpyk2	ES						not replayed: drives a browser and has no no-network switch
+frozen bundle	ES_portalcalculador	ES	120	120	0	0	0	every case the same
+frozen bundle	ES_ssaut	ES						not replayed: drives a browser and has no no-network switch
+frozen bundle	FI_avoinomave	FI	24	24	0	0	0	every case the same
+frozen bundle	FI_avoinomave2	FI	9	9	0	0	0	every case the same
+frozen bundle	FI_avoinomave3	FI	5	5	0	0	0	every case the same
+frozen bundle	FI_avoinomave4	FI	120	120	0	0	0	every case the same
+frozen bundle	FI_avoinomave6	FI	18	18	0	0	0	every case the same
+frozen bundle	FI_avoinomave7	FI	13	13	0	0	0	every case the same
+frozen bundle	FI_avoinomave9	FI	19	19	0	0	0	every case the same
+frozen bundle	FI_finlex	FI	40	40	0	0	0	every case the same
+frozen bundle	FI_finlex_010c	FI	22	22	0	0	0	every case the same
+frozen bundle	FI_flverofi6	FI	115	115	0	0	0	every case the same
+frozen bundle	FI_oecd	FI	8	8	0	0	0	every case the same
+frozen bundle	FI_veroalarajahuo	FI	14	14	0	0	0	every case the same
+frozen bundle	FI_veroarvonlisc	FI	120	120	0	0	0	every case the same
+frozen bundle	FI_veroarvsskatte	FI	117	117	0	0	0	every case the same
+frozen bundle	FI_veroasunnonmy	FI	14	0	14	0	0	differs
+frozen bundle	FI_verocalculator3	FI	14	14	0	0	0	every case the same
+frozen bundle	FI_verogifttaxc	FI	0	0	0	0	0	no comparable case
+frozen bundle	FI_verohushallsav	FI	16	16	0	0	0	every case the same
+frozen bundle	FI_veroinheritanc	FI	117	117	0	0	0	every case the same
+frozen bundle	FI_verokotitalous	FI	14	14	0	0	0	every case the same
+frozen bundle	FI_verolahjaverol	FI	115	115	0	0	0	every case the same
+frozen bundle	FI_veromomsraknar	FI	120	120	0	0	0	every case the same
+frozen bundle	FI_veroperintover	FI	117	117	0	0	0	every case the same
+frozen bundle	FI_veroraknarenf	FI	112	112	0	0	0	every case the same
+frozen bundle	FI_verotransfert	FI	115	115	0	0	0	every case the same
+frozen bundle	FI_verovarainsiir	FI	115	115	0	0	0	every case the same
+frozen bundle	FR_anil	FR	12	12	0	0	0	every case the same
+frozen bundle	FR_fltravailgou3	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_monentrepartisteau	FR	119	0	119	0	0	differs
+frozen bundle	FR_monentrepauxiliaire	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepavocat	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepcessation	FR	118	118	0	0	0	every case the same
+frozen bundle	FR_monentrepchirurgien	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepcipav	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepdividendes	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepentreprise	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_monentrepeurl	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_monentrepexpertcom	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepimpotsoci	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_monentrepmedecin	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentreppharmacien	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepprofession	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepsagefemme	FR						not replayed: drives a browser and has no no-network switch
+frozen bundle	FR_monentrepsasu	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_oecd	FR	8	8	0	0	0	every case the same
+frozen bundle	FR_servicepublic	FR	29	29	0	0	0	every case the same
+frozen bundle	FR_servicepublic_a618	FR	19	19	0	0	0	every case the same
+frozen bundle	FR_simulateur2024	FR	108	108	0	0	0	every case the same
+frozen bundle	FR_simulateur2027	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_simulateurcalculimp	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_simulateurindexhtm	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_simulateurindexhtm2	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_simulateurindexhtm3	FR	21	21	0	0	0	every case the same
+frozen bundle	FR_urssaf	FR	120	120	0	0	0	every case the same
+frozen bundle	FR_urssafae	FR	48	48	0	0	0	every case the same
+frozen bundle	FR_urssafind	FR	120	120	0	0	0	every case the same
+frozen bundle	GB_flgovuk2	GB	14	14	0	0	0	every case the same
+frozen bundle	GB_flgovuk2_2026	GB	14	14	0	0	0	every case the same
+frozen bundle	GB_flgovuk6	GB	27	27	0	0	0	every case the same
+frozen bundle	GB_flgovuk7	GB	13	13	0	0	0	every case the same
+frozen bundle	GB_flgovuk8	GB	37	37	0	0	0	every case the same
+frozen bundle	GB_flgovuk9	GB	4	4	0	0	0	every case the same
+frozen bundle	GB_fltaxservice5	GB	116	116	0	0	0	every case the same
+frozen bundle	GB_hmrcdir	GB	0	0	0	0	0	no comparable case
+frozen bundle	GB_hmrcni	GB	119	119	0	0	0	every case the same
+frozen bundle	GB_revenuefirsttime	GB	22	22	0	0	0	every case the same
+frozen bundle	GB_revenuelbttlease	GB	120	120	0	0	0	every case the same
+frozen bundle	GB_revenuelbttprope	GB	117	117	0	0	0	every case the same
+frozen bundle	GB_ukchildbene	GB	120	0	120	0	0	differs
+frozen bundle	GB_ukinheritanc	GB	24	24	0	0	0	every case the same
+frozen bundle	GB_ukothervehi	GB	29	29	0	0	0	every case the same
+frozen bundle	GB_ukprint	GB	37	37	0	0	0	every case the same
+frozen bundle	GB_ukratesfor	GB	14	14	0	0	0	every case the same
+frozen bundle	GB_ukselfasses	GB	120	120	0	0	0	every case the same
+frozen bundle	GE_rs	GE	133	133	0	0	0	every case the same
+frozen bundle	GG_2026impac	GG						not replayed: drives a browser and has no no-network switch
+frozen bundle	GH_flgragovgh0	GH	17	17	0	0	0	every case the same
+frozen bundle	GH_grapayasyou	GH	120	33	66	21	0	differs
+frozen bundle	GH_grapersonali	GH	0	0	0	0	0	no comparable case
+frozen bundle	GH_gravalueadde	GH	14	14	0	0	0	every case the same
+frozen bundle	GM_asycudaservices	GM	16	16	0	0	0	every case the same
+frozen bundle	GM_gra1b7476bc4	GM	120	120	0	0	0	every case the same
+frozen bundle	GM_gra_paye	GM	120	120	0	0	0	every case the same
+frozen bundle	GM_graa5996c4f4	GM	0	0	0	0	0	no comparable case
+frozen bundle	GM_gracorporate	GM	120	120	0	0	0	every case the same
+frozen bundle	GM_gradomesticv	GM	120	120	0	0	0	every case the same
+frozen bundle	GM_graimportvat	GM	120	120	0	0	0	every case the same
+frozen bundle	GM_grapayasyou	GM	120	120	0	0	0	every case the same
+frozen bundle	GM_grapersonali	GM	120	120	0	0	0	every case the same
+frozen bundle	GR_flgovgr0	GR	22	22	0	0	0	every case the same
+frozen bundle	GR_oecd	GR	4	4	0	0	0	every case the same
+frozen bundle	GT_flportalsatg0	GT	19	19	0	0	0	every case the same
+frozen bundle	GY_19592	GY	15	15	0	0	0	every case the same
+frozen bundle	GY_gra	GY						not replayed: drives a browser and has no no-network switch
+frozen bundle	GY_graincometax	GY						not replayed: drives a browser and has no no-network switch
+frozen bundle	GY_graincometax2	GY	120	120	0	0	0	every case the same
+frozen bundle	GY_graratesand	GY	8	8	0	0	0	every case the same
+frozen bundle	GY_graratescalc2	GY	12	12	0	0	0	every case the same
+frozen bundle	HK_flirdgovhk0	HK						not replayed: drives a browser and has no no-network switch
+frozen bundle	HK_flirdgovhk2	HK						not replayed: drives a browser and has no no-network switch
+frozen bundle	HK_flirdgovhk5	HK	39	39	0	0	0	every case the same
+frozen bundle	HK_pa_comp_2026	HK						not replayed: drives a browser and has no no-network switch
+frozen bundle	HK_sd_avd_s2_2026	HK	45	45	0	0	0	every case the same
+frozen bundle	HK_sd_avd_s3_2026	HK	42	42	0	0	0	every case the same
+frozen bundle	HK_sd_tenancy	HK	40	40	0	0	0	every case the same
+frozen bundle	HN_sar	HN	36	36	0	0	0	every case the same
+frozen bundle	HN_sarx	HN	36	36	0	0	0	every case the same
+frozen bundle	HN_sarxx	HN	36	36	0	0	0	every case the same
+frozen bundle	HN_sarxxx	HN	36	36	0	0	0	every case the same
+frozen bundle	HR_flcarinagovh1	HR	116	116	0	0	0	every case the same
+frozen bundle	HR_flporeznaupr0	HR						not replayed: drives a browser and has no no-network switch
+frozen bundle	HR_flporeznaupr0x	HR	120	120	0	0	0	every case the same
+frozen bundle	HR_flporeznaupr0xx	HR						not replayed: drives a browser and has no no-network switch
+frozen bundle	HR_poreznaup3967	HR						not replayed: drives a browser and has no no-network switch
+frozen bundle	HR_poreznauprava	HR	8	8	0	0	0	every case the same
+frozen bundle	HR_poreznaupravax	HR	120	120	0	0	0	every case the same
+frozen bundle	HU_flnavgovhu0	HU	15	15	0	0	0	every case the same
+frozen bundle	HU_flnavgovhu1	HU	15	15	0	0	0	every case the same
+frozen bundle	HU_flnavgovhu2	HU	11	11	0	0	0	every case the same
+frozen bundle	HU_navacpid0x142	HU	15	15	0	0	0	every case the same
+frozen bundle	HU_navacpid0x145	HU	15	15	0	0	0	every case the same
+frozen bundle	HU_navacpid0x146	HU	15	15	0	0	0	every case the same
+frozen bundle	HU_navfile2	HU	24	24	0	0	0	every case the same
+frozen bundle	HU_navfile3	HU	31	31	0	0	0	every case the same
+frozen bundle	HU_navgepjarmuad	HU	11	11	0	0	0	every case the same
+frozen bundle	HU_navingkalk	HU	26	26	0	0	0	every case the same
+frozen bundle	HU_navregisztrac	HU	20	20	0	0	0	every case the same
+frozen bundle	HU_oecd	HU	8	8	0	0	0	every case the same
+frozen bundle	ID_cukai_mmea	ID	15	15	0	0	0	every case the same
+frozen bundle	ID_pph21	ID	23	23	0	0	0	every case the same
+frozen bundle	IE_flcitizensin0	IE	18	18	0	0	0	every case the same
+frozen bundle	IE_flgovie1	IE	26	26	0	0	0	every case the same
+frozen bundle	IE_flmotortaxie5	IE	21	21	0	0	0	every case the same
+frozen bundle	IE_flrevenueie2	IE	18	18	0	0	0	every case the same
+frozen bundle	IE_flrevenueie7	IE	21	21	0	0	0	every case the same
+frozen bundle	IE_oecd	IE	8	8	0	0	0	every case the same
+frozen bundle	IE_revenue_138f	IE	13	13	0	0	0	every case the same
+frozen bundle	IL_btl	IL	18	18	0	0	0	every case the same
+frozen bundle	IL_flbtlgovil3	IL	18	18	0	0	0	every case the same
+frozen bundle	IL_flgovil0	IL	28	28	0	0	0	every case the same
+frozen bundle	IL_flgovil4	IL	19	19	0	0	0	every case the same
+frozen bundle	IL_oecd	IL	8	8	0	0	0	every case the same
+frozen bundle	IN_delhi	IN	5	5	0	0	0	every case the same
+frozen bundle	IN_fleportalinc0	IN	15	15	0	0	0	every case the same
+frozen bundle	IN_flincometaxi1	IN	20	20	0	0	0	every case the same
+frozen bundle	IN_incometax	IN	11	11	0	0	0	every case the same
+frozen bundle	IN_itcalc	IN	15	15	0	0	0	every case the same
+frozen bundle	IS_oecd	IS	8	8	0	0	0	every case the same
+frozen bundle	IS_rsk	IS						not replayed: drives a browser and has no no-network switch
+frozen bundle	IS_skatturinn	IS						not replayed: drives a browser and has no no-network switch
+frozen bundle	IT_oecd	IT	8	8	0	0	0	every case the same
+frozen bundle	JE_xhowtaxwork	JE	120	120	0	0	0	every case the same
+frozen bundle	JM_jcawhatsmyd	JM	103	103	0	0	0	every case the same
+frozen bundle	JO_esnewtaxcalc	JO	99	99	0	0	0	every case the same
+frozen bundle	JP_b0be4	JP	51	0	51	0	0	differs
+frozen bundle	JP_flkyoukaiken3	JP	40	40	0	0	0	every case the same
+frozen bundle	JP_flnenkingojp2	JP	32	32	0	0	0	every case the same
+frozen bundle	JP_flntagojp1	JP	38	37	0	0	1	not cached or error
+frozen bundle	JP_flntagojp4	JP	34	34	0	0	0	every case the same
+frozen bundle	JP_flntagojp5	JP	29	29	0	0	0	every case the same
+frozen bundle	JP_flntagojp6	JP	3	3	0	0	0	every case the same
+frozen bundle	JP_kenpo	JP	40	40	0	0	0	every case the same
+frozen bundle	JP_nta	JP	38	38	0	0	0	every case the same
+frozen bundle	JP_oecd	JP	8	8	0	0	0	every case the same
+frozen bundle	KE_bolt	KE						not replayed: drives a browser and has no no-network switch
+frozen bundle	KE_kra	KE	8	8	0	0	0	every case the same
+frozen bundle	KE_krapaye	KE	8	8	0	0	0	every case the same
+frozen bundle	KE_kravatcalcul	KE	24	24	0	0	0	every case the same
+frozen bundle	KR_4insure	KR						not replayed: drives a browser and has no no-network switch
+frozen bundle	KR_flhometaxgok9	KR	12	12	0	0	0	every case the same
+frozen bundle	KR_flwetaxgokr6	KR	10	10	0	0	0	every case the same
+frozen bundle	KR_flwetaxgokr8	KR	12	12	0	0	0	every case the same
+frozen bundle	KR_hometax	KR	111	111	0	0	0	every case the same
+frozen bundle	KR_ntstab	KR	40	40	0	0	0	every case the same
+frozen bundle	KR_oecd	KR	8	8	0	0	0	every case the same
+frozen bundle	KZ_portalcalculator	KZ	16	16	0	0	0	every case the same
+frozen bundle	KZ_portalcalculator2	KZ	16	16	0	0	0	every case the same
+frozen bundle	KZ_portalcalculator4	KZ	16	16	0	0	0	every case the same
+frozen bundle	LI_flllvli0	LI	36	36	0	0	0	every case the same
+frozen bundle	LR_lracustomses	LR	16	16	0	0	0	every case the same
+frozen bundle	LS_rslcustom20d	LS	12	12	0	0	0	every case the same
+frozen bundle	LT_flsodralt1	LT	16	16	0	0	0	every case the same
+frozen bundle	LT_flsodralt2	LT	19	19	0	0	0	every case the same
+frozen bundle	LT_flvmilt0	LT	31	31	0	0	0	every case the same
+frozen bundle	LT_flvmilt4	LT	48	48	0	0	0	every case the same
+frozen bundle	LT_oecd	LT	8	8	0	0	0	every case the same
+frozen bundle	LU_acd	LU	113	113	0	0	0	every case the same
+frozen bundle	LU_fllegiluxpub2	LU	46	46	0	0	0	every case the same
+frozen bundle	LU_oecd	LU	8	8	0	0	0	every case the same
+frozen bundle	LV_oecd	LV	8	8	0	0	0	every case the same
+frozen bundle	MA_flportailtax2	MA	23	23	0	0	0	every case the same
+frozen bundle	MG_immo_valeur	MG	120	120	0	0	0	every case the same
+frozen bundle	MG_vehicule_valeur	MG	0	0	0	0	0	no comparable case
+frozen bundle	MK_customskalkulator	MK	113	113	0	0	0	every case the same
+frozen bundle	MK_customskalkulator2	MK	113	113	0	0	0	every case the same
+frozen bundle	MK_customskalkulator3	MK	113	113	0	0	0	every case the same
+frozen bundle	MK_customskalkulator4	MK	113	113	0	0	0	every case the same
+frozen bundle	MK_iteuserform	MK	113	113	0	0	0	every case the same
+frozen bundle	MN_mtaguntax	MN	4	4	0	0	0	every case the same
+frozen bundle	MN_mtalandtax	MN	114	114	0	0	0	every case the same
+frozen bundle	MN_mtavehicletax	MN	106	106	0	0	0	every case the same
+frozen bundle	MO_dsfcptabela	MO	25	25	0	0	0	every case the same
+frozen bundle	MO_dsfcptabela2	MO	26	26	0	0	0	every case the same
+frozen bundle	MO_dsfcptabela3	MO	24	24	0	0	0	every case the same
+frozen bundle	MT_flcfrgovmt0	MT	43	43	0	0	0	every case the same
+frozen bundle	MT_flcfrgovmt1	MT	43	43	0	0	0	every case the same
+frozen bundle	MU_eservicesviewcalcul	MU						not replayed: drives a browser and has no no-network switch
+frozen bundle	MU_mra	MU	14	14	0	0	0	every case the same
+frozen bundle	MW_paye_calc	MW	120	120	0	0	0	every case the same
+frozen bundle	MW_vehicle_import_duty	MW	120	120	0	0	0	every case the same
+frozen bundle	MX_datacalculo	MX	25	25	0	0	0	every case the same
+frozen bundle	MX_flimssgobmx0	MX	120	120	0	0	0	every case the same
+frozen bundle	MX_imsspth	MX	120	120	0	0	0	every case the same
+frozen bundle	MX_oecd	MX	8	8	0	0	0	every case the same
+frozen bundle	MY_flhasilgovmy0	MY	1	1	0	0	0	every case the same
+frozen bundle	MY_flkwspgovmy4	MY	120	120	0	0	0	every case the same
+frozen bundle	MY_hasil	MY						not replayed: drives a browser and has no no-network switch
+frozen bundle	MY_hasilkalkulator10	MY	36	36	0	0	0	every case the same
+frozen bundle	NA_namra	NA	14	14	0	0	0	every case the same
+frozen bundle	NG_fiscalrefopitcalcul	NG	0	0	0	0	0	no comparable case
+frozen bundle	NL_32c2e	NL	144	144	0	0	0	every case the same
+frozen bundle	NL_belastingdienst_85e4	NL	36	36	0	0	0	every case the same
+frozen bundle	NL_belastingdienst_85e4x	NL	36	36	0	0	0	every case the same
+frozen bundle	NL_flbelastingd1	NL						not replayed: drives a browser and has no no-network switch
+frozen bundle	NL_oecd	NL	8	8	0	0	0	every case the same
+frozen bundle	NO_flskatteetat3	NO	16	0	16	0	0	differs
+frozen bundle	NO_flskatteetat4	NO	6	6	0	0	0	every case the same
+frozen bundle	NO_oecd	NO	8	8	0	0	0	every case the same
+frozen bundle	NO_skatteetatberegnska	NO	24	24	0	0	0	every case the same
+frozen bundle	NO_skatteetaten	NO	24	24	0	0	0	every case the same
+frozen bundle	NO_skatteetatreisefradr	NO	0	0	0	0	0	no comparable case
+frozen bundle	NO_skatteetatskattekalk	NO	24	24	0	0	0	every case the same
+frozen bundle	NO_skattekalk	NO	120	120	0	0	0	every case the same
+frozen bundle	NO_skattekalk2	NO	120	120	0	0	0	every case the same
+frozen bundle	NP_cit_rates_2083	NP	10	10	0	0	0	every case the same
+frozen bundle	NP_pit_rates_2083	NP	28	28	0	0	0	every case the same
+frozen bundle	NP_tds_rates_2083	NP	40	40	0	0	0	every case the same
+frozen bundle	NR_naurufinance	NR	7	7	0	0	0	every case the same
+frozen bundle	NZ_flirdgovtnz1	NZ	120	120	0	0	0	every case the same
+frozen bundle	NZ_myirtools	NZ	0	0	0	0	0	no comparable case
+frozen bundle	NZ_oecd	NZ	8	8	0	0	0	every case the same
+frozen bundle	OM_taxoman	OM	8	8	0	0	0	every case the same
+frozen bundle	PE_flgobpe2	PE	10	10	0	0	0	every case the same
+frozen bundle	PE_sunat2026	PE	15	15	0	0	0	every case the same
+frozen bundle	PH_birwt	PH	120	120	0	0	0	every case the same
+frozen bundle	PH_sss_table	PH	16	16	0	0	0	every case the same
+frozen bundle	PK_flfbrgovpk0	PK	26	26	0	0	0	every case the same
+frozen bundle	PK_wht_card_2027_pdf	PK	26	26	0	0	0	every case the same
+frozen bundle	PL_flpodatkigov1	PL	30	30	0	0	0	every case the same
+frozen bundle	PL_flpodatkigov1_2026	PL	30	30	0	0	0	every case the same
+frozen bundle	PL_oecd	PL	8	8	0	0	0	every case the same
+frozen bundle	PL_zus	PL	0	0	0	0	0	no comparable case
+frozen bundle	PL_zuskalkulator	PL	119	118	0	0	1	not cached or error
+frozen bundle	PL_zuskalkulator2	PL	0	0	0	0	0	no comparable case
+frozen bundle	PT_flportaldasf0	PT	40	40	0	0	0	every case the same
+frozen bundle	PT_oecd	PT	8	8	0	0	0	every case the same
+frozen bundle	PT_portaldasfinancas	PT	40	40	0	0	0	every case the same
+frozen bundle	PT_portaldasfmainjsp	PT	22	22	0	0	0	every case the same
+frozen bundle	PT_segsocialcalculoco	PT	14	14	0	0	0	every case the same
+frozen bundle	PY_inmobiliario	PY	15	15	0	0	0	every case the same
+frozen bundle	RO_anafcf_2026	RO	10	10	0	0	0	every case the same
+frozen bundle	RS_purs_fdd0	RS	12	12	0	0	0	every case the same
+frozen bundle	RS_purskalkulator	RS	12	12	0	0	0	every case the same
+frozen bundle	RU_flnaloggovru1	RU	78	78	0	0	0	every case the same
+frozen bundle	RU_ndfl	RU						not replayed: drives a browser and has no no-network switch
+frozen bundle	RW_rra	RW						not replayed: drives a browser and has no no-network switch
+frozen bundle	RW_rracitlumpsu	RW	114	114	0	0	0	every case the same
+frozen bundle	RW_rracitrealr	RW	120	120	0	0	0	every case the same
+frozen bundle	RW_rracitrealr2	RW	120	120	0	0	0	every case the same
+frozen bundle	RW_rrapitlumpsu	RW	119	119	0	0	0	every case the same
+frozen bundle	RW_rrapitrealr	RW	120	120	0	0	0	every case the same
+frozen bundle	RW_rratranslate	RW	117	117	0	0	0	every case the same
+frozen bundle	RW_rratranslate10	RW	120	120	0	0	0	every case the same
+frozen bundle	RW_rratranslate11	RW						not replayed: drives a browser and has no no-network switch
+frozen bundle	RW_rratranslate2	RW	120	120	0	0	0	every case the same
+frozen bundle	RW_rratranslate3	RW						not replayed: drives a browser and has no no-network switch
+frozen bundle	RW_rratranslate4	RW	119	119	0	0	0	every case the same
+frozen bundle	RW_rratranslate5	RW	120	120	0	0	0	every case the same
+frozen bundle	RW_rratranslate6	RW						not replayed: drives a browser and has no no-network switch
+frozen bundle	RW_rratranslate7	RW	0	0	0	0	0	no comparable case
+frozen bundle	RW_rratranslate8	RW						not replayed: drives a browser and has no no-network switch
+frozen bundle	RW_rratranslate9	RW	119	119	0	0	0	every case the same
+frozen bundle	RW_rravatcalcul	RW	120	120	0	0	0	every case the same
+frozen bundle	SA_zakaty	SA	0	0	0	0	0	no comparable case
+frozen bundle	SB_flsinpforgsb2	SB	8	8	0	0	0	every case the same
+frozen bundle	SB_ird1weeklyp	SB	29	29	0	0	0	every case the same
+frozen bundle	SB_ird2fortnigh	SB	38	38	0	0	0	every case the same
+frozen bundle	SB_ird3bimonth	SB	38	38	0	0	0	every case the same
+frozen bundle	SB_ird4monthly	SB	39	39	0	0	0	every case the same
+frozen bundle	SB_irdinstantta	SB	35	35	0	0	0	every case the same
+frozen bundle	SC_srctaxcalcul	SC	9	9	0	0	0	every case the same
+frozen bundle	SC_srctaxcalcul2	SC	120	120	0	0	0	every case the same
+frozen bundle	SE_oecd	SE	8	8	0	0	0	every case the same
+frozen bundle	SE_skatteverket	SE	120	120	0	0	0	every case the same
+frozen bundle	SE_skatteverket_4c64	SE	40	40	0	0	0	every case the same
+frozen bundle	SG_cpf	SG	116	116	0	0	0	every case the same
+frozen bundle	SG_flcpfgovsg0	SG	116	116	0	0	0	every case the same
+frozen bundle	SG_flcpfgovsg1	SG	35	35	0	0	0	every case the same
+frozen bundle	SG_flcpfgovsg2	SG						not replayed: drives a browser and has no no-network switch
+frozen bundle	SG_iras	SG	16	16	0	0	0	every case the same
+frozen bundle	SG_irasinteractiv	SG	29	29	0	0	0	every case the same
+frozen bundle	SG_irasnonreside	SG	18	18	0	0	0	every case the same
+frozen bundle	SG_irassampleinc	SG	1	1	0	0	0	every case the same
+frozen bundle	SG_irastaxcalcul5	SG	22	22	0	0	0	every case the same
+frozen bundle	SG_mytaxdefaultas	SG	15	15	0	0	0	every case the same
+frozen bundle	SG_mytaxdefaultas2	SG	20	20	0	0	0	every case the same
+frozen bundle	SG_mytaxdefaultas3	SG	20	20	0	0	0	every case the same
+frozen bundle	SG_mytaxinteractiv	SG	29	29	0	0	0	every case the same
+frozen bundle	SI_oecd	SI	8	8	0	0	0	every case the same
+frozen bundle	SK_oecd	SK	8	8	0	0	0	every case the same
+frozen bundle	SK_vszp	SK						not replayed: drives a browser and has no no-network switch
+frozen bundle	SK_vszpkalkulacka2	SK						not replayed: drives a browser and has no no-network switch
+frozen bundle	SN_dgid	SN	0	0	0	0	0	no comparable case
+frozen bundle	SO_mof	SO	18	18	0	0	0	every case the same
+frozen bundle	SO_mof_0e42	SO	14	14	0	0	0	every case the same
+frozen bundle	SV_flmhgobsv0	SV	24	24	0	0	0	every case the same
+frozen bundle	TH_dmytaxsurvform	TH	14	14	0	0	0	every case the same
+frozen bundle	TH_rdpit2026	TH	14	14	0	0	0	every case the same
+frozen bundle	TL_flattlgovtl0	TL	10	10	0	0	0	every case the same
+frozen bundle	TL_flattlgovtl1	TL	7	7	0	0	0	every case the same
+frozen bundle	TM_customs	TM	25	25	0	0	0	every case the same
+frozen bundle	TM_customsexport2	TM	9	9	0	0	0	every case the same
+frozen bundle	TM_customsimport	TM	16	16	0	0	0	every case the same
+frozen bundle	TM_customsimport2	TM	16	16	0	0	0	every case the same
+frozen bundle	TM_customstransit	TM	11	11	0	0	0	every case the same
+frozen bundle	TM_customstransit2	TM	11	11	0	0	0	every case the same
+frozen bundle	TR_dijitalmtvhesapla	TR	24	24	0	0	0	every case the same
+frozen bundle	TR_dijitalsmmmeslekm	TR	60	60	0	0	0	every case the same
+frozen bundle	TR_gib	TR	61	61	0	0	0	every case the same
+frozen bundle	TR_gib_2026	TR	61	61	0	0	0	every case the same
+frozen bundle	TR_gib_843a	TR	9	9	0	0	0	every case the same
+frozen bundle	TR_oecd	TR	8	8	0	0	0	every case the same
+frozen bundle	TT_ird	TT	15	15	0	0	0	every case the same
+frozen bundle	TW_bli	TW						not replayed: drives a browser and has no no-network switch
+frozen bundle	TW_dof	TW						not replayed: drives a browser and has no no-network switch
+frozen bundle	TW_etax	TW	118	118	0	0	0	every case the same
+frozen bundle	TW_etaxvlt	TW	30	30	0	0	0	every case the same
+frozen bundle	TW_flnettaxnatg5	TW	11	11	0	0	0	every case the same
+frozen bundle	TW_flnettaxnatg6	TW	29	29	0	0	0	every case the same
+frozen bundle	TW_flnettaxnatg7	TW	10	10	0	0	0	every case the same
+frozen bundle	TW_flnhigovtw4	TW	25	25	0	0	0	every case the same
+frozen bundle	TW_flntbcagovtw1	TW	40	40	0	0	0	every case the same
+frozen bundle	TZ_tra	TZ	18	18	0	0	0	every case the same
+frozen bundle	TZ_trapaye	TZ	23	23	0	0	0	every case the same
+frozen bundle	TZ_trapayeznz	TZ						not replayed: drives a browser and has no no-network switch
+frozen bundle	UK_flgovuk3	GB	11	11	0	0	0	every case the same
+frozen bundle	UK_hmrc_paye	GB	120	120	0	0	0	every case the same
+frozen bundle	UK_oecd	GB	8	8	0	0	0	every case the same
+frozen bundle	UK_wra	GB						not replayed: drives a browser and has no no-network switch
+frozen bundle	US_businesstools	US	120	0	120	0	0	differs
+frozen bundle	US_ca_2026	US	60	60	0	0	0	every case the same
+frozen bundle	US_culvercity	US	112	112	0	0	0	every case the same
+frozen bundle	US_dam1802emr030	US	36	0	36	0	0	differs
+frozen bundle	US_dorportalwith	US	3	0	3	0	0	differs
+frozen bundle	US_dorrates	US	0	0	0	0	0	no comparable case
+frozen bundle	US_dorsc1040tt2	US	36	0	36	0	0	differs
+frozen bundle	US_dorsc1040tt22	US	36	0	36	0	0	differs
+frozen bundle	US_dorsc1040tt23	US	36	0	36	0	0	differs
+frozen bundle	US_dorsc1040tt24	US	36	0	36	0	0	differs
+frozen bundle	US_dorsc1040tt25	US	36	0	36	0	0	differs
+frozen bundle	US_dorsc1040tt26	US	36	0	36	0	0	differs
+frozen bundle	US_dorsc1040tt27	US	44	0	44	0	0	differs
+frozen bundle	US_dorsc1040tt28	US	44	0	44	0	0	differs
+frozen bundle	US_dorwh1603202	US	22	0	22	0	0	differs
+frozen bundle	US_dorwh16032022	US	16	16	0	0	0	every case the same
+frozen bundle	US_dorwithholdin	US	38	38	0	0	0	every case the same
+frozen bundle	US_dorwithholdin10	US	32	0	32	0	0	differs
+frozen bundle	US_dorwithholdin12	US	48	48	0	0	0	every case the same
+frozen bundle	US_dorwithholdin2	US	38	0	38	0	0	differs
+frozen bundle	US_dorwithholdin3	US	38	0	38	0	0	differs
+frozen bundle	US_dorwithholdin4	US	38	0	38	0	0	differs
+frozen bundle	US_dorwithholdin5	US	42	0	42	0	0	differs
+frozen bundle	US_dorwithholdin6	US	38	0	38	0	0	differs
+frozen bundle	US_dorwithholdin7	US	38	38	0	0	0	every case the same
+frozen bundle	US_dorwithholdin8	US	40	0	40	0	0	differs
+frozen bundle	US_dorwithholdin9	US	32	0	32	0	0	differs
+frozen bundle	US_eservices	US	14	14	0	0	0	every case the same
+frozen bundle	US_eservices2	US	0	0	0	0	0	no comparable case
+frozen bundle	US_ia_2026	US	54	54	0	0	0	every case the same
+frozen bundle	US_irs_1c16	US	48	48	0	0	0	every case the same
+frozen bundle	US_irs_1c16_2026	US	48	48	0	0	0	every case the same
+frozen bundle	US_irs_9168	US	21	21	0	0	0	every case the same
+frozen bundle	US_irsirswithho	US	38	38	0	0	0	every case the same
+frozen bundle	US_ksrevenueiitables02	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables03	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables04	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables05	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables06	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables07	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables08	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables09	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables10	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables11	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenueiitables12	US	40	0	40	0	0	differs
+frozen bundle	US_ksrevenuewhtablesp	US	36	0	36	0	0	differs
+frozen bundle	US_marylandtaxes	US	120	0	120	0	0	differs
+frozen bundle	US_marylandtaxes_2026	US	120	120	0	0	0	every case the same
+frozen bundle	US_ms_2026	US	48	48	0	0	0	every case the same
+frozen bundle	US_mytax04sj9cpyk2	US	120	0	120	0	0	differs
+frozen bundle	US_mytax04sj9cpyk3	US	19	19	0	0	0	every case the same
+frozen bundle	US_mytaxindivinco	US	120	0	120	0	0	differs
+frozen bundle	US_ncdor2026indiv	US	57	57	0	0	0	every case the same
+frozen bundle	US_ny_2026	US	34	34	0	0	0	every case the same
+frozen bundle	US_oecd	US	8	8	0	0	0	every case the same
+frozen bundle	US_ok_2026	US	36	36	0	0	0	every case the same
+frozen bundle	US_p15t	US	37	37	0	0	0	every case the same
+frozen bundle	US_pa	US	18	18	0	0	0	every case the same
+frozen bundle	US_revenue_de_2026	US	60	60	0	0	0	every case the same
+frozen bundle	US_revenue_wi_2026	US	60	60	0	0	0	every case the same
+frozen bundle	US_revenueemployers	US	40	0	40	0	0	differs
+frozen bundle	US_revenueestatetax	US	14	14	0	0	0	every case the same
+frozen bundle	US_revenuefilmontanaem	US	48	48	0	0	0	every case the same
+frozen bundle	US_revenuelegenddru	US	12	12	0	0	0	every case the same
+frozen bundle	US_revenuelouisiana	US	39	0	39	0	0	differs
+frozen bundle	US_revenuewithholdin	US	93	93	0	0	0	every case the same
+frozen bundle	US_sastc	US	101	101	0	0	0	every case the same
+frozen bundle	US_taxd18table	US	40	0	40	0	0	differs
+frozen bundle	US_taxd25table	US	34	0	34	0	0	differs
+frozen bundle	US_taxemployerw2	US	40	0	40	0	0	differs
+frozen bundle	US_taxemployerw2_2026	US	40	40	0	0	0	every case the same
+frozen bundle	US_taxemployerw3	US	40	0	40	0	0	differs
+frozen bundle	US_taxgastaxra	US	8	8	0	0	0	every case the same
+frozen bundle	US_taxhs1222022	US	22	22	0	0	0	every case the same
+frozen bundle	US_taxincometax	US	118	0	118	0	0	differs
+frozen bundle	US_taxit201i2022	US	40	0	40	0	0	differs
+frozen bundle	US_taxspousetax	US	17	17	0	0	0	every case the same
+frozen bundle	US_taxtaxtables	US	40	0	40	0	0	differs
+frozen bundle	US_taxvermonttax	US	38	0	38	0	0	differs
+frozen bundle	US_twe	US	38	38	0	0	0	every case the same
+frozen bundle	US_virginia	US	19	19	0	0	0	every case the same
+frozen bundle	US_wa_8d5f	US	19	19	0	0	0	every case the same
+frozen bundle	US_wa_8d5f_2026	US	8	8	0	0	0	every case the same
+frozen bundle	UY_gub	UY	6	6	0	0	0	every case the same
+frozen bundle	ZA_flsarsgovza0	ZA	30	30	0	0	0	every case the same
+frozen bundle	ZA_flsarsgovza1	ZA	40	40	0	0	0	every case the same
+frozen bundle	ZA_flsarsgovza1x	ZA	36	36	0	0	0	every case the same
+frozen bundle	ZA_flsarsgovza1xx	ZA	36	36	0	0	0	every case the same
+frozen bundle	ZA_flsarsgovza1xxx	ZA	36	36	0	0	0	every case the same
+frozen bundle	ZA_flsarsgovza3	ZA	11	11	0	0	0	every case the same
+frozen bundle	ZA_sars	ZA	40	40	0	0	0	every case the same
+frozen bundle	ZA_sars_6bc1	ZA	40	40	0	0	0	every case the same
+frozen bundle	ZA_sars_f9c1	ZA	40	40	0	0	0	every case the same
+frozen bundle	ZA_sarsdividends	ZA	42	42	0	0	0	every case the same
+frozen bundle	ZA_sarstabcalc01	ZA	10	10	0	0	0	every case the same
+frozen bundle	ZA_sarstabcalc02	ZA	8	8	0	0	0	every case the same
+frozen bundle	ZA_sarstimeappor	ZA	8	8	0	0	0	every case the same
+frozen bundle	ZM_paye_calc	ZM	11	11	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables10	ZW	18	18	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables11	ZW	18	18	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables12	ZW	25	25	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables13	ZW	18	18	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables14	ZW	19	19	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables15	ZW	16	16	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables16	ZW	15	15	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables17	ZW	14	14	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables18	ZW	14	14	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables19	ZW	14	14	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables2	ZW	25	25	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables20	ZW	12	12	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables21	ZW	15	15	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables5	ZW	14	14	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables6	ZW	12	12	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables7	ZW	25	25	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables8	ZW	18	18	0	0	0	every case the same
+frozen bundle	ZW_zimrataxtables9	ZW	14	14	0	0	0	every case the same
+kept builds	AD_flimpostosad0	AD	22	22	0	0	0	every case the same
+kept builds	AE_ftavat	AE	12	12	0	0	0	every case the same
+kept builds	AG_ird_9181	AG	12	12	0	0	0	every case the same
+kept builds	AG_irdappendixa	AG	12	12	0	0	0	every case the same
+kept builds	AG_irdappendixa2	AG	12	12	0	0	0	every case the same
+kept builds	AO_flquiosqueag0	AO	20	20	0	0	0	every case the same
+kept builds	AO_flquiosqueag1	AO						not replayed: drives a browser and has no no-network switch
+kept builds	AR_rg830	AR						not replayed: drives a browser and has no no-network switch
+kept builds	AT_haude	AT	120	120	0	0	0	every case the same
+kept builds	AT_oecd	AT	8	8	0	0	0	every case the same
+kept builds	AT_sozialverstarifrechn	AT	12	12	0	0	0	every case the same
+kept builds	AU_amunwdltaxca	AU	32	32	0	0	0	every case the same
+kept builds	AU_amunwdprtcal	AU	15	15	0	0	0	every case the same
+kept builds	AU_amunwdptcalc	AU	15	15	0	0	0	every case the same
+kept builds	AU_amunwdptcalc2	AU	14	14	0	0	0	every case the same
+kept builds	AU_amunwdtfrcal	AU	30	30	0	0	0	every case the same
+kept builds	AU_amunwdutical	AU	0	0	0	0	0	no comparable case
+kept builds	AU_apps09cdlphp	AU	116	116	0	0	0	every case the same
+kept builds	AU_apps09fhbaphp	AU	104	104	0	0	0	every case the same
+kept builds	AU_apps09landtaxph	AU	12	12	0	0	0	every case the same
+kept builds	AU_apps09surcharged	AU	120	120	0	0	0	every case the same
+kept builds	AU_ebusinessemergency	AU	24	24	0	0	0	every case the same
+kept builds	AU_ebusinesslandtax	AU	20	20	0	0	0	every case the same
+kept builds	AU_ebusinessvacantland	AU	12	12	0	0	0	every case the same
+kept builds	AU_flatogovau1	AU	17	17	0	0	0	every case the same
+kept builds	AU_flatogovau2	AU	17	17	0	0	0	every case the same
+kept builds	AU_moneysmart	AU						not replayed: drives a browser and has no no-network switch
+kept builds	AU_nsw	AU	120	120	0	0	0	every case the same
+kept builds	AU_nsw_fb9c	AU	107	107	0	0	0	every case the same
+kept builds	AU_oecd	AU	8	8	0	0	0	every case the same
+kept builds	AU_qroconcession	AU	28	28	0	0	0	every case the same
+kept builds	AU_qrorates	AU	19	19	0	0	0	every case the same
+kept builds	AU_qrorates2	AU	29	29	0	0	0	every case the same
+kept builds	AU_qrorates3	AU	14	14	0	0	0	every case the same
+kept builds	AU_qroratesthre	AU	15	15	0	0	0	every case the same
+kept builds	AU_qrotransferd	AU	120	120	0	0	0	every case the same
+kept builds	AU_qrotransferd2	AU	120	120	0	0	0	every case the same
+kept builds	AU_qrotransferd_2026	AU	120	120	0	0	0	every case the same
+kept builds	AU_revenuelevyrates	AU	0	0	0	0	0	no comparable case
+kept builds	AU_revenuepastthres	AU	42	42	0	0	0	every case the same
+kept builds	AU_revenueratesand	AU	12	12	0	0	0	every case the same
+kept builds	AU_revenuesa202627ge	AU	9	9	0	0	0	every case the same
+kept builds	AU_revenuesa202627tr	AU	10	10	0	0	0	every case the same
+kept builds	AU_revenuesa_2026	AU	60	60	0	0	0	every case the same
+kept builds	AU_sa	AU	0	0	0	0	0	no comparable case
+kept builds	AU_simple	AU	17	17	0	0	0	every case the same
+kept builds	AU_sromotorvehi	AU	107	107	0	0	0	every case the same
+kept builds	AU_sropensioner	AU	73	73	0	0	0	every case the same
+kept builds	AU_taxtab	AU	36	36	0	0	0	every case the same
+kept builds	AU_trocalculator	AU	28	28	0	0	0	every case the same
+kept builds	AU_trocalculator2	AU	14	14	0	0	0	every case the same
+kept builds	AU_trocalculator3	AU	110	110	0	0	0	every case the same
+kept builds	AU_trocalculator3_2026	AU	110	110	0	0	0	every case the same
+kept builds	AU_troduty	AU	25	25	0	0	0	every case the same
+kept builds	AU_troduty_2026	AU	108	108	0	0	0	every case the same
+kept builds	AU_tromultiplepr	AU	21	21	0	0	0	every case the same
+kept builds	AU_twc	AU	48	48	0	0	0	every case the same
+kept builds	AU_vic	AU	119	119	0	0	0	every case the same
+kept builds	AU_vic_2026	AU	119	119	0	0	0	every case the same
+kept builds	AU_wa_2026	AU	63	63	0	0	0	every case the same
+kept builds	AZ_flnewetaxesg1	AZ	20	20	0	0	0	every case the same
+kept builds	BB_c3fe3	BB	34	34	0	0	0	every case the same
+kept builds	BD_it_circular_2026	BD	21	21	0	0	0	every case the same
+kept builds	BD_it_guide_2026	BD	24	24	0	0	0	every case the same
+kept builds	BD_nbrvat	BD	16	16	0	0	0	every case the same
+kept builds	BE_finances700bareme	BE	40	40	0	0	0	every case the same
+kept builds	BE_finances700bareme2	BE	40	40	0	0	0	every case the same
+kept builds	BE_finances700bareme3	BE	40	40	0	0	0	every case the same
+kept builds	BE_finances700bareme4	BE	40	40	0	0	0	every case the same
+kept builds	BE_finances700bareme5	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesbarc3a8m	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesbarc3a8m2	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesbarmes20	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesbarmes202	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesbarmes203	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesschaal1012	BE	40	40	0	0	0	every case the same
+kept builds	BE_financesschaal1512	BE	40	40	0	0	0	every case the same
+kept builds	BE_financessimulateur	BE	33	33	0	0	0	every case the same
+kept builds	BE_minfin	BE						not replayed: drives a browser and has no no-network switch
+kept builds	BE_oecd	BE	8	8	0	0	0	every case the same
+kept builds	BR_fazenda	BR						not replayed: drives a browser and has no no-network switch
+kept builds	BR_fazendaacessara	BR	98	98	0	0	0	every case the same
+kept builds	BR_flgovbr0	BR	4	4	0	0	0	every case the same
+kept builds	BR_flgovbr1	BR						not replayed: drives a browser and has no no-network switch
+kept builds	BR_pe	BR	119	119	0	0	0	every case the same
+kept builds	BW_burs	BW	20	20	0	0	0	every case the same
+kept builds	BW_burstaxdownlo	BW	20	20	0	0	0	every case the same
+kept builds	BY_lkflnalogcalc	BY	120	120	0	0	0	every case the same
+kept builds	BY_nalog	BY	120	120	0	0	0	every case the same
+kept builds	CA_brampton	CA	25	25	0	0	0	every case the same
+kept builds	CA_canada	CA	17	17	0	0	0	every case the same
+kept builds	CA_canada_16de	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_8895	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_8beb	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_9279	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_a23a	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_bf93	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_d164	CA	20	20	0	0	0	every case the same
+kept builds	CA_canada_f4cc	CA	20	20	0	0	0	every case the same
+kept builds	CA_longueuil	CA	115	115	0	0	0	every case the same
+kept builds	CA_oecd	CA	8	8	0	0	0	every case the same
+kept builds	CA_pdoc	CA	120	120	0	0	0	every case the same
+kept builds	CA_regina	CA	120	120	0	0	0	every case the same
+kept builds	CA_stalbert	CA	15	15	0	0	0	every case the same
+kept builds	CH_1628a	CH	306	306	0	0	0	every case the same
+kept builds	CH_ahvivcalcolode	CH	74	74	0	0	0	every case the same
+kept builds	CH_ahvivcalcolode2	CH	108	108	0	0	0	every case the same
+kept builds	CH_ahvivcalcolode3	CH	61	61	0	0	0	every case the same
+kept builds	CH_ahvivcalculdes	CH	108	108	0	0	0	every case the same
+kept builds	CH_ahvivcalculdes2	CH	17	17	0	0	0	every case the same
+kept builds	CH_ahvivcalculdes3	CH	19	19	0	0	0	every case the same
+kept builds	CH_ahvivnettolohn	CH	17	17	0	0	0	every case the same
+kept builds	CH_ahvivrechnerar	CH	16	16	0	0	0	every case the same
+kept builds	CH_ahvivrechnerni	CH	61	61	0	0	0	every case the same
+kept builds	CH_ahvivrechnerse	CH	74	74	0	0	0	every case the same
+kept builds	CH_ahvivselbststae	CH	17	17	0	0	0	every case the same
+kept builds	CH_aisteuerbere	CH	12	12	0	0	0	every case the same
+kept builds	CH_estv	CH	62	62	0	0	0	every case the same
+kept builds	CH_estv2026	CH	336	336	0	0	0	every case the same
+kept builds	CH_f565d	CH	116	116	0	0	0	every case the same
+kept builds	CH_flahvivch2	CH	16	16	0	0	0	every case the same
+kept builds	CH_fr121756	CH	28	28	0	0	0	every case the same
+kept builds	CH_fr516181	CH	33	33	0	0	0	every case the same
+kept builds	CH_fr516191	CH	42	42	0	0	0	every case the same
+kept builds	CH_fr516201	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr542166	CH	33	33	0	0	0	every case the same
+kept builds	CH_fr542171	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr542176	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr542181	CH	20	20	0	0	0	every case the same
+kept builds	CH_fr542186	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr574966	CH	32	32	0	0	0	every case the same
+kept builds	CH_fr574971	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr574976	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr574981	CH	20	20	0	0	0	every case the same
+kept builds	CH_fr574986	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr583511	CH	26	26	0	0	0	every case the same
+kept builds	CH_fr583531	CH	20	20	0	0	0	every case the same
+kept builds	CH_fr610216	CH	32	32	0	0	0	every case the same
+kept builds	CH_fr610221	CH	36	36	0	0	0	every case the same
+kept builds	CH_fr610226	CH	20	20	0	0	0	every case the same
+kept builds	CH_fr610231	CH	40	40	0	0	0	every case the same
+kept builds	CH_fr610236	CH	40	40	0	0	0	every case the same
+kept builds	CH_frcalculerl	CH	105	105	0	0	0	every case the same
+kept builds	CH_gecalculette	CH	47	47	0	0	0	every case the same
+kept builds	CH_getelecharge	CH	8	8	0	0	0	every case the same
+kept builds	CH_getelecharge2	CH	8	8	0	0	0	every case the same
+kept builds	CH_jurabaremebe	CH	38	38	0	0	0	every case the same
+kept builds	CH_jurabaremebe2	CH	38	38	0	0	0	every case the same
+kept builds	CH_jurabaremebe3	CH	38	38	0	0	0	every case the same
+kept builds	CH_jurabaremebe4	CH	38	38	0	0	0	every case the same
+kept builds	CH_jurabaremece	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremece2	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremece3	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremece4	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremedes	CH	10	10	0	0	0	every case the same
+kept builds	CH_jurabaremedes3	CH	10	10	0	0	0	every case the same
+kept builds	CH_jurabaremege	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremege2	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremege3	CH	21	21	0	0	0	every case the same
+kept builds	CH_jurabaremege4	CH	21	21	0	0	0	every case the same
+kept builds	CH_jurabaremesa0	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremesa02	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremesa03	CH	40	40	0	0	0	every case the same
+kept builds	CH_jurabaremesa04	CH	40	40	0	0	0	every case the same
+kept builds	CH_necalculette	CH	81	81	0	0	0	every case the same
+kept builds	CH_nesccobarem	CH	40	40	0	0	0	every case the same
+kept builds	CH_nesccobarem10	CH	40	40	0	0	0	every case the same
+kept builds	CH_nesccobarem13	CH	44	44	0	0	0	every case the same
+kept builds	CH_nesccobarem14	CH	48	48	0	0	0	every case the same
+kept builds	CH_nesccobarem15	CH	48	48	0	0	0	every case the same
+kept builds	CH_nesccobarem2	CH	40	40	0	0	0	every case the same
+kept builds	CH_nesccobarem3	CH	41	41	0	0	0	every case the same
+kept builds	CH_nesccobarem4	CH	42	42	0	0	0	every case the same
+kept builds	CH_nesccobarem5	CH	40	40	0	0	0	every case the same
+kept builds	CH_nesccobarem6	CH	44	44	0	0	0	every case the same
+kept builds	CH_nesccobarem7	CH	46	46	0	0	0	every case the same
+kept builds	CH_nesccobarem8	CH	43	43	0	0	0	every case the same
+kept builds	CH_nesccobarem9	CH	41	41	0	0	0	every case the same
+kept builds	CH_nesccocalcu	CH	11	11	0	0	0	every case the same
+kept builds	CH_oecd	CH	8	8	0	0	0	every case the same
+kept builds	CH_portaltaxcalcul	CH	108	108	0	0	0	every case the same
+kept builds	CH_sccoonline	CH	112	112	0	0	0	every case the same
+kept builds	CH_sccoonline2	CH	80	80	0	0	0	every case the same
+kept builds	CH_sgkapitallei	CH	30	30	0	0	0	every case the same
+kept builds	CH_steuerncalculator	CH						not replayed: drives a browser and has no no-network switch
+kept builds	CH_steuerneinkommens	CH	76	76	0	0	0	every case the same
+kept builds	CH_steuernkapitalges	CH						not replayed: drives a browser and has no no-network switch
+kept builds	CH_steuernkapitallei	CH	43	43	0	0	0	every case the same
+kept builds	CH_steuernliquidatio	CH	66	66	0	0	0	every case the same
+kept builds	CH_steuernvereinest	CH	97	97	0	0	0	every case the same
+kept builds	CH_sz87568758	CH						not replayed: sweep file without an adapter
+kept builds	CH_sz875687582	CH	75	75	0	0	0	every case the same
+kept builds	CH_sz875687583	CH	106	106	0	0	0	every case the same
+kept builds	CH_taxcalceingabeggs	CH	94	94	0	0	0	every case the same
+kept builds	CH_taxcalceingabejp	CH	18	18	0	0	0	every case the same
+kept builds	CH_taxcalceingabekap	CH	60	60	0	0	0	every case the same
+kept builds	CH_taxcalceingabenp	CH	12	12	0	0	0	every case the same
+kept builds	CH_taxcalculaordinary	CH	11	11	0	0	0	every case the same
+kept builds	CH_ticalcolator	CH	110	110	0	0	0	every case the same
+kept builds	CH_ticalcoloim	CH	97	97	0	0	0	every case the same
+kept builds	CH_tiisui	CH	93	93	0	0	0	every case the same
+kept builds	CH_vs7107a82fd	CH	39	39	0	0	0	every case the same
+kept builds	CH_zh	CH	63	63	0	0	0	every case the same
+kept builds	CL_flspensiones0	CL	27	27	0	0	0	every case the same
+kept builds	CL_oecd	CL	8	8	0	0	0	every case the same
+kept builds	CL_previsionsocial	CL	120	120	0	0	0	every case the same
+kept builds	CM_impots	CM	26	26	0	0	0	every case the same
+kept builds	CM_impotsbareme20t	CM	21	21	0	0	0	every case the same
+kept builds	CN-MO_dsf	MO						not replayed: drives a browser and has no no-network switch
+kept builds	CN_satsmallprofit	CN	13	13	0	0	0	every case the same
+kept builds	CO_dian	CO	8	8	0	0	0	every case the same
+kept builds	CO_oecd	CO	8	8	0	0	0	every case the same
+kept builds	CO_ugpp	CO						not replayed: drives a browser and has no no-network switch
+kept builds	CR_oecd	CR	8	8	0	0	0	every case the same
+kept builds	CY_flportaldlsm1	CY	105	105	0	0	0	every case the same
+kept builds	CY_fltaxtoolsmo0	CY	39	39	0	0	0	every case the same
+kept builds	CZ_mf	CZ						not replayed: drives a browser and has no no-network switch
+kept builds	CZ_mf_2026	CZ	24	24	0	0	0	every case the same
+kept builds	CZ_oecd	CZ	8	8	0	0	0	every case the same
+kept builds	DE_bayern	DE	10	10	0	0	0	every case the same
+kept builds	DE_bayern_5bc5	DE	97	97	0	0	0	every case the same
+kept builds	DE_bayern_5bc5_2026	DE	105	105	0	0	0	every case the same
+kept builds	DE_bmfapi	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfest	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmflst	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuer20251014	DE	30	30	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor10	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor11	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor12	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor13	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor14	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor15	DE	37	37	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor16	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor17	DE	35	35	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor18	DE	9	9	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor19	DE	48	48	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor2	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor20	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor21	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor22	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor23	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor24	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor25	DE	2	2	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor26	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor27	DE	118	118	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor28	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor29	DE	23	23	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor3	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor30	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor31	DE	118	118	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor32	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor33	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor34	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor35	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor36	DE	27	27	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor37	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor38	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor39	DE	6	6	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor4	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor40	DE	24	24	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor41	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor42	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor43	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor44	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor45	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor46	DE	18	18	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor48	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor5	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor53	DE	118	118	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor54	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor55	DE	118	118	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor56	DE	118	118	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor57	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor58	DE	116	116	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor59	DE	76	76	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor6	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuereingabefor60	DE	79	79	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor61	DE	11	11	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor62	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor63	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor64	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor65	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor66	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor67	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor68	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor7	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor8	DE	120	120	0	0	0	every case the same
+kept builds	DE_bmfsteuereingabefor9	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_bmfsteuerrechner_e982	DE	120	120	0	0	0	every case the same
+kept builds	DE_flbmfsteuerr0	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DE_flbundesfina6	DE	12	12	0	0	0	every case the same
+kept builds	DE_lfsteinkommens	DE	120	120	0	0	0	every case the same
+kept builds	DE_lfstprogressio	DE	120	120	0	0	0	every case the same
+kept builds	DE_oecd	DE	8	8	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu	DE	120	120	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu2	DE	117	117	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu3	DE	120	120	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu4	DE	120	120	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu5	DE	120	120	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu6	DE	120	120	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu7	DE	120	120	0	0	0	every case the same
+kept builds	DE_steuerbereaekrformu8	DE	120	120	0	0	0	every case the same
+kept builds	DE_zoll	DE						not replayed: drives a browser and has no no-network switch
+kept builds	DK_flskatdk0	DK	120	120	0	0	0	every case the same
+kept builds	DK_oecd	DK	8	8	0	0	0	every case the same
+kept builds	DK_skat	DK	116	116	0	0	0	every case the same
+kept builds	DM_ird	DM						not replayed: drives a browser and has no no-network switch
+kept builds	DM_ird2018taxt	DM	26	26	0	0	0	every case the same
+kept builds	DZ_irg	DZ	17	17	0	0	0	every case the same
+kept builds	DZ_irgtab	DZ	17	17	0	0	0	every case the same
+kept builds	EC_herencias_tablas_2026	EC	16	16	0	0	0	every case the same
+kept builds	EC_ir_tablas_2026	EC	21	21	0	0	0	every case the same
+kept builds	EC_sricalculador	EC	40	40	0	0	0	every case the same
+kept builds	EE_avalikmootorsoid	EE	96	96	0	0	0	every case the same
+kept builds	EE_emta	EE	14	14	0	0	0	every case the same
+kept builds	EE_oecd	EE	8	8	0	0	0	every case the same
+kept builds	ES_aeat	ES	120	120	0	0	0	every case the same
+kept builds	ES_flsegsociale4	ES	23	23	0	0	0	every case the same
+kept builds	ES_oecd	ES	8	8	0	0	0	every case the same
+kept builds	ES_portal04sj9cpyk	ES	15	15	0	0	0	every case the same
+kept builds	ES_portal04sj9cpyk2	ES						not replayed: drives a browser and has no no-network switch
+kept builds	ES_portalcalculador	ES	120	120	0	0	0	every case the same
+kept builds	ES_ssaut	ES						not replayed: drives a browser and has no no-network switch
+kept builds	FI_avoinomave	FI	24	24	0	0	0	every case the same
+kept builds	FI_avoinomave2	FI	9	9	0	0	0	every case the same
+kept builds	FI_avoinomave3	FI	5	5	0	0	0	every case the same
+kept builds	FI_avoinomave4	FI	120	120	0	0	0	every case the same
+kept builds	FI_avoinomave6	FI	18	18	0	0	0	every case the same
+kept builds	FI_avoinomave7	FI	13	13	0	0	0	every case the same
+kept builds	FI_avoinomave9	FI	19	19	0	0	0	every case the same
+kept builds	FI_finlex	FI	40	40	0	0	0	every case the same
+kept builds	FI_finlex_010c	FI	22	22	0	0	0	every case the same
+kept builds	FI_flverofi6	FI	115	115	0	0	0	every case the same
+kept builds	FI_oecd	FI	8	8	0	0	0	every case the same
+kept builds	FI_veroalarajahuo	FI	14	14	0	0	0	every case the same
+kept builds	FI_veroarvonlisc	FI	120	120	0	0	0	every case the same
+kept builds	FI_veroarvsskatte	FI	117	117	0	0	0	every case the same
+kept builds	FI_veroasunnonmy	FI	14	14	0	0	0	every case the same
+kept builds	FI_verocalculator3	FI	14	14	0	0	0	every case the same
+kept builds	FI_verogifttaxc	FI	59	59	0	0	0	every case the same
+kept builds	FI_verohushallsav	FI	16	16	0	0	0	every case the same
+kept builds	FI_veroinheritanc	FI	117	117	0	0	0	every case the same
+kept builds	FI_verokotitalous	FI	14	14	0	0	0	every case the same
+kept builds	FI_verolahjaverol	FI	115	115	0	0	0	every case the same
+kept builds	FI_veromomsraknar	FI	120	120	0	0	0	every case the same
+kept builds	FI_veroperintover	FI	117	117	0	0	0	every case the same
+kept builds	FI_veroraknarenf	FI	112	112	0	0	0	every case the same
+kept builds	FI_verotransfert	FI	115	115	0	0	0	every case the same
+kept builds	FI_verovarainsiir	FI	115	115	0	0	0	every case the same
+kept builds	FR_anil	FR	12	12	0	0	0	every case the same
+kept builds	FR_fltravailgou3	FR	120	120	0	0	0	every case the same
+kept builds	FR_monentrepartisteau	FR	118	118	0	0	0	every case the same
+kept builds	FR_monentrepauxiliaire	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepavocat	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepcessation	FR	78	78	0	0	0	every case the same
+kept builds	FR_monentrepchirurgien	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepcipav	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepdividendes	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepentreprise	FR	120	120	0	0	0	every case the same
+kept builds	FR_monentrepeurl	FR	120	120	0	0	0	every case the same
+kept builds	FR_monentrepexpertcom	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepimpotsoci	FR	120	120	0	0	0	every case the same
+kept builds	FR_monentrepmedecin	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentreppharmacien	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepprofession	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepsagefemme	FR						not replayed: drives a browser and has no no-network switch
+kept builds	FR_monentrepsasu	FR	120	120	0	0	0	every case the same
+kept builds	FR_oecd	FR	8	8	0	0	0	every case the same
+kept builds	FR_servicepublic	FR	29	29	0	0	0	every case the same
+kept builds	FR_servicepublic_a618	FR	19	19	0	0	0	every case the same
+kept builds	FR_simulateur2024	FR	108	108	0	0	0	every case the same
+kept builds	FR_simulateur2027	FR	120	120	0	0	0	every case the same
+kept builds	FR_simulateurcalculimp	FR	120	120	0	0	0	every case the same
+kept builds	FR_simulateurindexhtm	FR	120	120	0	0	0	every case the same
+kept builds	FR_simulateurindexhtm2	FR	120	120	0	0	0	every case the same
+kept builds	FR_simulateurindexhtm3	FR	21	21	0	0	0	every case the same
+kept builds	FR_urssaf	FR	120	120	0	0	0	every case the same
+kept builds	FR_urssafae	FR	48	48	0	0	0	every case the same
+kept builds	FR_urssafind	FR	120	120	0	0	0	every case the same
+kept builds	GB_flgovuk2	GB	14	14	0	0	0	every case the same
+kept builds	GB_flgovuk2_2026	GB	14	14	0	0	0	every case the same
+kept builds	GB_flgovuk6	GB	27	27	0	0	0	every case the same
+kept builds	GB_flgovuk7	GB	13	13	0	0	0	every case the same
+kept builds	GB_flgovuk8	GB	37	37	0	0	0	every case the same
+kept builds	GB_flgovuk9	GB	4	4	0	0	0	every case the same
+kept builds	GB_fltaxservice5	GB	116	116	0	0	0	every case the same
+kept builds	GB_hmrcdir	GB	81	81	0	0	0	every case the same
+kept builds	GB_hmrcni	GB	119	119	0	0	0	every case the same
+kept builds	GB_revenuefirsttime	GB	22	22	0	0	0	every case the same
+kept builds	GB_revenuelbttlease	GB	120	120	0	0	0	every case the same
+kept builds	GB_revenuelbttprope	GB	117	117	0	0	0	every case the same
+kept builds	GB_ukchildbene	GB	87	87	0	0	0	every case the same
+kept builds	GB_ukinheritanc	GB	24	24	0	0	0	every case the same
+kept builds	GB_ukothervehi	GB	29	29	0	0	0	every case the same
+kept builds	GB_ukprint	GB	37	37	0	0	0	every case the same
+kept builds	GB_ukratesfor	GB	14	14	0	0	0	every case the same
+kept builds	GB_ukselfasses	GB	120	120	0	0	0	every case the same
+kept builds	GE_rs	GE	133	133	0	0	0	every case the same
+kept builds	GG_2026impac	GG						not replayed: drives a browser and has no no-network switch
+kept builds	GH_flgragovgh0	GH	17	17	0	0	0	every case the same
+kept builds	GH_grapayasyou	GH	120	120	0	0	0	every case the same
+kept builds	GH_grapersonali	GH	12	12	0	0	0	every case the same
+kept builds	GH_gravalueadde	GH	120	120	0	0	0	every case the same
+kept builds	GR_flgovgr0	GR	22	22	0	0	0	every case the same
+kept builds	GR_oecd	GR	4	4	0	0	0	every case the same
+kept builds	GT_flportalsatg0	GT	19	19	0	0	0	every case the same
+kept builds	GY_19592	GY	15	15	0	0	0	every case the same
+kept builds	GY_gra	GY						not replayed: drives a browser and has no no-network switch
+kept builds	GY_graincometax	GY						not replayed: drives a browser and has no no-network switch
+kept builds	GY_graincometax2	GY	120	120	0	0	0	every case the same
+kept builds	GY_graratesand	GY	8	8	0	0	0	every case the same
+kept builds	GY_graratescalc2	GY	12	12	0	0	0	every case the same
+kept builds	HK_flirdgovhk0	HK						not replayed: drives a browser and has no no-network switch
+kept builds	HN_sar	HN	36	36	0	0	0	every case the same
+kept builds	HN_sarx	HN	36	36	0	0	0	every case the same
+kept builds	HN_sarxx	HN	36	36	0	0	0	every case the same
+kept builds	HN_sarxxx	HN	36	36	0	0	0	every case the same
+kept builds	HR_flcarinagovh1	HR	98	98	0	0	0	every case the same
+kept builds	HR_flporeznaupr0	HR						not replayed: drives a browser and has no no-network switch
+kept builds	HR_flporeznaupr0x	HR	120	120	0	0	0	every case the same
+kept builds	HR_flporeznaupr0xx	HR						not replayed: drives a browser and has no no-network switch
+kept builds	HR_poreznaup3967	HR						not replayed: drives a browser and has no no-network switch
+kept builds	HR_poreznauprava	HR	8	8	0	0	0	every case the same
+kept builds	HR_poreznaupravax	HR	120	120	0	0	0	every case the same
+kept builds	HU_flnavgovhu0	HU	15	15	0	0	0	every case the same
+kept builds	HU_flnavgovhu1	HU	15	15	0	0	0	every case the same
+kept builds	HU_flnavgovhu2	HU	11	11	0	0	0	every case the same
+kept builds	HU_navacpid0x142	HU	15	15	0	0	0	every case the same
+kept builds	HU_navacpid0x145	HU	15	15	0	0	0	every case the same
+kept builds	HU_navacpid0x146	HU	15	15	0	0	0	every case the same
+kept builds	HU_navfile2	HU	24	24	0	0	0	every case the same
+kept builds	HU_navfile3	HU	31	31	0	0	0	every case the same
+kept builds	HU_navgepjarmuad	HU	11	11	0	0	0	every case the same
+kept builds	HU_navingkalk	HU	26	26	0	0	0	every case the same
+kept builds	HU_navregisztrac	HU	20	20	0	0	0	every case the same
+kept builds	HU_oecd	HU	8	8	0	0	0	every case the same
+kept builds	ID_cukai_mmea	ID	15	15	0	0	0	every case the same
+kept builds	ID_pph21	ID	23	23	0	0	0	every case the same
+kept builds	IE_flcitizensin0	IE	18	18	0	0	0	every case the same
+kept builds	IE_flgovie1	IE	26	26	0	0	0	every case the same
+kept builds	IE_flmotortaxie5	IE	21	21	0	0	0	every case the same
+kept builds	IE_flrevenueie2	IE	18	18	0	0	0	every case the same
+kept builds	IE_flrevenueie7	IE	21	21	0	0	0	every case the same
+kept builds	IE_oecd	IE	8	8	0	0	0	every case the same
+kept builds	IE_revenue_138f	IE	13	13	0	0	0	every case the same
+kept builds	IL_btl	IL	18	18	0	0	0	every case the same
+kept builds	IL_flbtlgovil3	IL	18	18	0	0	0	every case the same
+kept builds	IL_flgovil0	IL	28	28	0	0	0	every case the same
+kept builds	IL_flgovil4	IL	19	19	0	0	0	every case the same
+kept builds	IL_oecd	IL	8	8	0	0	0	every case the same
+kept builds	IN_delhi	IN	5	5	0	0	0	every case the same
+kept builds	IN_fleportalinc0	IN	15	15	0	0	0	every case the same
+kept builds	IN_flincometaxi1	IN	20	20	0	0	0	every case the same
+kept builds	IN_incometax	IN	11	11	0	0	0	every case the same
+kept builds	IN_itcalc	IN	15	15	0	0	0	every case the same
+kept builds	IS_oecd	IS	8	8	0	0	0	every case the same
+kept builds	IS_rsk	IS						not replayed: drives a browser and has no no-network switch
+kept builds	IS_skatturinn	IS						not replayed: drives a browser and has no no-network switch
+kept builds	IT_oecd	IT	8	8	0	0	0	every case the same
+kept builds	JM_jcawhatsmyd	JM	103	103	0	0	0	every case the same
+kept builds	JO_esnewtaxcalc	JO	99	99	0	0	0	every case the same
+kept builds	JP_b0be4	JP	51	51	0	0	0	every case the same
+kept builds	JP_flkyoukaiken3	JP	40	40	0	0	0	every case the same
+kept builds	JP_flnenkingojp2	JP	32	32	0	0	0	every case the same
+kept builds	JP_flntagojp1	JP	38	38	0	0	0	every case the same
+kept builds	JP_flntagojp4	JP	34	34	0	0	0	every case the same
+kept builds	JP_flntagojp5	JP	29	29	0	0	0	every case the same
+kept builds	JP_flntagojp6	JP	3	3	0	0	0	every case the same
+kept builds	JP_kenpo	JP	40	40	0	0	0	every case the same
+kept builds	JP_nta	JP	38	38	0	0	0	every case the same
+kept builds	JP_oecd	JP	8	8	0	0	0	every case the same
+kept builds	KE_bolt	KE						not replayed: drives a browser and has no no-network switch
+kept builds	KE_kra	KE	8	8	0	0	0	every case the same
+kept builds	KE_krapaye	KE	8	8	0	0	0	every case the same
+kept builds	KE_kravatcalcul	KE	24	24	0	0	0	every case the same
+kept builds	KR_4insure	KR						not replayed: drives a browser and has no no-network switch
+kept builds	KR_flhometaxgok9	KR	12	12	0	0	0	every case the same
+kept builds	KR_flwetaxgokr6	KR	10	10	0	0	0	every case the same
+kept builds	KR_flwetaxgokr8	KR	12	12	0	0	0	every case the same
+kept builds	KR_hometax	KR	120	120	0	0	0	every case the same
+kept builds	KR_ntstab	KR	40	40	0	0	0	every case the same
+kept builds	KR_oecd	KR	8	8	0	0	0	every case the same
+kept builds	KZ_portalcalculator	KZ	16	16	0	0	0	every case the same
+kept builds	KZ_portalcalculator2	KZ	16	16	0	0	0	every case the same
+kept builds	KZ_portalcalculator4	KZ	16	16	0	0	0	every case the same
+kept builds	LI_flllvli0	LI	36	36	0	0	0	every case the same
+kept builds	LR_lracustomses	LR	16	16	0	0	0	every case the same
+kept builds	LS_rslcustom20d	LS	12	12	0	0	0	every case the same
+kept builds	LT_flsodralt1	LT	16	16	0	0	0	every case the same
+kept builds	LT_flsodralt2	LT	19	19	0	0	0	every case the same
+kept builds	LT_flvmilt0	LT	31	31	0	0	0	every case the same
+kept builds	LT_flvmilt4	LT	48	48	0	0	0	every case the same
+kept builds	LT_oecd	LT	8	8	0	0	0	every case the same
+kept builds	LU_acd	LU	113	113	0	0	0	every case the same
+kept builds	LU_fllegiluxpub2	LU	46	46	0	0	0	every case the same
+kept builds	LU_oecd	LU	8	8	0	0	0	every case the same
+kept builds	LV_oecd	LV	8	8	0	0	0	every case the same
+kept builds	MA_flportailtax2	MA	23	23	0	0	0	every case the same
+kept builds	MG_immo_valeur	MG	120	120	0	0	0	every case the same
+kept builds	MG_vehicule_valeur	MG	0	0	0	0	0	no comparable case
+kept builds	MK_customskalkulator	MK	113	113	0	0	0	every case the same
+kept builds	MK_customskalkulator2	MK	113	113	0	0	0	every case the same
+kept builds	MK_customskalkulator3	MK	113	113	0	0	0	every case the same
+kept builds	MK_customskalkulator4	MK	113	113	0	0	0	every case the same
+kept builds	MK_iteuserform	MK	113	113	0	0	0	every case the same
+kept builds	MN_mtaguntax	MN	4	4	0	0	0	every case the same
+kept builds	MN_mtalandtax	MN	114	114	0	0	0	every case the same
+kept builds	MN_mtavehicletax	MN	106	106	0	0	0	every case the same
+kept builds	MO_dsfcptabela	MO	25	25	0	0	0	every case the same
+kept builds	MO_dsfcptabela2	MO	26	26	0	0	0	every case the same
+kept builds	MO_dsfcptabela3	MO	24	24	0	0	0	every case the same
+kept builds	MT_flcfrgovmt0	MT	43	43	0	0	0	every case the same
+kept builds	MT_flcfrgovmt1	MT	43	43	0	0	0	every case the same
+kept builds	MU_eservicesviewcalcul	MU						not replayed: drives a browser and has no no-network switch
+kept builds	MU_mra	MU	14	14	0	0	0	every case the same
+kept builds	MW_paye_calc	MW	120	120	0	0	0	every case the same
+kept builds	MW_vehicle_import_duty	MW	120	120	0	0	0	every case the same
+kept builds	MX_datacalculo	MX	25	25	0	0	0	every case the same
+kept builds	MX_flimssgobmx0	MX	120	120	0	0	0	every case the same
+kept builds	MX_imsspth	MX	120	120	0	0	0	every case the same
+kept builds	MX_oecd	MX	8	8	0	0	0	every case the same
+kept builds	MY_flhasilgovmy0	MY	1	1	0	0	0	every case the same
+kept builds	MY_flkwspgovmy4	MY	120	120	0	0	0	every case the same
+kept builds	MY_hasil	MY						not replayed: drives a browser and has no no-network switch
+kept builds	MY_hasilkalkulator10	MY	36	36	0	0	0	every case the same
+kept builds	NA_namra	NA	14	14	0	0	0	every case the same
+kept builds	NG_fiscalrefopitcalcul	NG	90	90	0	0	0	every case the same
+kept builds	NL_32c2e	NL	144	144	0	0	0	every case the same
+kept builds	NL_belastingdienst_85e4	NL	36	36	0	0	0	every case the same
+kept builds	NL_belastingdienst_85e4x	NL	36	36	0	0	0	every case the same
+kept builds	NL_flbelastingd1	NL						not replayed: drives a browser and has no no-network switch
+kept builds	NL_oecd	NL	8	8	0	0	0	every case the same
+kept builds	NO_flskatteetat3	NO	16	16	0	0	0	every case the same
+kept builds	NO_flskatteetat4	NO	6	6	0	0	0	every case the same
+kept builds	NO_oecd	NO	8	8	0	0	0	every case the same
+kept builds	NO_skatteetatberegnska	NO	24	24	0	0	0	every case the same
+kept builds	NO_skatteetaten	NO	24	24	0	0	0	every case the same
+kept builds	NO_skatteetatreisefradr	NO	0	0	0	0	0	no comparable case
+kept builds	NO_skatteetatskattekalk	NO	24	24	0	0	0	every case the same
+kept builds	NO_skattekalk	NO	120	120	0	0	0	every case the same
+kept builds	NO_skattekalk2	NO	120	120	0	0	0	every case the same
+kept builds	NP_cit_rates_2083	NP	10	10	0	0	0	every case the same
+kept builds	NP_pit_rates_2083	NP	28	28	0	0	0	every case the same
+kept builds	NP_tds_rates_2083	NP	40	40	0	0	0	every case the same
+kept builds	NR_naurufinance	NR	7	7	0	0	0	every case the same
+kept builds	NZ_flirdgovtnz1	NZ	120	120	0	0	0	every case the same
+kept builds	NZ_myirtools	NZ	0	0	0	0	0	no comparable case
+kept builds	NZ_oecd	NZ	8	8	0	0	0	every case the same
+kept builds	OM_taxoman	OM	8	8	0	0	0	every case the same
+kept builds	PE_flgobpe2	PE	10	10	0	0	0	every case the same
+kept builds	PE_sunat2026	PE	15	15	0	0	0	every case the same
+kept builds	PH_birwt	PH	120	120	0	0	0	every case the same
+kept builds	PH_sss_table	PH	16	16	0	0	0	every case the same
+kept builds	PK_flfbrgovpk0	PK	26	26	0	0	0	every case the same
+kept builds	PK_wht_card_2027_pdf	PK	26	26	0	0	0	every case the same
+kept builds	PL_flpodatkigov1	PL	30	30	0	0	0	every case the same
+kept builds	PL_flpodatkigov1_2026	PL	30	30	0	0	0	every case the same
+kept builds	PL_oecd	PL	8	8	0	0	0	every case the same
+kept builds	PL_zus	PL	120	120	0	0	0	every case the same
+kept builds	PL_zuskalkulator	PL	118	118	0	0	0	every case the same
+kept builds	PL_zuskalkulator2	PL	0	0	0	0	0	no comparable case
+kept builds	PT_flportaldasf0	PT	40	40	0	0	0	every case the same
+kept builds	PT_oecd	PT	8	8	0	0	0	every case the same
+kept builds	PT_portaldasfinancas	PT	40	40	0	0	0	every case the same
+kept builds	PT_portaldasfmainjsp	PT	22	22	0	0	0	every case the same
+kept builds	PT_segsocialcalculoco	PT	14	14	0	0	0	every case the same
+kept builds	PY_inmobiliario	PY	15	15	0	0	0	every case the same
+kept builds	RO_anafcf_2026	RO	10	10	0	0	0	every case the same
+kept builds	RS_purs_fdd0	RS	12	12	0	0	0	every case the same
+kept builds	RS_purskalkulator	RS	12	12	0	0	0	every case the same
+kept builds	RU_flnaloggovru1	RU	78	78	0	0	0	every case the same
+kept builds	RU_ndfl	RU						not replayed: drives a browser and has no no-network switch
+kept builds	RW_rra	RW						not replayed: drives a browser and has no no-network switch
+kept builds	RW_rracitlumpsu	RW	61	61	0	0	0	every case the same
+kept builds	RW_rracitrealr	RW	120	120	0	0	0	every case the same
+kept builds	RW_rracitrealr2	RW	120	120	0	0	0	every case the same
+kept builds	RW_rrapitlumpsu	RW	119	119	0	0	0	every case the same
+kept builds	RW_rrapitrealr	RW	120	120	0	0	0	every case the same
+kept builds	RW_rratranslate	RW	117	117	0	0	0	every case the same
+kept builds	RW_rratranslate10	RW	120	120	0	0	0	every case the same
+kept builds	RW_rratranslate11	RW						not replayed: drives a browser and has no no-network switch
+kept builds	RW_rratranslate2	RW	120	120	0	0	0	every case the same
+kept builds	RW_rratranslate3	RW						not replayed: drives a browser and has no no-network switch
+kept builds	RW_rratranslate4	RW	119	119	0	0	0	every case the same
+kept builds	RW_rratranslate5	RW	120	120	0	0	0	every case the same
+kept builds	RW_rratranslate6	RW						not replayed: drives a browser and has no no-network switch
+kept builds	RW_rratranslate7	RW	117	117	0	0	0	every case the same
+kept builds	RW_rratranslate8	RW						not replayed: drives a browser and has no no-network switch
+kept builds	RW_rratranslate9	RW	119	119	0	0	0	every case the same
+kept builds	RW_rravatcalcul	RW	120	120	0	0	0	every case the same
+kept builds	SA_zakaty	SA	0	0	0	0	0	no comparable case
+kept builds	SB_flsinpforgsb2	SB	8	8	0	0	0	every case the same
+kept builds	SB_ird1weeklyp	SB	29	29	0	0	0	every case the same
+kept builds	SB_ird2fortnigh	SB	38	38	0	0	0	every case the same
+kept builds	SB_ird3bimonth	SB	38	38	0	0	0	every case the same
+kept builds	SB_ird4monthly	SB	39	39	0	0	0	every case the same
+kept builds	SB_irdinstantta	SB	35	35	0	0	0	every case the same
+kept builds	SC_srctaxcalcul	SC	9	9	0	0	0	every case the same
+kept builds	SE_oecd	SE	8	8	0	0	0	every case the same
+kept builds	SE_skatteverket	SE	120	120	0	0	0	every case the same
+kept builds	SE_skatteverket_4c64	SE	40	40	0	0	0	every case the same
+kept builds	SG_cpf	SG	116	116	0	0	0	every case the same
+kept builds	SG_flcpfgovsg0	SG	116	116	0	0	0	every case the same
+kept builds	SG_flcpfgovsg1	SG	35	35	0	0	0	every case the same
+kept builds	SG_flcpfgovsg2	SG						not replayed: drives a browser and has no no-network switch
+kept builds	SG_iras	SG	16	16	0	0	0	every case the same
+kept builds	SG_irasinteractiv	SG	29	29	0	0	0	every case the same
+kept builds	SG_irasnonreside	SG	18	18	0	0	0	every case the same
+kept builds	SG_irassampleinc	SG	1	1	0	0	0	every case the same
+kept builds	SG_irastaxcalcul5	SG	22	22	0	0	0	every case the same
+kept builds	SG_mytaxdefaultas	SG	15	15	0	0	0	every case the same
+kept builds	SG_mytaxdefaultas2	SG	20	20	0	0	0	every case the same
+kept builds	SG_mytaxdefaultas3	SG	20	20	0	0	0	every case the same
+kept builds	SG_mytaxinteractiv	SG	29	29	0	0	0	every case the same
+kept builds	SI_oecd	SI	8	8	0	0	0	every case the same
+kept builds	SK_oecd	SK	8	8	0	0	0	every case the same
+kept builds	SK_vszp	SK						not replayed: drives a browser and has no no-network switch
+kept builds	SK_vszpkalkulacka2	SK						not replayed: drives a browser and has no no-network switch
+kept builds	SN_dgid	SN	120	120	0	0	0	every case the same
+kept builds	SO_mof	SO	18	18	0	0	0	every case the same
+kept builds	SO_mof_0e42	SO	14	14	0	0	0	every case the same
+kept builds	SV_flmhgobsv0	SV	24	24	0	0	0	every case the same
+kept builds	TH_dmytaxsurvform	TH	14	14	0	0	0	every case the same
+kept builds	TH_rdpit2026	TH	14	14	0	0	0	every case the same
+kept builds	TM_customs	TM	25	25	0	0	0	every case the same
+kept builds	TM_customsexport2	TM	9	9	0	0	0	every case the same
+kept builds	TM_customsimport	TM	16	16	0	0	0	every case the same
+kept builds	TM_customsimport2	TM	16	16	0	0	0	every case the same
+kept builds	TM_customstransit	TM	11	11	0	0	0	every case the same
+kept builds	TM_customstransit2	TM	11	11	0	0	0	every case the same
+kept builds	TR_dijitalmtvhesapla	TR	24	24	0	0	0	every case the same
+kept builds	TR_dijitalsmmmeslekm	TR	61	61	0	0	0	every case the same
+kept builds	TR_gib	TR	62	62	0	0	0	every case the same
+kept builds	TR_gib_2026	TR	62	62	0	0	0	every case the same
+kept builds	TR_gib_843a	TR	9	9	0	0	0	every case the same
+kept builds	TR_oecd	TR	8	8	0	0	0	every case the same
+kept builds	TT_ird	TT	15	15	0	0	0	every case the same
+kept builds	TW_bli	TW						not replayed: drives a browser and has no no-network switch
+kept builds	TW_dof	TW						not replayed: drives a browser and has no no-network switch
+kept builds	TW_etax	TW	118	118	0	0	0	every case the same
+kept builds	TW_etaxvlt	TW	30	30	0	0	0	every case the same
+kept builds	TW_flnettaxnatg5	TW	11	11	0	0	0	every case the same
+kept builds	TW_flnettaxnatg6	TW	29	29	0	0	0	every case the same
+kept builds	TW_flnettaxnatg7	TW	10	10	0	0	0	every case the same
+kept builds	TW_flnhigovtw4	TW	25	25	0	0	0	every case the same
+kept builds	TW_flntbcagovtw1	TW	40	40	0	0	0	every case the same
+kept builds	TZ_tra	TZ	18	18	0	0	0	every case the same
+kept builds	TZ_trapaye	TZ	117	117	0	0	0	every case the same
+kept builds	TZ_trapayeznz	TZ						not replayed: drives a browser and has no no-network switch
+kept builds	UK_flgovuk3	GB	11	11	0	0	0	every case the same
+kept builds	UK_hmrc_paye	GB	120	120	0	0	0	every case the same
+kept builds	UK_oecd	GB	8	8	0	0	0	every case the same
+kept builds	UK_wra	GB						not replayed: drives a browser and has no no-network switch
+kept builds	US_businesstools	US	88	88	0	0	0	every case the same
+kept builds	US_ca_2026	US	60	60	0	0	0	every case the same
+kept builds	US_culvercity	US	112	112	0	0	0	every case the same
+kept builds	US_dam1802emr030	US	36	36	0	0	0	every case the same
+kept builds	US_dorportalwith	US	3	3	0	0	0	every case the same
+kept builds	US_dorrates	US	0	0	0	0	0	no comparable case
+kept builds	US_dorsc1040tt2	US	36	36	0	0	0	every case the same
+kept builds	US_dorsc1040tt22	US	36	36	0	0	0	every case the same
+kept builds	US_dorsc1040tt23	US	36	36	0	0	0	every case the same
+kept builds	US_dorsc1040tt24	US	36	36	0	0	0	every case the same
+kept builds	US_dorsc1040tt25	US	36	36	0	0	0	every case the same
+kept builds	US_dorsc1040tt26	US	36	36	0	0	0	every case the same
+kept builds	US_dorsc1040tt27	US	44	44	0	0	0	every case the same
+kept builds	US_dorsc1040tt28	US	44	44	0	0	0	every case the same
+kept builds	US_dorwh1603202	US	22	22	0	0	0	every case the same
+kept builds	US_dorwh16032022	US	16	16	0	0	0	every case the same
+kept builds	US_dorwithholdin	US	38	38	0	0	0	every case the same
+kept builds	US_dorwithholdin10	US	32	32	0	0	0	every case the same
+kept builds	US_dorwithholdin12	US	48	48	0	0	0	every case the same
+kept builds	US_dorwithholdin2	US	38	38	0	0	0	every case the same
+kept builds	US_dorwithholdin3	US	38	38	0	0	0	every case the same
+kept builds	US_dorwithholdin4	US	38	38	0	0	0	every case the same
+kept builds	US_dorwithholdin5	US	42	42	0	0	0	every case the same
+kept builds	US_dorwithholdin6	US	38	38	0	0	0	every case the same
+kept builds	US_dorwithholdin7	US	38	38	0	0	0	every case the same
+kept builds	US_dorwithholdin8	US	40	40	0	0	0	every case the same
+kept builds	US_dorwithholdin9	US	32	32	0	0	0	every case the same
+kept builds	US_eservices	US	14	14	0	0	0	every case the same
+kept builds	US_eservices2	US	0	0	0	0	0	no comparable case
+kept builds	US_ia_2026	US	54	54	0	0	0	every case the same
+kept builds	US_irs_1c16	US	48	48	0	0	0	every case the same
+kept builds	US_irs_1c16_2026	US	48	48	0	0	0	every case the same
+kept builds	US_irs_9168	US	21	21	0	0	0	every case the same
+kept builds	US_irsirswithho	US	38	38	0	0	0	every case the same
+kept builds	US_ksrevenueiitables02	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables03	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables04	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables05	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables06	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables07	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables08	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables09	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables10	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables11	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenueiitables12	US	40	40	0	0	0	every case the same
+kept builds	US_ksrevenuewhtablesp	US	36	36	0	0	0	every case the same
+kept builds	US_marylandtaxes	US	78	78	0	0	0	every case the same
+kept builds	US_marylandtaxes_2026	US	120	120	0	0	0	every case the same
+kept builds	US_ms_2026	US	48	48	0	0	0	every case the same
+kept builds	US_mytax04sj9cpyk2	US	117	117	0	0	0	every case the same
+kept builds	US_mytax04sj9cpyk3	US	19	19	0	0	0	every case the same
+kept builds	US_mytaxindivinco	US	117	117	0	0	0	every case the same
+kept builds	US_ncdor2026indiv	US	57	57	0	0	0	every case the same
+kept builds	US_ny_2026	US	34	34	0	0	0	every case the same
+kept builds	US_oecd	US	8	8	0	0	0	every case the same
+kept builds	US_ok_2026	US	36	36	0	0	0	every case the same
+kept builds	US_p15t	US	37	37	0	0	0	every case the same
+kept builds	US_pa	US	18	18	0	0	0	every case the same
+kept builds	US_revenue_de_2026	US	60	60	0	0	0	every case the same
+kept builds	US_revenue_wi_2026	US	60	60	0	0	0	every case the same
+kept builds	US_revenueemployers	US	40	40	0	0	0	every case the same
+kept builds	US_revenueestatetax	US	14	14	0	0	0	every case the same
+kept builds	US_revenuefilmontanaem	US	48	48	0	0	0	every case the same
+kept builds	US_revenuelegenddru	US	12	12	0	0	0	every case the same
+kept builds	US_revenuelouisiana	US	39	39	0	0	0	every case the same
+kept builds	US_revenuewithholdin	US	93	93	0	0	0	every case the same
+kept builds	US_sastc	US	101	101	0	0	0	every case the same
+kept builds	US_taxd18table	US	40	40	0	0	0	every case the same
+kept builds	US_taxd25table	US	34	34	0	0	0	every case the same
+kept builds	US_taxemployerw2	US	40	40	0	0	0	every case the same
+kept builds	US_taxemployerw2_2026	US	40	40	0	0	0	every case the same
+kept builds	US_taxemployerw3	US	40	40	0	0	0	every case the same
+kept builds	US_taxgastaxra	US	8	8	0	0	0	every case the same
+kept builds	US_taxhs1222022	US	22	22	0	0	0	every case the same
+kept builds	US_taxincometax	US	49	49	0	0	0	every case the same
+kept builds	US_taxit201i2022	US	40	40	0	0	0	every case the same
+kept builds	US_taxspousetax	US	17	17	0	0	0	every case the same
+kept builds	US_taxtaxtables	US	40	40	0	0	0	every case the same
+kept builds	US_taxvermonttax	US	38	38	0	0	0	every case the same
+kept builds	US_twe	US	38	38	0	0	0	every case the same
+kept builds	US_virginia	US	19	19	0	0	0	every case the same
+kept builds	US_wa_8d5f	US	19	19	0	0	0	every case the same
+kept builds	US_wa_8d5f_2026	US	8	8	0	0	0	every case the same
+kept builds	UY_gub	UY	6	6	0	0	0	every case the same
+kept builds	ZA_flsarsgovza0	ZA	30	30	0	0	0	every case the same
+kept builds	ZA_flsarsgovza1	ZA	40	40	0	0	0	every case the same
+kept builds	ZA_flsarsgovza1x	ZA	36	36	0	0	0	every case the same
+kept builds	ZA_flsarsgovza1xx	ZA	36	36	0	0	0	every case the same
+kept builds	ZA_flsarsgovza1xxx	ZA	36	36	0	0	0	every case the same
+kept builds	ZA_flsarsgovza3	ZA	11	11	0	0	0	every case the same
+kept builds	ZA_sars	ZA	40	40	0	0	0	every case the same
+kept builds	ZA_sars_6bc1	ZA	40	40	0	0	0	every case the same
+kept builds	ZA_sars_f9c1	ZA	40	40	0	0	0	every case the same
+kept builds	ZA_sarsdividends	ZA	42	42	0	0	0	every case the same
+kept builds	ZA_sarstabcalc01	ZA	10	10	0	0	0	every case the same
+kept builds	ZA_sarstabcalc02	ZA	8	8	0	0	0	every case the same
+kept builds	ZA_sarstimeappor	ZA	8	8	0	0	0	every case the same
+kept builds	ZM_paye_calc	ZM	11	11	0	0	0	every case the same
+kept builds	ZW_zimrataxtables10	ZW	18	18	0	0	0	every case the same
+kept builds	ZW_zimrataxtables11	ZW	18	18	0	0	0	every case the same
+kept builds	ZW_zimrataxtables12	ZW	25	25	0	0	0	every case the same
+kept builds	ZW_zimrataxtables13	ZW	18	18	0	0	0	every case the same
+kept builds	ZW_zimrataxtables14	ZW	19	19	0	0	0	every case the same
+kept builds	ZW_zimrataxtables15	ZW	16	16	0	0	0	every case the same
+kept builds	ZW_zimrataxtables16	ZW	15	15	0	0	0	every case the same
+kept builds	ZW_zimrataxtables17	ZW	14	14	0	0	0	every case the same
+kept builds	ZW_zimrataxtables18	ZW	14	14	0	0	0	every case the same
+kept builds	ZW_zimrataxtables19	ZW	14	14	0	0	0	every case the same
+kept builds	ZW_zimrataxtables2	ZW	25	25	0	0	0	every case the same
+kept builds	ZW_zimrataxtables20	ZW	12	12	0	0	0	every case the same
+kept builds	ZW_zimrataxtables21	ZW	15	15	0	0	0	every case the same
+kept builds	ZW_zimrataxtables5	ZW	14	14	0	0	0	every case the same
+kept builds	ZW_zimrataxtables6	ZW	12	12	0	0	0	every case the same
+kept builds	ZW_zimrataxtables7	ZW	25	25	0	0	0	every case the same
+kept builds	ZW_zimrataxtables8	ZW	18	18	0	0	0	every case the same
+kept builds	ZW_zimrataxtables9	ZW	14	14	0	0	0	every case the same

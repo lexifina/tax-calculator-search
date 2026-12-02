@@ -34,8 +34,8 @@ META = {
         {'name': 'held_gt_15y', 'income_key': 'wages', 'case': {'age': 40, 'married': False, 'children': [], 'household': {'region': 'FR'}}},
     ],
     'law_urls': [
-        'ch_fr_licd_631_1_fr.json',
-        'ch_fr_lico_632_1_fr.json',
+        'https://bdlf.fr.ch/app/fr/texts_of_law/631.1',   # LICD (official collection of Fribourg law)
+        'https://bdlf.fr.ch/app/fr/texts_of_law/632.1',   # LICo
     ],
 }
 

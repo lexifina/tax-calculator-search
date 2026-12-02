@@ -9,7 +9,7 @@ COVERAGE.json (share of total value already covered by ready adapters). Run afte
 """
 import csv, json, os, re, sys
 
-C = os.path.expanduser('findings/verdict_lines/CALC')
+C = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root
 GDP = {'US': 29000, 'CN': 18700, 'DE': 4700, 'JP': 4100, 'IN': 4100, 'GB': 3600, 'UK': 3600, 'FR': 3200, 'IT': 2400,
        'CA': 2200, 'BR': 2200, 'RU': 2100, 'KR': 1800, 'AU': 1800, 'MX': 1800, 'ES': 1800, 'ID': 1400, 'TR': 1300,
        'NL': 1200, 'SA': 1100, 'CH': 950, 'PL': 900, 'TW': 800, 'BE': 680, 'SE': 610, 'AR': 600, 'IE': 560, 'TH': 550,
@@ -77,11 +77,11 @@ def main():
     rows = list(best.values())
     # 29 Nov: rows triaged as not a calculator (convert/NOT_CALCULATORS.tsv: landing pages, FAQs, dead links,
     # duplicates of ready rows, non-tax tools) are left out of the value total; convert/triage.py writes the list.
-    nc_path = os.path.join(C, 'convert', 'NOT_CALCULATORS.tsv')
-    NOTCALC = {l.split('	')[0] for l in open(nc_path, encoding='utf-8', errors='replace')} - {'id'} if os.path.exists(nc_path) else set()
+    nc_path = os.path.join(C, 'registry', 'status_reasons.tsv')   # column triage_category marks the rows triaged as not a calculator
+    NOTCALC = {l.split('	')[0] for l in open(nc_path, encoding='utf-8', errors='replace') if len(l.rstrip('\n').split('	')) > 4 and l.rstrip('\n').split('	')[4]} - {'id'} if os.path.exists(nc_path) else set()
     # 29 Nov 23:05: a row found to be the same tool as another (alt/ALT.tsv route duplicate-of-<id>) is one
     # calculator, even when both are ready; count it once.
-    alt_path = os.path.join(C, 'alt', 'ALT.tsv')
+    alt_path = os.path.join(C, 'registry', 'secondary_sources.tsv')
     if os.path.exists(alt_path):
         NOTCALC |= {l.split('	')[0] for l in open(alt_path, encoding='utf-8', errors='replace') if len(l.split('	')) > 1 and l.split('	')[1].startswith('duplicate-of-')}
     DUP_ALT = {l.split('	')[0] for l in open(alt_path, encoding='utf-8', errors='replace') if len(l.split('	')) > 1 and l.split('	')[1].startswith('duplicate-of-')} if os.path.exists(alt_path) else set()
@@ -89,7 +89,7 @@ def main():
     rows = [r for r in rows if not (r['id'] in NOTCALC and (r.get('adapter_status') != 'ready' or r['id'] in DUP_ALT))]
     rank_within(rows)
     global NOTED
-    NOTED = {l.split('	')[0] for l in open(os.path.join(C, 'adapters', 'NOTES.tsv'), encoding='utf-8', errors='replace')} if os.path.exists(os.path.join(C, 'adapters', 'NOTES.tsv')) else set()
+    NOTED = {l.split('	')[0] for l in open(os.path.join(C, 'registry', 'status_reasons.tsv'), encoding='utf-8', errors='replace')} if os.path.exists(os.path.join(C, 'registry', 'status_reasons.tsv')) else set()
     total = sum(value(r)[0] for r in rows if r.get('kind') in EASE) or 1
     ready = sum(value(r)[0] for r in rows if r.get('adapter_status') == 'ready')
     todo = [r for r in rows if r.get('kind') in EASE and (r.get('adapter_status') == 'todo' or (r.get('adapter_status') == 'manual' and r.get('kind') in ('pdf-example', 'spreadsheet', 'table', 'pdf') and r['id'] not in NOTED))]
