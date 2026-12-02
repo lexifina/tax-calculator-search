@@ -1,0 +1,501 @@
+{
+ "generated": "2026-12-02T11:27:11Z",
+ "mode": "classified",
+ "found": {
+  "total": 480,
+  "registry": 480,
+  "new_confirmed_by_crawl": 0,
+  "new_rule_candidates_unconfirmed": 0,
+  "by_level": {
+   "national": 459,
+   "state": 20,
+   "city": 1
+  },
+  "by_country": {
+   "AD": {
+    "national": 1
+   },
+   "AE": {
+    "national": 1
+   },
+   "AG": {
+    "national": 5
+   },
+   "AL": {
+    "national": 1
+   },
+   "AM": {
+    "national": 1
+   },
+   "AO": {
+    "national": 2
+   },
+   "AR": {
+    "national": 1
+   },
+   "AT": {
+    "national": 5
+   },
+   "AU": {
+    "national": 12,
+    "state": 3
+   },
+   "AZ": {
+    "national": 1
+   },
+   "BA": {
+    "national": 1
+   },
+   "BB": {
+    "national": 3
+   },
+   "BD": {
+    "national": 2
+   },
+   "BE": {
+    "national": 8
+   },
+   "BJ": {
+    "national": 1
+   },
+   "BM": {
+    "national": 1
+   },
+   "BN": {
+    "national": 3
+   },
+   "BR": {
+    "national": 4,
+    "state": 2
+   },
+   "BS": {
+    "national": 1
+   },
+   "BT": {
+    "national": 1
+   },
+   "BW": {
+    "national": 1
+   },
+   "BY": {
+    "national": 1
+   },
+   "BZ": {
+    "national": 2
+   },
+   "CA": {
+    "national": 19,
+    "state": 1
+   },
+   "CH": {
+    "national": 8,
+    "state": 3
+   },
+   "CI": {
+    "national": 1
+   },
+   "CL": {
+    "national": 3
+   },
+   "CM": {
+    "national": 2
+   },
+   "CN": {
+    "national": 2
+   },
+   "CN-HK": {
+    "national": 8
+   },
+   "CN-MO": {
+    "national": 1
+   },
+   "CO": {
+    "national": 3
+   },
+   "CR": {
+    "national": 1
+   },
+   "CW": {
+    "national": 3
+   },
+   "CY": {
+    "national": 2
+   },
+   "CZ": {
+    "national": 3
+   },
+   "DE": {
+    "national": 12
+   },
+   "DK": {
+    "national": 7
+   },
+   "DM": {
+    "national": 1
+   },
+   "DO": {
+    "national": 1
+   },
+   "DZ": {
+    "national": 1
+   },
+   "EC": {
+    "national": 2
+   },
+   "EE": {
+    "national": 2
+   },
+   "EG": {
+    "national": 3
+   },
+   "ES": {
+    "national": 6
+   },
+   "FI": {
+    "national": 7
+   },
+   "FJ": {
+    "national": 1
+   },
+   "FR": {
+    "national": 8
+   },
+   "GB": {
+    "national": 1
+   },
+   "GE": {
+    "national": 1
+   },
+   "GH": {
+    "national": 1
+   },
+   "GI": {
+    "national": 2
+   },
+   "GM": {
+    "national": 1
+   },
+   "GN": {
+    "national": 1
+   },
+   "GR": {
+    "national": 4
+   },
+   "GT": {
+    "national": 4
+   },
+   "GY": {
+    "national": 2
+   },
+   "HK": {
+    "national": 2
+   },
+   "HN": {
+    "national": 2
+   },
+   "HR": {
+    "national": 3
+   },
+   "HU": {
+    "national": 6
+   },
+   "ID": {
+    "national": 4
+   },
+   "IE": {
+    "national": 12
+   },
+   "IL": {
+    "national": 6
+   },
+   "IN": {
+    "national": 6
+   },
+   "IQ": {
+    "national": 1
+   },
+   "IS": {
+    "national": 3
+   },
+   "IT": {
+    "national": 1
+   },
+   "JP": {
+    "national": 11
+   },
+   "KE": {
+    "national": 2
+   },
+   "KG": {
+    "national": 1
+   },
+   "KH": {
+    "national": 1
+   },
+   "KR": {
+    "national": 12
+   },
+   "KZ": {
+    "national": 1
+   },
+   "LB": {
+    "national": 1
+   },
+   "LI": {
+    "national": 1
+   },
+   "LK": {
+    "national": 2
+   },
+   "LT": {
+    "national": 6
+   },
+   "LU": {
+    "national": 4
+   },
+   "LV": {
+    "national": 1
+   },
+   "MA": {
+    "national": 1
+   },
+   "MG": {
+    "national": 2
+   },
+   "MH": {
+    "national": 1
+   },
+   "ML": {
+    "national": 1
+   },
+   "MM": {
+    "national": 2
+   },
+   "MN": {
+    "national": 2
+   },
+   "MT": {
+    "national": 3
+   },
+   "MU": {
+    "national": 2
+   },
+   "MW": {
+    "national": 2
+   },
+   "MX": {
+    "national": 3
+   },
+   "MY": {
+    "national": 3
+   },
+   "NA": {
+    "national": 1
+   },
+   "NC": {
+    "national": 1
+   },
+   "NG": {
+    "national": 1
+   },
+   "NL": {
+    "national": 7
+   },
+   "NO": {
+    "national": 5
+   },
+   "NP": {
+    "national": 3
+   },
+   "NR": {
+    "national": 1
+   },
+   "NZ": {
+    "national": 4
+   },
+   "OM": {
+    "national": 1
+   },
+   "PA": {
+    "national": 1
+   },
+   "PE": {
+    "national": 2
+   },
+   "PF": {
+    "national": 1
+   },
+   "PG": {
+    "national": 2
+   },
+   "PH": {
+    "national": 2
+   },
+   "PK": {
+    "national": 4
+   },
+   "PL": {
+    "national": 4
+   },
+   "PT": {
+    "national": 8
+   },
+   "PW": {
+    "national": 2
+   },
+   "PY": {
+    "national": 1
+   },
+   "RO": {
+    "national": 2
+   },
+   "RS": {
+    "national": 2
+   },
+   "RU": {
+    "national": 2
+   },
+   "RW": {
+    "national": 1
+   },
+   "SA": {
+    "national": 2
+   },
+   "SB": {
+    "national": 5
+   },
+   "SC": {
+    "national": 2
+   },
+   "SD": {
+    "national": 1
+   },
+   "SE": {
+    "national": 3
+   },
+   "SG": {
+    "national": 5
+   },
+   "SI": {
+    "national": 3
+   },
+   "SK": {
+    "national": 2
+   },
+   "SM": {
+    "national": 1
+   },
+   "SO": {
+    "national": 3
+   },
+   "SV": {
+    "national": 1
+   },
+   "TG": {
+    "national": 1
+   },
+   "TH": {
+    "national": 3
+   },
+   "TL": {
+    "national": 4
+   },
+   "TM": {
+    "national": 1
+   },
+   "TN": {
+    "national": 1
+   },
+   "TR": {
+    "national": 4
+   },
+   "TT": {
+    "national": 1
+   },
+   "TW": {
+    "national": 12
+   },
+   "TZ": {
+    "national": 1
+   },
+   "UK": {
+    "national": 16
+   },
+   "US": {
+    "state": 11,
+    "national": 18,
+    "city": 1
+   },
+   "UY": {
+    "national": 1
+   },
+   "VC": {
+    "national": 1
+   },
+   "VG": {
+    "national": 1
+   },
+   "VU": {
+    "national": 4
+   },
+   "WS": {
+    "national": 1
+   },
+   "ZA": {
+    "national": 7
+   },
+   "ZM": {
+    "national": 2
+   }
+  }
+ },
+ "crawl": {
+  "domains_listed": 688,
+  "domains_done": 686,
+  "candidates_classified": 2254,
+  "strong_rule_yes_rate": 0.0
+ },
+ "national": {
+  "method": "Chapman capture-recapture; A=registry national rows, B=crawler-confirmed; one-to-one match by normalised URL then country+tax category",
+  "n_registry": 459,
+  "n_crawl": 795,
+  "matched": 40,
+  "matched_by_url": 40,
+  "matched_by_country_tax": 0,
+  "estimate": 8930,
+  "ci95": [
+   6419,
+   11440
+  ],
+  "strict_url_only": {
+   "estimate": 8930,
+   "ci95": [
+    6419,
+    11440
+   ],
+   "matched": 40
+  }
+ },
+ "subnational": {
+  "method": "crawler yield per crawled subnational domain, divided by the national detection rate (matched/registry, clamped 0.2-1), times an assumed number of first-level subnational tax administrations worldwide",
+  "domains_crawled_ok": 100,
+  "yield_per_jurisdiction": 4.25,
+  "detection_rate": 0.2,
+  "jurisdictions_assumed": {
+   "low": 400,
+   "central": 600,
+   "high": 900
+  },
+  "estimate": {
+   "low": 8500,
+   "central": 12750,
+   "high": 19125
+  }
+ },
+ "range": {
+  "low": 10669,
+  "central": 21680,
+  "high": 40128
+ },
+ "summary": "At least 480 official tax calculators are known worldwide (480 in our registry across 143 countries, 459 national, 20 state, 1 city). From a capture-recapture comparison of that registry with what the automated crawl of 688 official tax, finance and social-security domains turned up (686 domains crawled so far; the overlap was 40 of 459 registry and 795 crawl finds), we estimate about 8930 national-level calculators exist (95% interval 6419 to 11440). Roughly 8500 to 19125 more exist at state, provincial or municipal level (central 12750), so a plausible world total is about 10669 to 40128, central 21680. Basis: the crawl so far is model-classified (2254 candidates judged). Caveats: the two captures are not independent (the crawler favours big, well-linked sites), the crawl reaches at most 60 pages per domain, and calculators behind logins or built in JavaScript are invisible to it, so the true number is probably at the upper end."
+}
