@@ -1,0 +1,83 @@
+"""Appenzell Innerrhoden (CH): tax calculator (taxcalc.ai.ch). Kind html-form.
+Computes cantonal, district/municipal, and direct federal tax on taxable income.
+OECD heading: 1100 (total income tax: cantonal, communal, direct federal)."""
+import os, sys, re, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _base import cached
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from net import fetch, FetchError
+
+ID = "CH_aisteuerbere"
+URL = "https://taxcalc.ai.ch/np/AusgabeNP.php"
+
+META = {
+    "id": ID,
+    "country": "CH",
+    "url": URL,
+    "tax": "Appenzell Innerrhoden cantonal, communal, and direct federal income tax",
+    "tax_year": "2025",
+    "kind": "html-form",
+    "model_year": 2025,
+    "currency": "CHF",
+    "headings": {"1100": "Gesamte Steuerbelastung (CHF)"},
+    "families": [
+        {"name": "single", "income_key": "wages", "case": {"region": "AI", "married": False, "children": []}},
+        {"name": "married", "income_key": "wages", "case": {"region": "AI", "married": True, "children": []}},
+    ],
+    "range": [10000, 300000],
+    "step": 5000,
+    "edges": [],
+}
+
+INPUTS = {
+    "stbEK": "wages (cantonal taxable income)",
+    "dbststbEK": "wages (direct federal taxable income)",
+    "stbVM": "0 (wealth)",
+    "Ziv": "1 if single, 2 if married",
+    "Bzk": "2 (Appenzell)",
+    "Sgm": "2 (Appenzell)",
+    "Kgm": "1 (None / no church tax)",
+    "KgmEF": "1 (None)",
+    "Stj": "2025 (tax year)",
+}
+
+
+def snap(x):
+    return int(round(x / 100.0)) * 100
+
+
+def run(case):
+    amt = int(round(case["wages"]))
+    married = bool(case.get("married", False))
+
+    params = {
+        "stbEK": str(amt),
+        "stbVM": "0",
+        "dbststbEK": str(amt),
+        "Stj": "2025",
+        "Ziv": "2" if married else "1",
+        "Bzk": "2",  # Appenzell
+        "Sgm": "2",  # Appenzell
+        "Kgm": "1",  # None
+        "KgmEF": "1",  # None
+    }
+    query_str = urllib.parse.urlencode(params)
+    target_url = f"{URL}?{query_str}"
+
+    def get():
+        st, b = fetch(target_url)
+        if st != 200:
+            raise FetchError(f"HTTP {st}")
+        return b
+
+    def parse(b):
+        text = b.decode("utf-8", errors="replace")
+        m = re.search(r"Gesamte\s+Steuerbelastung.*?<strong>\s*([0-9',]+\.[0-9]{2})\s*</strong>", text, re.DOTALL)
+        if not m:
+            m = re.search(r"Gesamte\s+Steuerbelastung.*?<div[^>]*>\s*(?:<strong>)?\s*([0-9',]+\.[0-9]{2})", text, re.DOTALL)
+        if not m:
+            raise FetchError("Gesamte Steuerbelastung not found in output")
+        val = float(m.group(1).replace("'", "").replace(",", "").strip())
+        return {"1100": val}
+
+    return cached(ID, {"params": params}, get, parse)

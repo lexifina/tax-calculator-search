@@ -1,0 +1,3 @@
+# check.py and most adapters: Python standard library only (3.9+; snapshot made with 3.12.3)
+# adapters that drive a page in a headless browser:
+playwright
