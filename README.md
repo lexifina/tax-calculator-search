@@ -4,7 +4,7 @@ Official tax calculators (the ones tax authorities publish) are run on the same 
 tax law. Where the two differ, the difference is checked against the statute. A difference the statute does not support is
 a calculator mistake.
 
-Snapshot: 2 December 2026, evening. Models: [lean-tax-models](https://github.com/lexifina/lean-tax-models).
+Snapshot: 3 December 2026. Models: [lean-tax-models](https://github.com/lexifina/lean-tax-models).
 
 ## Related repositories
 
@@ -24,20 +24,21 @@ Each figure is recomputed from this repository by `python check.py` and compared
 
 | Figure | Value | What it counts |
 |---|---|---|
-| Rows in the registry | 2,017 | every official page looked at: calculators, tables, worked examples, and pages that turned out not to be one; 1,624 distinct URLs, 154 country or territory codes |
-| Rows with a ready adapter | 797 | a script can run the calculator on any test case; 763 distinct calculators after one-per-URL and duplicate removal |
-| Test cases compared | 40,240 | cases where both calculator and model gave a figure (latest frozen-bundle sweeps, 760 adapters); 21,197 differ |
-| Difference patterns | 2,434 | groups of cases where one calculator and the model differ the same way, from 500 adapters; leads, not mistakes |
-| Open mistakes | 319 | distinct records that say the calculator is wrong and are not withdrawn, in 259 calculators and 89 countries |
-| Confirmed mistakes | 114 | in 97 calculators, 44 countries |
-| Senior-audited, not confirmed | 49 | in 47 calculators, 32 countries |
-| Second-checked, not confirmed | 104 | in 76 calculators, 34 countries |
-| Found, no independent check yet | 52 | in 46 calculators, 19 countries |
-| Not counted as open | 268 + 81 | 268 differences a reviewer put down to the Lean model, 81 a reviewer could not settle |
-| Withdrawn / duplicates | 2,061 / 66 | not counted above |
-| Calculator value under a working check | 75 % | share of value, current model builds (68 % on the frozen bundle; 95 % has a ready adapter) |
+| Rows in the registry | 2,691 | every official page looked at: calculators, tables, worked examples, and pages that turned out not to be one; 2,169 distinct URLs, 155 country or territory codes |
+| Rows with a ready adapter | 955 | a script can run the calculator on any test case; 913 distinct calculators after one-per-URL and duplicate removal |
+| Test cases compared | 72,446 | cases where both calculator and model gave a figure (latest frozen-bundle sweeps, 875 adapters); 33,279 differ |
+| Difference patterns | 2,455 | groups of cases where one calculator and the model differ the same way, from 507 adapters; leads, not mistakes |
+| Open mistakes | 345 | distinct records that say the calculator is wrong and are not withdrawn, in 278 calculators and 84 countries |
+| Confirmed mistakes | 296 | in 234 calculators, 76 countries |
+| Senior-audited, not confirmed | 6 | in 6 calculators, 6 countries |
+| Second-checked, not confirmed | 25 | in 24 calculators, 13 countries |
+| Found, no independent check yet | 18 | in 17 calculators, 4 countries |
+| Not counted as open | 269 + 1 | 269 differences a reviewer put down to the Lean model, 1 a reviewer could not settle |
+| Withdrawn / duplicates | 2,387 / 72 | not counted above |
+| Calculator value under a working check | 70 % | share of value, current model builds (70 % on the frozen bundle; 93 % has a ready adapter) |
 
-The registry rows by status: ready 797, not a calculator 698, model does not price the tax 445, not machine-readable 34, needs a login 14, cannot be run by script 14, only an edition before 2026 is published 14, adapter to write 1.
+The registry rows by status: ready 955, not a calculator 841, model does not price the tax 402, only an edition before 2026 is published 278,
+adapter to write 135, not machine-readable 49, cannot be run by script 24, needs a login 7.
 
 ## What the numbers mean
 
@@ -52,13 +53,13 @@ The registry rows by status: ready 797, not a calculator 698, model does not pri
   - *Second-checked*: an independent reviewer agrees the calculator is wrong; the five pieces are incomplete or unverified.
   - *Found*: one reviewer's verdict only, and that verdict says the calculator is wrong.
 - **Not counted as open**: a difference pattern with one reviewer's verdict that does not say the calculator is wrong.
-  `findings/model_errors.jsonl` holds the 268 where the reviewer put the difference down to the Lean model;
-  `findings/unsettled.jsonl` holds the 81 the reviewer could not settle. Neither is a calculator mistake as it stands.
+  `findings/model_errors.jsonl` holds the 269 where the reviewer put the difference down to the Lean model;
+  `findings/unsettled.jsonl` holds the 1 the reviewer could not settle. Neither is a calculator mistake as it stands.
   (The first snapshot counted both under "found", which made the open total 671.)
-- **Pattern**: a lead. Of 2,434 patterns, 1,787 were withdrawn (adapter or model wrong, or the difference is intended),
-  304 were put down to the model, 71 are unsettled, 45 were judged calculator-wrong, and 227 are not judged yet. A
-  calculator-wrong pattern is not a confirmed mistake: those 45 now stand as second-checked 42, duplicate 2, withdrawn 1.
-  All 114 confirmed mistakes come from earlier per-record reviews, not from the pattern pipeline.
+- **Pattern**: a lead. Of 2,455 patterns, 2,009 were withdrawn (adapter or model wrong, or the difference is intended),
+  311 were put down to the model, 63 are unsettled, 52 were judged calculator-wrong, and 20 are not judged yet. A
+  calculator-wrong pattern is not itself a mistake record: those 52 now stand as confirmed 44, second-checked 4, duplicate 2,
+  withdrawn 2. Of the 296 confirmed mistakes, 108 come from the pattern pipeline and 188 from earlier per-record reviews.
 - **Case**: one test household, company, purchase, supply or vehicle run through both calculator and model. A case
   differs when a compared tax line is off by more than 1 currency unit and 0.5 %.
 - **Value**: GDP x reach of the tax (3 income tax, pay, social contributions; 1.5 VAT, property, vehicle, stamp; 1 other)
@@ -77,7 +78,7 @@ The registry rows by status: ready 797, not a calculator 698, model does not pri
 | `registry/discovered.tsv`, `registry/discovery/`, `registry/id_renames.tsv` | how the rows were found (hand lists, site crawl, web search), and id changes |
 | `adapters/` | one script per calculator: input mapping and parser |
 | `tools/` | `sweep.py` (run calculator and model on a case grid), `cluster.py` (group differences into patterns), `replay.py` (offline re-run of the calculator side), `priority.py` (value method), `model.py`, `net.py`, `common.py` |
-| `raw_cache/` | cached calculator responses, one archive per country (45,598 files), with `MANIFEST.tsv`; `supplement_20261202.tar.gz` holds the 22 files cached after the first snapshot |
+| `raw_cache/` | cached calculator responses, one archive per country (45,576 files), with `MANIFEST.tsv`; `supplement_20261202.tar.gz` holds the 22 files cached after the first snapshot and `supplement_20261203.tar.gz` (in two parts) the 38,619 files cached after that |
 | `data/diffs/`, `data/diffs_kept/` | per adapter: every test case with calculator figures, model figures and differences (frozen bundle; current kept builds) |
 | `data/queue.tsv` | the difference patterns with their latest verdict |
 | `data/replay_results.tsv`, `data/replay_by_country.tsv` | result of re-running the calculator side offline (see `REPRODUCE.md`, section B) |
@@ -97,16 +98,16 @@ The registry rows by status: ready 797, not a calculator 698, model does not pri
   results rest on.
 - The model side of a sweep needs the compiled Lean model builds listed in `versions/`; they are not in this repository.
 - Verdicts were written by automated reviewers and are not re-derived by `check.py`; it checks counts, references and hashes.
-- Offline replay of the calculator side reproduces every one of the 697 current-build sweeps it ran (35,748 cases). It was
-  not run for 62 adapters that drive a browser, and 59 frozen-bundle sweep files pre-date an edit to their adapter
-  (`REPRODUCE.md`, section B).
+- Offline replay of the calculator side reproduced every one of the 697 current-build sweeps it ran (35,748 cases) on the
+  2 December snapshot; it has not been re-run on this one. It was not run for 62 adapters that drive a browser, and 59
+  frozen-bundle sweep files pre-dated an edit to their adapter (`REPRODUCE.md`, section B).
 - Reviewers' saved evidence files (about 2 GB) are listed with hashes in `findings/EVIDENCE_MANIFEST.tsv` but not included.
-- 465 statute URLs are indexed; 385 have a held copy with a hash and 369 texts are included. Older reviews
+- 551 statute URLs are indexed; 392 have a held copy with a hash and 372 texts are included. Older reviews
   recorded their statute source inside the quotation only, so they have no index row. Where a note or adapter names
   a file with no URL, the copy is not in this repository and the official URL is the source.
-- Country codes: the United Kingdom is `UK` in the registry's country column. Six rows first recorded as `GB` were merged into it, so its calculators are ranked as one country in the value method. Ids keep the prefix they were given (`GB_` or `UK_`), and some finding records still say `GB`; counts treat both as one country.
-- The 698 not-a-calculator rows stay in the registry so that a page is not looked at twice. The value method leaves out
-  the 546 of them that were triaged when it was set; the others are still inside the value total.
+- Country codes: the United Kingdom is `GB` in the registry's country column; it was first recorded under both `UK` and `GB`, so its calculators are ranked as one country in the value method. Ids keep the prefix they were given (`GB_` or `UK_`); counts treat both codes as one country.
+- The 841 not-a-calculator rows stay in the registry so that a page is not looked at twice. The value method leaves out
+  the 543 rows that were triaged when it was set; the others are still inside the value total.
 
 ## Licence
 

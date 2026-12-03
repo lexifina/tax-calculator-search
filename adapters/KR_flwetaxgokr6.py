@@ -26,7 +26,7 @@ META = {
     'points': True,
     'currency': 'KRW',
     'url': 'https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=282559&efYd=20260701',
-    'headings': {'4400': 'Acquisition tax + Local education tax (취득세 + 지방교육세), KRW'},
+    'headings': {'4400': 'Acquisition tax (취득세), KRW', '6000': 'Local education tax (지방교육세), KRW'},
     'families': [
         {'name': 'home_1st', 'income_key': 'price', 'case': {'kind': 'transfer', 'asset_kind': 'home'}},
         {'name': 'home_multi', 'income_key': 'price', 'case': {'kind': 'transfer', 'asset_kind': 'home'}},
@@ -42,20 +42,20 @@ INPUTS = {'price (KRW)': 'price', 'asset_kind': 'asset_kind', 'buyer': 'buyer', 
 def kr_acq_tax(asset_kind, price, buyer=None, dwellings=None):
     if asset_kind in ('commercial', 'land'):
         # 제11조 ① 7 나 (4%) + 제151조 ① 1 나 ((4%-2%)*20% = 0.4%)
-        return round(price * 0.044)
+        return round(price * 0.04), round(price * 0.004)
     if buyer == 'company':
         # 제13조의2 ① 1 (12%) + 제151조 ① 1 나 (0.4%)
-        return round(price * 0.124)
+        return round(price * 0.12), round(price * 0.004)
     if dwellings is not None and dwellings >= 4:
-        return round(price * 0.124)
+        return round(price * 0.12), round(price * 0.004)
     if dwellings == 3:
-        return round(price * 0.084)
+        return round(price * 0.08), round(price * 0.004)
     if price <= 600_000_000:
         # 제11조 ① 8 가 (1%) + 제151조 ① 1 가 (1%*50%*20% = 0.1%)
-        return round(price * 0.011)
+        return round(price * 0.01), round(price * 0.001)
     if price > 900_000_000:
         # 제11조 ① 8 다 (3%) + 제151조 ① 1 가 (3%*50%*20% = 0.3%)
-        return round(price * 0.033)
+        return round(price * 0.03), round(price * 0.003)
     raise ValueError('600M..900M omitted')
 
 
@@ -81,7 +81,8 @@ def points():
             c['buyer'] = buyer
         if dw is not None:
             c['dwellings'] = dw
-        out.append(F.pt(fam, c, price, {'4400': kr_acq_tax(ak, price, buyer, dw)}, [], ','.join(tags)))
+        acq, edu = kr_acq_tax(ak, price, buyer, dw)
+        out.append(F.pt(fam, c, price, {'4400': acq, '6000': edu}, [], ','.join(tags)))
     return F.number(out)
 
 

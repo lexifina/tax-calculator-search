@@ -35,7 +35,7 @@ META = {
     "country": "AU",
     "tax": "Tasmania motor vehicle duty, Tasmanian Revenue Online",
     "tax_year": "2025",
-    "model_year": 2025,
+    "model_year": 2026,
     "kind": "js-app",
     "case_kind": "vehicle",
     "url": URL,
@@ -50,7 +50,8 @@ META = {
             "case": {
                 "kind": "vehicle",
                 "vehicleKind": "car",
-                "household": {"region": "TAS"},
+                "region": "TAS",
+                "registeredThisYear": True,
             },
         },
     ],

@@ -687,3 +687,572 @@ ZA	national	SARS	sars.gov.za	manual
 ZM	national	harvested host (14 mentions)	parliament.gov.zm	harvest
 ZM	national	Zambia Revenue Authority	zra.org.zm	manual
 ZW	national	ZIMRA	zimra.co.zw	manual
+US	city	Los Angeles (government portal)	lacity.gov	push-subnat
+US	city	Chicago (government portal)	chicago.gov	push-subnat
+US	city	Houston (government portal)	houstontx.gov	push-subnat
+US	city	Phoenix (government portal)	phoenix.gov	push-subnat
+US	city	Philadelphia (government portal)	phila.gov	push-subnat
+US	city	San Antonio (government portal)	sanantonio.gov	push-subnat
+US	city	San Diego (government portal)	sandiego.gov	push-subnat
+US	city	Dallas (government portal)	dallascityhall.com	push-subnat
+US	city	Jacksonville (government portal)	jacksonville.gov	push-subnat
+US	city	Fort Worth (government portal)	fortworthtexas.gov	push-subnat
+US	city	Austin (government portal)	austintexas.gov	push-subnat
+US	city	San Jose (government portal)	sanjoseca.gov	push-subnat
+US	city	Charlotte (government portal)	charlottenc.gov	push-subnat
+US	city	Columbus (government portal)	columbus.gov	push-subnat
+CA	state	Northwest Territories (finance department)	fin.gov.nt.ca	push-subnat
+CA	city	Toronto (government portal)	toronto.ca	push-subnat
+CA	city	Montreal (government portal)	montreal.ca	push-subnat
+CA	city	Calgary (government portal)	calgary.ca	push-subnat
+CA	city	Ottawa (government portal)	ottawa.ca	push-subnat
+CA	city	Edmonton (government portal)	edmonton.ca	push-subnat
+CA	city	Winnipeg (government portal)	winnipeg.ca	push-subnat
+CA	city	Mississauga (government portal)	mississauga.ca	push-subnat
+CA	city	Vancouver (government portal)	vancouver.ca	push-subnat
+CA	city	Hamilton (government portal)	hamilton.ca	push-subnat
+CA	city	Quebec City (government portal)	ville.quebec.qc.ca	push-subnat
+CA	city	Surrey (government portal)	surrey.ca	push-subnat
+CA	city	Laval (government portal)	laval.ca	push-subnat
+CA	city	Halifax (government portal)	halifax.ca	push-subnat
+CA	city	London (government portal)	london.ca	push-subnat
+AU	city	Brisbane (government portal)	brisbane.qld.gov.au	push-subnat
+AU	city	Gold Coast (government portal)	goldcoast.qld.gov.au	push-subnat
+AU	city	Moreton Bay (government portal)	moretonbay.qld.gov.au	push-subnat
+AU	city	Logan (government portal)	logan.qld.gov.au	push-subnat
+AU	city	Sunshine Coast (government portal)	sunshinecoast.qld.gov.au	push-subnat
+AU	city	Canterbury-Bankstown (government portal)	cbcity.nsw.gov.au	push-subnat
+AU	city	Blacktown (government portal)	blacktown.nsw.gov.au	push-subnat
+AU	city	Central Coast (government portal)	centralcoast.nsw.gov.au	push-subnat
+AU	city	Casey (government portal)	casey.vic.gov.au	push-subnat
+AU	city	Sydney (government portal)	cityofsydney.nsw.gov.au	push-subnat
+AU	city	Melbourne (government portal)	melbourne.vic.gov.au	push-subnat
+AU	city	Perth (government portal)	perth.wa.gov.au	push-subnat
+AU	city	Adelaide (government portal)	cityofadelaide.com.au	push-subnat
+AU	city	Hobart (government portal)	hobartcity.com.au	push-subnat
+AU	city	Newcastle (government portal)	newcastle.nsw.gov.au	push-subnat
+DE	state	Brandenburg (tax authority)	finanzamt.brandenburg.de	push-subnat
+DE	state	Mecklenburg-Vorpommern (tax authority)	steuerportal-mv.de	push-subnat
+DE	state	Niedersachsen (tax authority)	lstn.niedersachsen.de	push-subnat
+DE	state	Sachsen (tax authority)	finanzamt.sachsen.de	push-subnat
+DE	city	München (government portal)	muenchen.de	push-subnat
+DE	city	Köln (government portal)	stadt-koeln.de	push-subnat
+DE	city	Frankfurt am Main (government portal)	frankfurt.de	push-subnat
+DE	city	Stuttgart (government portal)	stuttgart.de	push-subnat
+DE	city	Düsseldorf (government portal)	duesseldorf.de	push-subnat
+DE	city	Leipzig (government portal)	leipzig.de	push-subnat
+DE	city	Dortmund (government portal)	dortmund.de	push-subnat
+DE	city	Essen (government portal)	essen.de	push-subnat
+DE	city	Dresden (government portal)	dresden.de	push-subnat
+DE	city	Nürnberg (government portal)	nuernberg.de	push-subnat
+DE	city	Hannover (government portal)	hannover.de	push-subnat
+DE	city	Duisburg (government portal)	duisburg.de	push-subnat
+DE	city	Bochum (government portal)	bochum.de	push-subnat
+DE	city	Wuppertal (government portal)	wuppertal.de	push-subnat
+DE	city	Bielefeld (government portal)	bielefeld.de	push-subnat
+CH	state	Nidwalden (government portal)	nw.ch	push-subnat
+CH	state	Basel-Stadt (government portal)	bs.ch	push-subnat
+CH	city	Zürich (government portal)	stadt-zuerich.ch	push-subnat
+CH	city	Genève (government portal)	geneve.ch	push-subnat
+CH	city	Lausanne (government portal)	lausanne.ch	push-subnat
+CH	city	Bern (government portal)	bern.ch	push-subnat
+CH	city	Winterthur (government portal)	stadt.winterthur.ch	push-subnat
+CH	city	Luzern (government portal)	stadtluzern.ch	push-subnat
+CH	city	St. Gallen (government portal)	stadt.sg.ch	push-subnat
+CH	city	Lugano (government portal)	lugano.ch	push-subnat
+CH	city	Biel/Bienne (government portal)	biel-bienne.ch	push-subnat
+CH	city	Thun (government portal)	thun.ch	push-subnat
+CH	city	Bellinzona (government portal)	bellinzona.ch	push-subnat
+CH	city	Köniz (government portal)	koeniz.ch	push-subnat
+CH	city	Fribourg (government portal)	ville-fribourg.ch	push-subnat
+CH	city	Schaffhausen (government portal)	stadt-schaffhausen.ch	push-subnat
+CH	city	Chur (government portal)	chur.ch	push-subnat
+AT	state	Wien (government portal)	wien.gv.at	push-subnat
+AT	state	Niederösterreich (government portal)	noe.gv.at	push-subnat
+AT	state	Oberösterreich (government portal)	land-oberoesterreich.gv.at	push-subnat
+AT	state	Steiermark (government portal)	steiermark.at	push-subnat
+AT	state	Tirol (government portal)	tirol.gv.at	push-subnat
+AT	state	Kärnten (government portal)	ktn.gv.at	push-subnat
+AT	state	Salzburg (government portal)	salzburg.gv.at	push-subnat
+AT	state	Vorarlberg (government portal)	vorarlberg.at	push-subnat
+AT	state	Burgenland (government portal)	burgenland.at	push-subnat
+AT	city	Graz (government portal)	graz.at	push-subnat
+AT	city	Linz (government portal)	linz.at	push-subnat
+AT	city	Salzburg (government portal)	stadt-salzburg.at	push-subnat
+AT	city	Innsbruck (government portal)	innsbruck.gv.at	push-subnat
+AT	city	Klagenfurt am Wörthersee (government portal)	klagenfurt.at	push-subnat
+AT	city	Villach (government portal)	villach.at	push-subnat
+AT	city	Wels (government portal)	wels.gv.at	push-subnat
+AT	city	Sankt Pölten (government portal)	st-poelten.at	push-subnat
+AT	city	Dornbirn (government portal)	dornbirn.at	push-subnat
+AT	city	Wiener Neustadt (government portal)	wiener-neustadt.at	push-subnat
+BE	state	Vlaanderen (government portal)	vlaanderen.be	push-subnat
+BE	state	Wallonie (finance department)	finances.wallonie.be	push-subnat
+BE	state	Bruxelles-Capitale (tax authority)	fiscalite.brussels	push-subnat
+BE	city	Antwerpen (government portal)	antwerpen.be	push-subnat
+BE	city	Gent (government portal)	stad.gent	push-subnat
+BE	city	Charleroi (government portal)	charleroi.be	push-subnat
+BE	city	Liège (government portal)	liege.be	push-subnat
+BE	city	Bruxelles (government portal)	bruxelles.be	push-subnat
+BE	city	Schaerbeek (government portal)	1030.be	push-subnat
+BE	city	Anderlecht (government portal)	anderlecht.be	push-subnat
+BE	city	Brugge (government portal)	brugge.be	push-subnat
+BE	city	Namur (government portal)	namur.be	push-subnat
+BE	city	Leuven (government portal)	leuven.be	push-subnat
+BE	city	Mons (government portal)	mons.be	push-subnat
+BE	city	Aalst (government portal)	aalst.be	push-subnat
+BE	city	Mechelen (government portal)	mechelen.be	push-subnat
+BE	city	Kortrijk (government portal)	kortrijk.be	push-subnat
+BE	city	Hasselt (government portal)	hasselt.be	push-subnat
+ES	state	Asturias (tax authority)	tributasenasturias.es	push-subnat
+ES	state	Cantabria (government portal)	cantabria.es	push-subnat
+ES	state	Castilla-La Mancha (tax authority)	portaltributario.jccm.es	push-subnat
+ES	state	Comunitat Valenciana (tax authority)	atv.gva.es	push-subnat
+ES	state	Extremadura (tax authority)	portaltributario.juntaex.es	push-subnat
+ES	state	Galicia (tax authority)	atriga.gal	push-subnat
+ES	state	Región de Murcia (tax authority)	agenciatributaria.carm.es	push-subnat
+ES	state	País Vasco (government portal)	euskadi.eus	push-subnat
+ES	state	Ceuta (government portal)	ceuta.es	push-subnat
+ES	state	Melilla (government portal)	melilla.es	push-subnat
+ES	city	Madrid (government portal)	madrid.es	push-subnat
+ES	city	Barcelona (government portal)	ajuntament.barcelona.cat	push-subnat
+ES	city	Valencia (government portal)	valencia.es	push-subnat
+ES	city	Sevilla (government portal)	sevilla.org	push-subnat
+ES	city	Zaragoza (government portal)	zaragoza.es	push-subnat
+ES	city	Málaga (government portal)	malaga.eu	push-subnat
+ES	city	Murcia (government portal)	murcia.es	push-subnat
+ES	city	Palma (government portal)	palma.cat	push-subnat
+ES	city	Las Palmas de Gran Canaria (government portal)	laspalmasgc.es	push-subnat
+ES	city	Bilbao (government portal)	bilbao.eus	push-subnat
+ES	city	Alicante (government portal)	alicante.es	push-subnat
+ES	city	Córdoba (government portal)	cordoba.es	push-subnat
+ES	city	Valladolid (government portal)	valladolid.es	push-subnat
+ES	city	Vigo (government portal)	vigo.org	push-subnat
+ES	city	Gijón (government portal)	gijon.es	push-subnat
+IT	state	Abruzzo (government portal)	regione.abruzzo.it	push-subnat
+IT	state	Basilicata (government portal)	regione.basilicata.it	push-subnat
+IT	state	Calabria (government portal)	regione.calabria.it	push-subnat
+IT	state	Campania (government portal)	regione.campania.it	push-subnat
+IT	state	Emilia-Romagna (government portal)	regione.emilia-romagna.it	push-subnat
+IT	state	Friuli-Venezia Giulia (government portal)	regione.fvg.it	push-subnat
+IT	state	Lazio (government portal)	regione.lazio.it	push-subnat
+IT	state	Liguria (government portal)	regione.liguria.it	push-subnat
+IT	state	Lombardia (government portal)	regione.lombardia.it	push-subnat
+IT	state	Marche (government portal)	regione.marche.it	push-subnat
+IT	state	Molise (government portal)	regione.molise.it	push-subnat
+IT	state	Piemonte (government portal)	regione.piemonte.it	push-subnat
+IT	state	Puglia (government portal)	regione.puglia.it	push-subnat
+IT	state	Sardegna (government portal)	regione.sardegna.it	push-subnat
+IT	state	Sicilia (government portal)	regione.sicilia.it	push-subnat
+IT	state	Toscana (government portal)	regione.toscana.it	push-subnat
+IT	state	Trentino-Alto Adige (government portal)	regione.taa.it	push-subnat
+IT	state	Trento (government portal)	provincia.tn.it	push-subnat
+IT	state	Bolzano (government portal)	provincia.bz.it	push-subnat
+IT	state	Umbria (government portal)	regione.umbria.it	push-subnat
+IT	state	Valle d'Aosta (government portal)	regione.vda.it	push-subnat
+IT	state	Veneto (government portal)	regione.veneto.it	push-subnat
+IT	city	Roma (government portal)	comune.roma.it	push-subnat
+IT	city	Milano (government portal)	comune.milano.it	push-subnat
+IT	city	Napoli (government portal)	comune.napoli.it	push-subnat
+IT	city	Torino (government portal)	comune.torino.it	push-subnat
+IT	city	Palermo (government portal)	comune.palermo.it	push-subnat
+IT	city	Genova (government portal)	comune.genova.it	push-subnat
+IT	city	Bologna (government portal)	comune.bologna.it	push-subnat
+IT	city	Firenze (government portal)	comune.firenze.it	push-subnat
+IT	city	Bari (government portal)	comune.bari.it	push-subnat
+IT	city	Catania (government portal)	comune.catania.it	push-subnat
+IT	city	Verona (government portal)	comune.verona.it	push-subnat
+IT	city	Venezia (government portal)	comune.venezia.it	push-subnat
+IT	city	Messina (government portal)	comune.messina.it	push-subnat
+IT	city	Padova (government portal)	comune.padova.it	push-subnat
+IT	city	Trieste (government portal)	comune.trieste.it	push-subnat
+IN	state	Maharashtra Goods and Services Tax Department (tax authority)	mahagst.gov.in	push-subnat
+IN	state	Maharashtra Finance Department (finance department)	finance.maharashtra.gov.in	push-subnat
+IN	state	Karnataka Commercial Taxes Department (tax authority)	ctax.kar.nic.in	push-subnat
+IN	state	Karnataka Department of Stamps and Registration (tax authority)	kaveri.karnataka.gov.in	push-subnat
+IN	state	Karnataka Finance Department (finance department)	finance.karnataka.gov.in	push-subnat
+IN	state	Tamil Nadu Commercial Taxes Department (tax authority)	ctd.tn.gov.in	push-subnat
+IN	state	Gujarat Commercial Tax Department (tax authority)	commercialtax.gujarat.gov.in	push-subnat
+IN	state	Gujarat Finance Department (finance department)	financedepartment.gujarat.gov.in	push-subnat
+IN	state	Uttar Pradesh Commercial Tax Department (tax authority)	comtax.up.nic.in	push-subnat
+IN	state	Uttar Pradesh Finance Department (finance department)	finance.up.nic.in	push-subnat
+IN	state	West Bengal Directorate of Commercial Taxes (tax authority)	wbcomtax.gov.in	push-subnat
+IN	state	West Bengal Finance Department (finance department)	finance.wb.gov.in	push-subnat
+IN	state	Telangana Commercial Taxes Department (tax authority)	tgct.gov.in	push-subnat
+IN	state	Andhra Pradesh Commercial Taxes Department (tax authority)	apct.gov.in	push-subnat
+IN	state	Andhra Pradesh Finance Department (finance department)	apfinance.gov.in	push-subnat
+IN	state	Rajasthan Commercial Taxes Department (tax authority)	rajtax.gov.in	push-subnat
+IN	state	Rajasthan Registration and Stamps Department (tax authority)	epanjiyan.rajasthan.gov.in	push-subnat
+IN	state	Rajasthan Finance Department (finance department)	finance.rajasthan.gov.in	push-subnat
+IN	state	Kerala State Goods and Services Tax Department (tax authority)	keralataxes.gov.in	push-subnat
+IN	state	Kerala Department of Registration (tax authority)	registration.kerala.gov.in	push-subnat
+IN	state	Kerala Finance Department (finance department)	finance.kerala.gov.in	push-subnat
+IN	state	Madhya Pradesh Commercial Tax Department (tax authority)	mptax.mp.gov.in	push-subnat
+IN	state	Madhya Pradesh Finance Department (finance department)	finance.mp.gov.in	push-subnat
+IN	state	Haryana Excise and Taxation Department (tax authority)	haryanatax.gov.in	push-subnat
+IN	state	Haryana Finance Department (finance department)	finhry.gov.in	push-subnat
+IN	state	Punjab Department of Excise and Taxation (tax authority)	taxation.punjab.gov.in	push-subnat
+IN	state	Punjab Department of Finance (finance department)	finance.punjab.gov.in	push-subnat
+IN	state	Bihar Department of Registration (tax authority)	nibandhan.bihar.gov.in	push-subnat
+IN	state	Odisha Commissionerate of CT and GST (tax authority)	odishatax.gov.in	push-subnat
+IN	state	Odisha Finance Department (finance department)	finance.odisha.gov.in	push-subnat
+IN	state	Assam Commissioner of Taxes (tax authority)	comtax.assam.gov.in	push-subnat
+IN	state	Assam Finance Department (finance department)	finance.assam.gov.in	push-subnat
+IN	state	Chhattisgarh Commercial Tax Department (tax authority)	comtax.cg.nic.in	push-subnat
+IN	state	Chhattisgarh Department of Registration and Stamps (tax authority)	epanjeeyan.cg.gov.in	push-subnat
+IN	state	Uttarakhand Stamps and Registration Department (tax authority)	registration.uk.gov.in	push-subnat
+IN	state	Goa Department of Commercial Taxes (tax authority)	goacomtax.gov.in	push-subnat
+IN	state	Delhi Department of Trade and Taxes (tax authority)	dvat.gov.in	push-subnat
+IN	state	Delhi Department of Revenue Registration (tax authority)	doris.delhigovt.nic.in	push-subnat
+IN	state	Delhi Finance Department (finance department)	finance.delhi.gov.in	push-subnat
+IN	state	Jammu and Kashmir State Taxes Department (tax authority)	jkcomtax.gov.in	push-subnat
+IN	state	Tripura Commissioner of Taxes (tax authority)	taxes.tripura.gov.in	push-subnat
+IN	state	Sikkim Commercial Taxes Division (tax authority)	sikkimtax.gov.in	push-subnat
+IN	state	Nagaland Department of State Taxes (tax authority)	nagalandtax.nic.in	push-subnat
+IN	state	Mizoram Taxation Department (tax authority)	zotax.nic.in	push-subnat
+IN	state	Manipur Department of Taxes (tax authority)	manipurvat.gov.in	push-subnat
+IN	city	Brihanmumbai Municipal Corporation (government portal)	portal.mcgm.gov.in	push-subnat
+IN	city	Municipal Corporation of Delhi (government portal)	mcdonline.nic.in	push-subnat
+IN	city	Bruhat Bengaluru Mahanagara Palike Property Tax (tax authority)	bbmptax.karnataka.gov.in	push-subnat
+IN	city	Ahmedabad Municipal Corporation (government portal)	ahmedabadcity.gov.in	push-subnat
+IN	city	Kolkata Municipal Corporation (government portal)	kmcgov.in	push-subnat
+IN	city	Surat Municipal Corporation (government portal)	suratmunicipal.gov.in	push-subnat
+IN	city	Pune Municipal Corporation (government portal)	pmc.gov.in	push-subnat
+IN	city	Lucknow Municipal Corporation (government portal)	lmc.up.nic.in	push-subnat
+IN	city	Kanpur Nagar Nigam (government portal)	kmc.up.nic.in	push-subnat
+IN	city	Nagpur Municipal Corporation (government portal)	nmcnagpur.gov.in	push-subnat
+IN	city	Indore Municipal Corporation (government portal)	imcindore.mp.gov.in	push-subnat
+IN	city	Thane Municipal Corporation (government portal)	thanecity.gov.in	push-subnat
+IN	city	Vadodara Municipal Corporation (government portal)	vmc.gov.in	push-subnat
+PK	state	Punjab Revenue Authority (tax authority)	pra.punjab.gov.pk	push-subnat
+PK	state	Punjab Excise Taxation and Narcotics Control Department (tax authority)	excise.punjab.gov.pk	push-subnat
+PK	state	Punjab Board of Revenue (tax authority)	bor.punjab.gov.pk	push-subnat
+PK	state	Punjab Finance Department (finance department)	finance.punjab.gov.pk	push-subnat
+PK	state	Sindh Revenue Board (tax authority)	srb.gos.pk	push-subnat
+PK	state	Sindh Excise Taxation and Narcotics Control Department (tax authority)	excise.gos.pk	push-subnat
+PK	state	Sindh Finance Department (finance department)	finance.gos.pk	push-subnat
+PK	state	Khyber Pakhtunkhwa Revenue Authority (tax authority)	kpra.gov.pk	push-subnat
+PK	state	Khyber Pakhtunkhwa Excise and Taxation Department (tax authority)	kpexcise.gov.pk	push-subnat
+PK	state	Khyber Pakhtunkhwa Finance Department (finance department)	finance.gkp.pk	push-subnat
+PK	state	Balochistan Revenue Authority (tax authority)	bra.gob.pk	push-subnat
+PK	state	Balochistan Finance Department (finance department)	finance.balochistan.gov.pk	push-subnat
+PK	state	Islamabad Excise and Taxation Department (tax authority)	islamabadexcise.gov.pk	push-subnat
+PK	state	Government of Azad Jammu and Kashmir (government portal)	ajk.gov.pk	push-subnat
+PK	state	Government of Gilgit-Baltistan (government portal)	gilgitbaltistan.gov.pk	push-subnat
+PK	city	Karachi Metropolitan Corporation (government portal)	kmc.gos.pk	push-subnat
+PK	city	Capital Development Authority Islamabad (government portal)	cda.gov.pk	push-subnat
+BD	city	Dhaka North City Corporation (government portal)	dncc.gov.bd	push-subnat
+BD	city	Dhaka South City Corporation (government portal)	dscc.gov.bd	push-subnat
+BD	city	Chattogram City Corporation (government portal)	ccc.org.bd	push-subnat
+BD	city	Khulna City Corporation (government portal)	khulnacity.org	push-subnat
+BD	city	Sylhet City Corporation (government portal)	scc.gov.bd	push-subnat
+BD	city	Gazipur City Corporation (government portal)	gcc.gov.bd	push-subnat
+BD	city	Narayanganj City Corporation (government portal)	ncc.gov.bd	push-subnat
+LK	state	Western Provincial Council (government portal)	wp.gov.lk	push-subnat
+LK	state	Central Provincial Council (government portal)	cp.gov.lk	push-subnat
+LK	state	Southern Provincial Council (government portal)	sp.gov.lk	push-subnat
+LK	state	North Western Provincial Council (government portal)	nw.gov.lk	push-subnat
+LK	state	Sabaragamuwa Provincial Council (government portal)	sg.gov.lk	push-subnat
+LK	state	Northern Provincial Council (government portal)	np.gov.lk	push-subnat
+LK	state	Eastern Provincial Council (government portal)	ep.gov.lk	push-subnat
+LK	state	Uva Provincial Council (government portal)	up.gov.lk	push-subnat
+LK	state	North Central Provincial Council (government portal)	nc.gov.lk	push-subnat
+LK	city	Colombo Municipal Council (government portal)	colombo.mc.gov.lk	push-subnat
+LK	city	Kandy Municipal Council (government portal)	kandy.mc.gov.lk	push-subnat
+LK	city	Sri Jayawardenepura Kotte Municipal Council (government portal)	kotte.mc.gov.lk	push-subnat
+LK	city	Galle Municipal Council (government portal)	galle.mc.gov.lk	push-subnat
+LK	city	Jaffna Municipal Council (government portal)	jaffna.mc.gov.lk	push-subnat
+LK	city	Negombo Municipal Council (government portal)	negombo.mc.gov.lk	push-subnat
+NP	state	Koshi Province Government (government portal)	koshi.gov.np	push-subnat
+NP	state	Madhesh Province Government (government portal)	madhesh.gov.np	push-subnat
+NP	state	Bagmati Province Government (government portal)	bagmati.gov.np	push-subnat
+NP	state	Gandaki Province Government (government portal)	gandaki.gov.np	push-subnat
+NP	state	Lumbini Province Government (government portal)	lumbini.gov.np	push-subnat
+NP	state	Karnali Province Government (government portal)	karnali.gov.np	push-subnat
+NP	state	Sudurpashchim Province Government (government portal)	sudurpashchim.gov.np	push-subnat
+NP	city	Kathmandu Metropolitan City (government portal)	kathmandu.gov.np	push-subnat
+NP	city	Lalitpur Metropolitan City (government portal)	lalitpurmun.gov.np	push-subnat
+NP	city	Pokhara Metropolitan City (government portal)	pokharamun.gov.np	push-subnat
+NP	city	Bharatpur Metropolitan City (government portal)	bharatpurmun.gov.np	push-subnat
+NP	city	Biratnagar Metropolitan City (government portal)	biratnagarmun.gov.np	push-subnat
+NP	city	Birgunj Metropolitan City (government portal)	birgunjmun.gov.np	push-subnat
+ID	state	DKI Jakarta Regional Revenue Agency (tax authority)	bapenda.jakarta.go.id	push-subnat
+ID	state	DKI Jakarta Online Tax Portal (tax authority)	pajakonline.jakarta.go.id	push-subnat
+ID	state	West Java Regional Revenue Agency (tax authority)	bapenda.jabarprov.go.id	push-subnat
+ID	state	Central Java Regional Revenue Agency (tax authority)	bapenda.jatengprov.go.id	push-subnat
+ID	state	East Java Regional Revenue Agency (tax authority)	bapenda.jatimprov.go.id	push-subnat
+ID	state	Banten Regional Revenue Agency (tax authority)	bapenda.bantenprov.go.id	push-subnat
+ID	state	Bali Regional Revenue Agency (tax authority)	bapenda.baliprov.go.id	push-subnat
+ID	state	Special Region of Yogyakarta Government (government portal)	jogjaprov.go.id	push-subnat
+ID	state	North Sumatra Regional Revenue Agency (tax authority)	bapenda.sumutprov.go.id	push-subnat
+ID	state	South Sumatra Regional Revenue Agency (tax authority)	bapenda.sumselprov.go.id	push-subnat
+ID	state	West Sumatra Regional Revenue Agency (tax authority)	bapenda.sumbarprov.go.id	push-subnat
+ID	state	Riau Regional Revenue Agency (tax authority)	bapenda.riau.go.id	push-subnat
+ID	state	Lampung Regional Revenue Agency (tax authority)	bapenda.lampungprov.go.id	push-subnat
+ID	state	South Sulawesi Regional Revenue Agency (tax authority)	bapenda.sulselprov.go.id	push-subnat
+ID	state	East Kalimantan Regional Revenue Agency (tax authority)	bapenda.kaltimprov.go.id	push-subnat
+ID	state	South Kalimantan Regional Revenue Agency (tax authority)	bapenda.kalselprov.go.id	push-subnat
+ID	state	West Kalimantan Regional Revenue Agency (tax authority)	bapenda.kalbarprov.go.id	push-subnat
+ID	state	Riau Islands Regional Revenue Agency (tax authority)	bapenda.kepriprov.go.id	push-subnat
+ID	state	Aceh Provincial Government (government portal)	acehprov.go.id	push-subnat
+ID	state	North Sulawesi Provincial Government (government portal)	sulutprov.go.id	push-subnat
+ID	state	West Nusa Tenggara Provincial Government (government portal)	ntbprov.go.id	push-subnat
+ID	city	Surabaya Regional Revenue Agency (tax authority)	bapenda.surabaya.go.id	push-subnat
+ID	city	Bandung Regional Revenue Agency (tax authority)	bapenda.bandung.go.id	push-subnat
+ID	city	Bekasi Regional Revenue Agency (tax authority)	bapenda.bekasikota.go.id	push-subnat
+ID	city	Medan City Government (government portal)	pemkomedan.go.id	push-subnat
+ID	city	Depok City Government (government portal)	depok.go.id	push-subnat
+ID	city	Tangerang City Government (government portal)	tangerangkota.go.id	push-subnat
+ID	city	South Tangerang City Government (government portal)	tangerangselatankota.go.id	push-subnat
+ID	city	Semarang Regional Revenue Agency (tax authority)	bapenda.semarangkota.go.id	push-subnat
+ID	city	Palembang City Government (government portal)	palembang.go.id	push-subnat
+ID	city	Makassar City Government (government portal)	makassarkota.go.id	push-subnat
+ID	city	Batam City Government (government portal)	batam.go.id	push-subnat
+ID	city	Bogor City Government (government portal)	kotabogor.go.id	push-subnat
+ID	city	Malang Regional Revenue Agency (tax authority)	bapenda.malangkota.go.id	push-subnat
+ID	city	Denpasar City Government (government portal)	denpasarkota.go.id	push-subnat
+ID	city	Pekanbaru City Government (government portal)	pekanbaru.go.id	push-subnat
+MY	state	Selangor State Government (government portal)	selangor.gov.my	push-subnat
+MY	state	Selangor Land and Mines Office (tax authority)	ptg.selangor.gov.my	push-subnat
+MY	state	Johor State Government (government portal)	johor.gov.my	push-subnat
+MY	state	Penang State Government (government portal)	penang.gov.my	push-subnat
+MY	state	Penang Land and Mines Office (tax authority)	ptg.penang.gov.my	push-subnat
+MY	state	Perak State Government (government portal)	perak.gov.my	push-subnat
+MY	state	Sarawak State Government (government portal)	sarawak.gov.my	push-subnat
+MY	state	Sabah State Government (government portal)	sabah.gov.my	push-subnat
+MY	state	Sabah Ministry of Finance (finance department)	mof.sabah.gov.my	push-subnat
+MY	state	Kedah State Government (government portal)	kedah.gov.my	push-subnat
+MY	state	Kelantan State Government (government portal)	kelantan.gov.my	push-subnat
+MY	state	Terengganu State Government (government portal)	terengganu.gov.my	push-subnat
+MY	state	Pahang State Government (government portal)	pahang.gov.my	push-subnat
+MY	state	Negeri Sembilan State Government (government portal)	ns.gov.my	push-subnat
+MY	state	Melaka State Government (government portal)	melaka.gov.my	push-subnat
+MY	state	Perlis State Government (government portal)	perlis.gov.my	push-subnat
+MY	city	Kuala Lumpur City Hall (government portal)	dbkl.gov.my	push-subnat
+MY	city	Petaling Jaya City Council (government portal)	mbpj.gov.my	push-subnat
+MY	city	Shah Alam City Council (government portal)	mbsa.gov.my	push-subnat
+MY	city	Subang Jaya City Council (government portal)	mbsj.gov.my	push-subnat
+MY	city	Penang Island City Council (government portal)	mbpp.gov.my	push-subnat
+MY	city	Seberang Perai City Council (government portal)	mbsp.gov.my	push-subnat
+MY	city	Johor Bahru City Council (government portal)	mbjb.gov.my	push-subnat
+MY	city	Ipoh City Council (government portal)	mbi.gov.my	push-subnat
+MY	city	Kota Kinabalu City Hall (government portal)	dbkk.sabah.gov.my	push-subnat
+MY	city	Kuching South City Council (government portal)	mbks.sarawak.gov.my	push-subnat
+MY	city	Iskandar Puteri City Council (government portal)	mbip.gov.my	push-subnat
+MY	city	Melaka Historic City Council (government portal)	mbmb.gov.my	push-subnat
+MY	city	Seremban City Council (government portal)	mbs.gov.my	push-subnat
+MY	city	Kuantan City Council (government portal)	mbk.gov.my	push-subnat
+MY	city	Putrajaya Corporation (government portal)	ppj.gov.my	push-subnat
+PH	state	Cebu Provincial Government (government portal)	cebu.gov.ph	push-subnat
+PH	state	Cavite Provincial Government (government portal)	cavite.gov.ph	push-subnat
+PH	state	Laguna Provincial Government (government portal)	laguna.gov.ph	push-subnat
+PH	state	Bulacan Provincial Government (government portal)	bulacan.gov.ph	push-subnat
+PH	state	Pampanga Provincial Government (government portal)	pampanga.gov.ph	push-subnat
+PH	state	Rizal Provincial Government (government portal)	rizalprovince.ph	push-subnat
+PH	state	Batangas Provincial Government (government portal)	batangas.gov.ph	push-subnat
+PH	state	Iloilo Provincial Government (government portal)	iloilo.gov.ph	push-subnat
+PH	state	Negros Occidental Provincial Government (government portal)	negros-occ.gov.ph	push-subnat
+PH	state	Pangasinan Provincial Government (government portal)	pangasinan.gov.ph	push-subnat
+PH	city	Quezon City Government (government portal)	quezoncity.gov.ph	push-subnat
+PH	city	City of Manila (government portal)	manila.gov.ph	push-subnat
+PH	city	City of Makati (government portal)	makati.gov.ph	push-subnat
+PH	city	City Government of Davao (government portal)	davaocity.gov.ph	push-subnat
+PH	city	Cebu City Government (government portal)	cebucity.gov.ph	push-subnat
+PH	city	City of Taguig (government portal)	taguig.gov.ph	push-subnat
+PH	city	Pasig City Government (government portal)	pasigcity.gov.ph	push-subnat
+PH	city	City of Mandaluyong (government portal)	mandaluyong.gov.ph	push-subnat
+PH	city	Caloocan City Government (government portal)	caloocancity.gov.ph	push-subnat
+PH	city	Paranaque City Government (government portal)	paranaquecity.gov.ph	push-subnat
+PH	city	Pasay City Government (government portal)	pasay.gov.ph	push-subnat
+PH	city	City Government of Muntinlupa (government portal)	muntinlupacity.gov.ph	push-subnat
+PH	city	Iloilo City Government (government portal)	iloilocity.gov.ph	push-subnat
+PH	city	Cagayan de Oro City Government (government portal)	cagayandeoro.gov.ph	push-subnat
+PH	city	Baguio City Government (government portal)	baguio.gov.ph	push-subnat
+TH	city	Bangkok Metropolitan Administration (government portal)	bangkok.go.th	push-subnat
+TH	city	Pattaya City (government portal)	pattaya.go.th	push-subnat
+TH	city	Chiang Mai City Municipality (government portal)	cmcity.go.th	push-subnat
+TH	city	Nakhon Ratchasima City Municipality (government portal)	koratcity.go.th	push-subnat
+TH	city	Khon Kaen City Municipality (government portal)	kkmuni.go.th	push-subnat
+TH	city	Hat Yai City Municipality (government portal)	hatyaicity.go.th	push-subnat
+TH	city	Phuket City Municipality (government portal)	phuketcity.go.th	push-subnat
+TH	city	Nonthaburi City Municipality (government portal)	nakornnont.go.th	push-subnat
+TH	city	Udon Thani City Municipality (government portal)	udoncity.go.th	push-subnat
+TH	city	Pak Kret City Municipality (government portal)	pakkretcity.go.th	push-subnat
+TH	city	Surat Thani City Municipality (government portal)	suratcity.go.th	push-subnat
+TH	city	Chiang Rai City Municipality (government portal)	chiangraicity.go.th	push-subnat
+TH	state	Chonburi Provincial Government (government portal)	chonburi.go.th	push-subnat
+TH	state	Chiang Mai Provincial Government (government portal)	chiangmai.go.th	push-subnat
+TH	state	Phuket Provincial Government (government portal)	phuket.go.th	push-subnat
+TH	state	Nakhon Ratchasima Provincial Government (government portal)	nakhonratchasima.go.th	push-subnat
+TH	state	Khon Kaen Provincial Government (government portal)	khonkaen.go.th	push-subnat
+TH	state	Songkhla Provincial Government (government portal)	songkhla.go.th	push-subnat
+TH	state	Nonthaburi Provincial Government (government portal)	nonthaburi.go.th	push-subnat
+TH	state	Pathum Thani Provincial Government (government portal)	pathumthani.go.th	push-subnat
+TH	state	Samut Prakan Provincial Government (government portal)	samutprakan.go.th	push-subnat
+TH	state	Rayong Provincial Government (government portal)	rayong.go.th	push-subnat
+VN	city	Ho Chi Minh City Tax Department (tax authority)	tphcm.gdt.gov.vn	push-subnat
+VN	city	Hanoi Tax Department (tax authority)	hanoi.gdt.gov.vn	push-subnat
+VN	city	Da Nang Tax Department (tax authority)	danang.gdt.gov.vn	push-subnat
+VN	city	Hai Phong Tax Department (tax authority)	haiphong.gdt.gov.vn	push-subnat
+VN	city	Can Tho Tax Department (tax authority)	cantho.gdt.gov.vn	push-subnat
+VN	state	Binh Duong Tax Department (tax authority)	binhduong.gdt.gov.vn	push-subnat
+VN	state	Dong Nai Tax Department (tax authority)	dongnai.gdt.gov.vn	push-subnat
+VN	state	Bac Ninh Tax Department (tax authority)	bacninh.gdt.gov.vn	push-subnat
+VN	state	Quang Ninh Tax Department (tax authority)	quangninh.gdt.gov.vn	push-subnat
+VN	state	Long An Tax Department (tax authority)	longan.gdt.gov.vn	push-subnat
+VN	state	Khanh Hoa Tax Department (tax authority)	khanhhoa.gdt.gov.vn	push-subnat
+VN	state	Nghe An Tax Department (tax authority)	nghean.gdt.gov.vn	push-subnat
+VN	state	Thanh Hoa Tax Department (tax authority)	thanhhoa.gdt.gov.vn	push-subnat
+VN	state	Hai Duong Tax Department (tax authority)	haiduong.gdt.gov.vn	push-subnat
+VN	state	Thai Nguyen Tax Department (tax authority)	thainguyen.gdt.gov.vn	push-subnat
+VN	state	Vinh Phuc Tax Department (tax authority)	vinhphuc.gdt.gov.vn	push-subnat
+VN	state	Hung Yen Tax Department (tax authority)	hungyen.gdt.gov.vn	push-subnat
+VN	state	Thua Thien Hue Tax Department (tax authority)	thuathienhue.gdt.gov.vn	push-subnat
+VN	city	Ho Chi Minh City People's Committee (government portal)	hochiminhcity.gov.vn	push-subnat
+VN	city	Da Nang People's Committee (government portal)	danang.gov.vn	push-subnat
+VN	city	Hai Phong People's Committee (government portal)	haiphong.gov.vn	push-subnat
+VN	city	Can Tho People's Committee (government portal)	cantho.gov.vn	push-subnat
+VN	state	Dong Nai Provincial Portal (government portal)	dongnai.gov.vn	push-subnat
+JP	state	Tokyo Metropolitan Government Bureau of Taxation (tax authority)	tax.metro.tokyo.lg.jp	push-subnat
+JP	state	Tokyo Metropolitan Government (government portal)	metro.tokyo.lg.jp	push-subnat
+JP	state	Hokkaido Prefectural Government (government portal)	pref.hokkaido.lg.jp	push-subnat
+JP	state	Aomori Prefectural Government (government portal)	pref.aomori.lg.jp	push-subnat
+JP	state	Miyagi Prefectural Government (government portal)	pref.miyagi.jp	push-subnat
+JP	state	Akita Prefectural Government (government portal)	pref.akita.lg.jp	push-subnat
+JP	state	Yamagata Prefectural Government (government portal)	pref.yamagata.jp	push-subnat
+JP	state	Fukushima Prefectural Government (government portal)	pref.fukushima.lg.jp	push-subnat
+JP	state	Ibaraki Prefectural Government (government portal)	pref.ibaraki.jp	push-subnat
+JP	state	Tochigi Prefectural Government (government portal)	pref.tochigi.lg.jp	push-subnat
+JP	state	Gunma Prefectural Government (government portal)	pref.gunma.jp	push-subnat
+JP	state	Saitama Prefectural Government (government portal)	pref.saitama.lg.jp	push-subnat
+JP	state	Chiba Prefectural Government (government portal)	pref.chiba.lg.jp	push-subnat
+JP	state	Kanagawa Prefectural Government (government portal)	pref.kanagawa.jp	push-subnat
+JP	state	Niigata Prefectural Government (government portal)	pref.niigata.lg.jp	push-subnat
+JP	state	Toyama Prefectural Government (government portal)	pref.toyama.jp	push-subnat
+JP	state	Ishikawa Prefectural Government (government portal)	pref.ishikawa.lg.jp	push-subnat
+JP	state	Fukui Prefectural Government (government portal)	pref.fukui.lg.jp	push-subnat
+JP	state	Yamanashi Prefectural Government (government portal)	pref.yamanashi.jp	push-subnat
+JP	state	Nagano Prefectural Government (government portal)	pref.nagano.lg.jp	push-subnat
+JP	state	Gifu Prefectural Government (government portal)	pref.gifu.lg.jp	push-subnat
+JP	state	Shizuoka Prefectural Government (government portal)	pref.shizuoka.jp	push-subnat
+JP	state	Aichi Prefectural Government (government portal)	pref.aichi.jp	push-subnat
+JP	state	Mie Prefectural Government (government portal)	pref.mie.lg.jp	push-subnat
+JP	state	Shiga Prefectural Government (government portal)	pref.shiga.lg.jp	push-subnat
+JP	state	Kyoto Prefectural Government (government portal)	pref.kyoto.jp	push-subnat
+JP	state	Osaka Prefectural Government (government portal)	pref.osaka.lg.jp	push-subnat
+JP	state	Nara Prefectural Government (government portal)	pref.nara.jp	push-subnat
+JP	state	Wakayama Prefectural Government (government portal)	pref.wakayama.lg.jp	push-subnat
+JP	state	Tottori Prefectural Government (government portal)	pref.tottori.lg.jp	push-subnat
+JP	state	Shimane Prefectural Government (government portal)	pref.shimane.lg.jp	push-subnat
+JP	state	Okayama Prefectural Government (government portal)	pref.okayama.jp	push-subnat
+JP	state	Hiroshima Prefectural Government (government portal)	pref.hiroshima.lg.jp	push-subnat
+JP	state	Yamaguchi Prefectural Government (government portal)	pref.yamaguchi.lg.jp	push-subnat
+JP	state	Tokushima Prefectural Government (government portal)	pref.tokushima.lg.jp	push-subnat
+JP	state	Kagawa Prefectural Government (government portal)	pref.kagawa.lg.jp	push-subnat
+JP	state	Ehime Prefectural Government (government portal)	pref.ehime.jp	push-subnat
+JP	state	Kochi Prefectural Government (government portal)	pref.kochi.lg.jp	push-subnat
+JP	state	Fukuoka Prefectural Government (government portal)	pref.fukuoka.lg.jp	push-subnat
+JP	state	Saga Prefectural Government (government portal)	pref.saga.lg.jp	push-subnat
+JP	state	Nagasaki Prefectural Government (government portal)	pref.nagasaki.jp	push-subnat
+JP	state	Kumamoto Prefectural Government (government portal)	pref.kumamoto.jp	push-subnat
+JP	state	Oita Prefectural Government (government portal)	pref.oita.jp	push-subnat
+JP	state	Miyazaki Prefectural Government (government portal)	pref.miyazaki.lg.jp	push-subnat
+JP	state	Kagoshima Prefectural Government (government portal)	pref.kagoshima.jp	push-subnat
+JP	state	Okinawa Prefectural Government (government portal)	pref.okinawa.jp	push-subnat
+JP	city	Yokohama City (government portal)	city.yokohama.lg.jp	push-subnat
+JP	city	Osaka City (government portal)	city.osaka.lg.jp	push-subnat
+JP	city	Nagoya City (government portal)	city.nagoya.jp	push-subnat
+JP	city	Sapporo City (government portal)	city.sapporo.jp	push-subnat
+JP	city	Fukuoka City (government portal)	city.fukuoka.lg.jp	push-subnat
+JP	city	Kawasaki City (government portal)	city.kawasaki.jp	push-subnat
+JP	city	Kobe City (government portal)	city.kobe.lg.jp	push-subnat
+JP	city	Kyoto City (government portal)	city.kyoto.lg.jp	push-subnat
+JP	city	Saitama City (government portal)	city.saitama.lg.jp	push-subnat
+JP	city	Hiroshima City (government portal)	city.hiroshima.lg.jp	push-subnat
+JP	city	Sendai City (government portal)	city.sendai.jp	push-subnat
+JP	city	Chiba City (government portal)	city.chiba.jp	push-subnat
+JP	city	Kitakyushu City (government portal)	city.kitakyushu.lg.jp	push-subnat
+JP	city	Sakai City (government portal)	city.sakai.lg.jp	push-subnat
+JP	city	Niigata City (government portal)	city.niigata.lg.jp	push-subnat
+KR	city	Seoul Metropolitan Government ETAX (tax authority)	etax.seoul.go.kr	push-subnat
+KR	city	Seoul Metropolitan Government (government portal)	seoul.go.kr	push-subnat
+KR	city	Busan Metropolitan City ETAX (tax authority)	etax.busan.go.kr	push-subnat
+KR	city	Busan Metropolitan City (government portal)	busan.go.kr	push-subnat
+KR	city	Incheon Metropolitan City ETAX (tax authority)	etax.incheon.go.kr	push-subnat
+KR	city	Incheon Metropolitan City (government portal)	incheon.go.kr	push-subnat
+KR	city	Daegu Metropolitan City ETAX (tax authority)	etax.daegu.go.kr	push-subnat
+KR	city	Daegu Metropolitan City (government portal)	daegu.go.kr	push-subnat
+KR	city	Daejeon Metropolitan City (government portal)	daejeon.go.kr	push-subnat
+KR	city	Gwangju Metropolitan City (government portal)	gwangju.go.kr	push-subnat
+KR	city	Ulsan Metropolitan City (government portal)	ulsan.go.kr	push-subnat
+KR	city	Sejong Special Self-Governing City (government portal)	sejong.go.kr	push-subnat
+KR	city	Suwon City (government portal)	suwon.go.kr	push-subnat
+KR	city	Yongin City (government portal)	yongin.go.kr	push-subnat
+KR	city	Goyang City (government portal)	goyang.go.kr	push-subnat
+KR	city	Changwon City (government portal)	changwon.go.kr	push-subnat
+KR	city	Seongnam City (government portal)	seongnam.go.kr	push-subnat
+KR	city	Cheongju City (government portal)	cheongju.go.kr	push-subnat
+KR	state	Gyeonggi Province (government portal)	gg.go.kr	push-subnat
+KR	state	North Chungcheong Province (government portal)	chungbuk.go.kr	push-subnat
+KR	state	South Chungcheong Province (government portal)	chungnam.go.kr	push-subnat
+KR	state	Jeonbuk State (government portal)	jeonbuk.go.kr	push-subnat
+KR	state	South Jeolla Province (government portal)	jeonnam.go.kr	push-subnat
+KR	state	North Gyeongsang Province (government portal)	gb.go.kr	push-subnat
+KR	state	South Gyeongsang Province (government portal)	gyeongnam.go.kr	push-subnat
+KR	state	Jeju Special Self-Governing Province (government portal)	jeju.go.kr	push-subnat
+TW	city	Taipei City Revenue Service (tax authority)	tpctax.gov.taipei	push-subnat
+TW	city	New Taipei City Revenue Service (tax authority)	tax.ntpc.gov.tw	push-subnat
+TW	city	Taoyuan City Local Tax Bureau (tax authority)	tytax.tycg.gov.tw	push-subnat
+TW	city	Taichung City Local Tax Bureau (tax authority)	tax.taichung.gov.tw	push-subnat
+TW	city	Tainan City Finance and Local Tax Bureau (tax authority)	tntb.gov.tw	push-subnat
+TW	city	Kaohsiung City Revenue Service (tax authority)	kctax.gov.tw	push-subnat
+TW	city	Keelung City Tax Bureau (tax authority)	kltb.gov.tw	push-subnat
+TW	city	Hsinchu City Tax Bureau (tax authority)	hcct.gov.tw	push-subnat
+TW	city	Chiayi City Finance and Tax Bureau (tax authority)	citax.gov.tw	push-subnat
+TW	state	Hsinchu County Tax Bureau (tax authority)	chutax.gov.tw	push-subnat
+TW	state	Miaoli County Tax Bureau (tax authority)	mlftax.gov.tw	push-subnat
+TW	state	Changhua County Local Tax Bureau (tax authority)	changtax.gov.tw	push-subnat
+TW	state	Nantou County Tax Bureau (tax authority)	nttb.gov.tw	push-subnat
+TW	state	Yunlin County Tax Bureau (tax authority)	yltb.gov.tw	push-subnat
+TW	state	Chiayi County Finance and Tax Bureau (tax authority)	cyhtax.gov.tw	push-subnat
+TW	state	Pingtung County Finance and Local Tax Bureau (tax authority)	pttb.gov.tw	push-subnat
+TW	state	Yilan County Local Tax Bureau (tax authority)	iltb.gov.tw	push-subnat
+TW	state	Hualien County Local Tax Bureau (tax authority)	hltb.gov.tw	push-subnat
+TW	state	Taitung County Tax Bureau (tax authority)	tttb.gov.tw	push-subnat
+TW	state	Penghu County Tax Bureau (tax authority)	phtax.gov.tw	push-subnat
+TW	state	Kinmen County Tax Bureau (tax authority)	kmtax.gov.tw	push-subnat
+CN	city	Beijing Municipal Tax Service (tax authority)	beijing.chinatax.gov.cn	push-subnat
+CN	city	Tianjin Municipal Tax Service (tax authority)	tianjin.chinatax.gov.cn	push-subnat
+CN	city	Shanghai Municipal Tax Service (tax authority)	shanghai.chinatax.gov.cn	push-subnat
+CN	city	Chongqing Municipal Tax Service (tax authority)	chongqing.chinatax.gov.cn	push-subnat
+CN	city	Shenzhen Municipal Tax Service (tax authority)	shenzhen.chinatax.gov.cn	push-subnat
+CN	city	Dalian Municipal Tax Service (tax authority)	dalian.chinatax.gov.cn	push-subnat
+CN	city	Ningbo Municipal Tax Service (tax authority)	ningbo.chinatax.gov.cn	push-subnat
+CN	city	Xiamen Municipal Tax Service (tax authority)	xiamen.chinatax.gov.cn	push-subnat
+CN	city	Qingdao Municipal Tax Service (tax authority)	qingdao.chinatax.gov.cn	push-subnat
+CN	state	Hebei Provincial Tax Service (tax authority)	hebei.chinatax.gov.cn	push-subnat
+CN	state	Shanxi Provincial Tax Service (tax authority)	shanxi.chinatax.gov.cn	push-subnat
+CN	state	Inner Mongolia Autonomous Region Tax Service (tax authority)	neimenggu.chinatax.gov.cn	push-subnat
+CN	state	Liaoning Provincial Tax Service (tax authority)	liaoning.chinatax.gov.cn	push-subnat
+CN	state	Jilin Provincial Tax Service (tax authority)	jilin.chinatax.gov.cn	push-subnat
+CN	state	Heilongjiang Provincial Tax Service (tax authority)	heilongjiang.chinatax.gov.cn	push-subnat
+CN	state	Jiangsu Provincial Tax Service (tax authority)	jiangsu.chinatax.gov.cn	push-subnat
+CN	state	Zhejiang Provincial Tax Service (tax authority)	zhejiang.chinatax.gov.cn	push-subnat
+CN	state	Anhui Provincial Tax Service (tax authority)	anhui.chinatax.gov.cn	push-subnat
+CN	state	Fujian Provincial Tax Service (tax authority)	fujian.chinatax.gov.cn	push-subnat
+CN	state	Jiangxi Provincial Tax Service (tax authority)	jiangxi.chinatax.gov.cn	push-subnat
+CN	state	Shandong Provincial Tax Service (tax authority)	shandong.chinatax.gov.cn	push-subnat
+CN	state	Henan Provincial Tax Service (tax authority)	henan.chinatax.gov.cn	push-subnat
+CN	state	Hubei Provincial Tax Service (tax authority)	hubei.chinatax.gov.cn	push-subnat
+CN	state	Hunan Provincial Tax Service (tax authority)	hunan.chinatax.gov.cn	push-subnat
+CN	state	Guangxi Zhuang Autonomous Region Tax Service (tax authority)	guangxi.chinatax.gov.cn	push-subnat
+CN	state	Hainan Provincial Tax Service (tax authority)	hainan.chinatax.gov.cn	push-subnat
+CN	state	Sichuan Provincial Tax Service (tax authority)	sichuan.chinatax.gov.cn	push-subnat
+CN	state	Guizhou Provincial Tax Service (tax authority)	guizhou.chinatax.gov.cn	push-subnat
+CN	state	Yunnan Provincial Tax Service (tax authority)	yunnan.chinatax.gov.cn	push-subnat
+CN	state	Tibet Autonomous Region Tax Service (tax authority)	xizang.chinatax.gov.cn	push-subnat
+CN	state	Shaanxi Provincial Tax Service (tax authority)	shaanxi.chinatax.gov.cn	push-subnat
+CN	state	Gansu Provincial Tax Service (tax authority)	gansu.chinatax.gov.cn	push-subnat
+CN	state	Qinghai Provincial Tax Service (tax authority)	qinghai.chinatax.gov.cn	push-subnat
+CN	state	Ningxia Hui Autonomous Region Tax Service (tax authority)	ningxia.chinatax.gov.cn	push-subnat
+CN	state	Xinjiang Uygur Autonomous Region Tax Service (tax authority)	xinjiang.chinatax.gov.cn	push-subnat

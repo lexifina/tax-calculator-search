@@ -15,7 +15,7 @@ META = {
     'url': 'https://www.zus.pl/firmy/przedsiebiorco-przeczytaj-wazne/kalkulator-skladki-zdrowotnej',
     'kind': 'html-form', 'currency': 'PLN',
     'headings': {'2100': 'Składka na ubezpieczenie zdrowotne - suma (monthly * 12)'},
-    'families': [{'name': 'self_employed_scale', 'income_key': 'selfEmployment', 'case': {'age': 40}}],
+    'families': [{'name': 'self_employed_scale', 'income_key': 'selfEmployment', 'case': {'age': 40, 'adult': {'plZus': 'none'}}}],
     'range': [12000, 600000], 'step': 12, 'edges': [57672],
     'law_urls': [], 'law_keywords': ['składka zdrowotna', 'zasady ogólne', 'skala podatkowa'],
 }

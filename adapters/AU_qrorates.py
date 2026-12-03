@@ -21,13 +21,13 @@ META = {
     'country': 'AU',
     'tax': 'Queensland transfer duty rates',
     'tax_year': '2024-2025',
-    'model_year': 2025,
+    'model_year': 2026,
     'kind': 'table',
     'case_kind': 'transfer',
     'points': True,
     'currency': 'AUD',
     'url': 'https://qro.qld.gov.au/duties/transfer-duty/calculate/rates/',
-    'headings': {'4400': 'Transfer duty payable (Queensland general/investment rates)'},
+    'headings': {'4400:Transfer duty (QLD)': 'Transfer duty payable (Queensland general/investment rates)'},
     'families': [
         {
             'name': 'investment',
@@ -35,7 +35,7 @@ META = {
             'case': {
                 'kind': 'transfer',
                 'transfer': 'property',
-                'asset_kind': 'other',
+                'asset_kind': 'realEstate',
                 'region': 'QLD',
                 'date': '2025-09-15',
                 'first_home': False,
@@ -77,7 +77,7 @@ def points():
     for p in PRICES:
         c = dict(base_case)
         c['price'] = p
-        pts.append(F.pt('investment', c, p, {'4400': duty(p)}, edges=EDGES))
+        pts.append(F.pt('investment', c, p, {'4400:Transfer duty (QLD)': duty(p)}, edges=EDGES))
     return F.number(pts)
 
 

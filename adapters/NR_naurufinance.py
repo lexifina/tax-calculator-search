@@ -41,7 +41,7 @@ META = {
         {
             'name': 'non_resident_20pct_wht',
             'income_key': 'wages',
-            'case': {'age': 40, 'married': False, 'children': [], 'resident': False, 'adult': {'resident': False}},
+            'case': {'age': 40, 'married': False, 'children': [], 'household': {'resident': False, 'nrCategory': 'other'}},
             'edges': [],
         },
     ],
@@ -82,8 +82,7 @@ def points():
             'age': 40,
             'married': False,
             'children': [],
-            'resident': False,
-            'adult': {'resident': False},
+            'household': {'resident': False, 'nrCategory': 'other'},
             'wages': w,
         }
         pts.append(F.pt('non_resident_20pct_wht', case, w, {'1100': tax}))

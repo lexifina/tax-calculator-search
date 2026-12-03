@@ -28,7 +28,7 @@ META = {
     'points': True,
     'currency': 'AUD',
     'url': 'https://www.tro.tas.gov.au/Home/MultiplePropertyCalculator',
-    'headings': {'4100': 'Tasmania multiple property land tax and FILTS (AUD)'},
+    'headings': {'4100:Land tax (TAS)': 'Tasmania multiple property land tax and FILTS (AUD)'},
     'families': [
         {
             'name': 'tas_multi_combined',
@@ -81,7 +81,7 @@ def points():
             'ext': {'assets': [{'kind': 'realEstate', 'region': 'TAS', 'assessed': v}]},
             'extra': {'combined_assessed_land_value': v},
         }
-        pts.append(F.pt('tas_multi_combined', c, v, {'4100': tax}, edges=(125_000, 500_000),
+        pts.append(F.pt('tas_multi_combined', c, v, {'4100:Land tax (TAS)': tax}, edges=(125_000, 500_000),
                         note=f'TAS combined land tax on ALV AUD {v:,} -> AUD {tax:,.2f}'))
     for v in VALUES:
         tot = _calc_tas_general(v)
@@ -93,7 +93,7 @@ def points():
             'ext': {'assets': [{'kind': 'realEstate', 'region': 'TAS', 'assessed': v}]},
             'extra': {'combined_assessed_land_value': v, 'individual_assessed_land_value': iv},
         }
-        pts.append(F.pt('tas_multi_half_prop', c, v, {'4100': prop_tax}, edges=(125_000, 500_000),
+        pts.append(F.pt('tas_multi_half_prop', c, v, {'4100:Land tax (TAS)': prop_tax}, edges=(125_000, 500_000),
                         note=f'TAS apportioned 50% property tax on combined ALV AUD {v:,} -> AUD {prop_tax:,.2f}'))
     for v in VALUES:
         ltx = _calc_tas_general(v)
@@ -105,7 +105,7 @@ def points():
             'ext': {'assets': [{'kind': 'realEstate', 'region': 'TAS', 'assessed': v}]},
             'extra': {'combined_assessed_land_value': v, 'foreign_ownership_pct': 100},
         }
-        pts.append(F.pt('tas_multi_filts_100pct', c, v, {'4100': tot}, edges=(125_000, 500_000),
+        pts.append(F.pt('tas_multi_filts_100pct', c, v, {'4100:Land tax (TAS)': tot}, edges=(125_000, 500_000),
                         note=f'TAS combined land tax + 100% FILTS (2%) on ALV AUD {v:,} -> AUD {tot:,.2f}'))
     return F.number(pts)
 

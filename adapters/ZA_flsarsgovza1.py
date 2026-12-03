@@ -28,7 +28,7 @@ META = {
     "country": "ZA",
     "tax": "PAYE — SARS 2026 Monthly Tax Deduction Tables (PAYE-GEN-01-G01-A03)",
     "tax_year": "2026 (1 Mar 2025 - 28 Feb 2026)",
-    "model_year": 2026,
+    "model_year": 2025,  # SARS 2026 tax year = 1 Mar 2025 - 28 Feb 2026 = ZA model 2025
     "kind": "table",
     "url": PAGE_URL,
     "currency": "ZAR",

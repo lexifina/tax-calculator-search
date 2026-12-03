@@ -32,7 +32,7 @@ META = {
     'country': 'GH',
     'tax': 'Personal Income Tax (GRA PIT Calculator, Year of Assessment 2026, Act 1178)',
     'tax_year': '2026',
-    'model_year': 2025,
+    'model_year': 2026,
     'url': URL,
     'kind': 'js-app',
     'currency': 'GHS',
@@ -131,7 +131,7 @@ def run(case):
     key = {'basis': 'annual', 'wages': amount}
 
     def get():
-        if net.NONET:
+        if net.NONET and not os.path.exists('%s/%s/app.js' % (RAW, ID)):
             raise FetchError('offline (--no-net)')
         r = _eval(amount)
         r['input'] = amount

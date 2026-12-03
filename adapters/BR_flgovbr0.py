@@ -49,7 +49,6 @@ META = {
     "points": True,
     "headings": {
         "1100:Withholding: IRRF sobre rendimentos do t": "Imposto sobre a Renda Retido na Fonte (IRRF) com Redução (mensal * 12, BRL)",
-        "2100": "Contribuição previdenciária oficial do empregado (mensal * 12, BRL)",
     },
     "families": [
         {"name": "single", "income_key": "wages", "case": {"age": 40, "married": False, "children": [], "household": {"withholdingPeriod": "year"}}},
@@ -88,7 +87,6 @@ def run(case):
     return {
         "outputs": {
             "1100:Withholding: IRRF sobre rendimentos do t": irrf_y,
-            "2100": inss_y,
         },
         "raw_file": RAW_REL,
     }

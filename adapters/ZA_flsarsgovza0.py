@@ -54,7 +54,7 @@ META = {
     "country": "ZA",
     "tax": "Rates of Tax for Individuals (SARS Statutory Income Tax Brackets and Rebates)",
     "tax_year": "2026 (1 Mar 2025 – 28 Feb 2026)",
-    "model_year": 2026,
+    "model_year": 2025,
     "kind": "table",
     "url": PAGE_URL,
     "currency": "ZAR",

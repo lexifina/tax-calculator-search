@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-02T15:07:07Z",
+ "generated": "2026-12-03T22:27:06Z",
  "mode": "classified",
  "found": {
-  "total": 480,
-  "registry": 480,
+  "total": 576,
+  "registry": 576,
   "new_confirmed_by_crawl": 0,
   "new_rule_candidates_unconfirmed": 0,
   "by_level": {
-   "national": 459,
-   "state": 20,
-   "city": 1
+   "national": 471,
+   "state": 103,
+   "city": 2
   },
   "by_country": {
    "AD": {
@@ -37,8 +37,8 @@
     "national": 5
    },
    "AU": {
-    "national": 12,
-    "state": 3
+    "national": 14,
+    "state": 22
    },
    "AZ": {
     "national": 1
@@ -53,7 +53,8 @@
     "national": 2
    },
    "BE": {
-    "national": 8
+    "national": 8,
+    "state": 1
    },
    "BJ": {
     "national": 1
@@ -66,13 +67,13 @@
    },
    "BR": {
     "national": 4,
-    "state": 2
+    "state": 3
    },
    "BS": {
     "national": 1
    },
    "BT": {
-    "national": 1
+    "national": 2
    },
    "BW": {
     "national": 1
@@ -85,11 +86,11 @@
    },
    "CA": {
     "national": 19,
-    "state": 1
+    "state": 9
    },
    "CH": {
-    "national": 8,
-    "state": 3
+    "national": 9,
+    "state": 10
    },
    "CI": {
     "national": 1
@@ -101,7 +102,8 @@
     "national": 2
    },
    "CN": {
-    "national": 2
+    "national": 1,
+    "state": 1
    },
    "CN-HK": {
     "national": 7
@@ -134,7 +136,7 @@
     "national": 1
    },
    "DO": {
-    "national": 1
+    "national": 2
    },
    "DZ": {
     "national": 1
@@ -149,19 +151,17 @@
     "national": 3
    },
    "ES": {
-    "national": 6
+    "national": 6,
+    "state": 8
    },
    "FI": {
-    "national": 7
+    "national": 8
    },
    "FJ": {
     "national": 1
    },
    "FR": {
-    "national": 8
-   },
-   "GB": {
-    "national": 1
+    "national": 9
    },
    "GE": {
     "national": 1
@@ -203,13 +203,14 @@
     "national": 4
    },
    "IE": {
-    "national": 12
+    "national": 13
    },
    "IL": {
     "national": 6
    },
    "IN": {
-    "national": 6
+    "national": 6,
+    "state": 2
    },
    "IQ": {
     "national": 1
@@ -218,6 +219,9 @@
     "national": 3
    },
    "IT": {
+    "national": 1
+   },
+   "JE": {
     "national": 1
    },
    "JP": {
@@ -407,7 +411,7 @@
     "national": 1
    },
    "TR": {
-    "national": 4
+    "national": 6
    },
    "TT": {
     "national": 1
@@ -416,15 +420,15 @@
     "national": 12
    },
    "TZ": {
-    "national": 1
+    "national": 2
    },
    "UK": {
-    "national": 16
+    "national": 17
    },
    "US": {
-    "state": 11,
-    "national": 18,
-    "city": 1
+    "state": 47,
+    "national": 19,
+    "city": 2
    },
    "UY": {
     "national": 1
@@ -450,36 +454,36 @@
   }
  },
  "crawl": {
-  "domains_listed": 688,
-  "domains_done": 686,
-  "candidates_classified": 2254,
+  "domains_listed": 1257,
+  "domains_done": 933,
+  "candidates_classified": 3294,
   "strong_rule_yes_rate": 0.0
  },
  "national": {
   "method": "Chapman capture-recapture; A=registry national rows, B=crawler-confirmed; one-to-one match by normalised URL then country+tax category",
-  "n_registry": 459,
-  "n_crawl": 795,
-  "matched": 40,
-  "matched_by_url": 40,
+  "n_registry": 471,
+  "n_crawl": 901,
+  "matched": 47,
+  "matched_by_url": 47,
   "matched_by_country_tax": 0,
-  "estimate": 8930,
+  "estimate": 8869,
   "ci95": [
-   6419,
-   11440
+   6578,
+   11159
   ],
   "strict_url_only": {
-   "estimate": 8930,
+   "estimate": 8869,
    "ci95": [
-    6419,
-    11440
+    6578,
+    11159
    ],
-   "matched": 40
+   "matched": 47
   }
  },
  "subnational": {
   "method": "crawler yield per crawled subnational domain, divided by the national detection rate (matched/registry, clamped 0.2-1), times an assumed number of first-level subnational tax administrations worldwide",
-  "domains_crawled_ok": 100,
-  "yield_per_jurisdiction": 4.25,
+  "domains_crawled_ok": 233,
+  "yield_per_jurisdiction": 3.412017167381974,
   "detection_rate": 0.2,
   "jurisdictions_assumed": {
    "low": 400,
@@ -487,15 +491,15 @@
    "high": 900
   },
   "estimate": {
-   "low": 8500,
-   "central": 12750,
-   "high": 19125
+   "low": 6824,
+   "central": 10236,
+   "high": 15354
   }
  },
  "range": {
-  "low": 10669,
-  "central": 21680,
-  "high": 40128
+  "low": 9990,
+  "central": 19105,
+  "high": 34190
  },
- "summary": "At least 480 official tax calculators are known worldwide (480 in our registry across 143 countries, 459 national, 20 state, 1 city). From a capture-recapture comparison of that registry with what the automated crawl of 688 official tax, finance and social-security domains turned up (686 domains crawled so far; the overlap was 40 of 459 registry and 795 crawl finds), we estimate about 8930 national-level calculators exist (95% interval 6419 to 11440). Roughly 8500 to 19125 more exist at state, provincial or municipal level (central 12750), so a plausible world total is about 10669 to 40128, central 21680. Basis: the crawl so far is model-classified (2254 candidates judged). Caveats: the two captures are not independent (the crawler favours big, well-linked sites), the crawl reaches at most 60 pages per domain, and calculators behind logins or built in JavaScript are invisible to it, so the true number is probably at the upper end."
+ "summary": "At least 576 official tax calculators are known worldwide (576 in our registry across 143 countries, 471 national, 103 state, 2 city). From a capture-recapture comparison of that registry with what the automated crawl of 1257 official tax, finance and social-security domains turned up (933 domains crawled so far; the overlap was 47 of 471 registry and 901 crawl finds), we estimate about 8869 national-level calculators exist (95% interval 6578 to 11159). Roughly 6824 to 15354 more exist at state, provincial or municipal level (central 10236), so a plausible world total is about 9990 to 34190, central 19105. Basis: the crawl so far is model-classified (3294 candidates judged). Caveats: the two captures are not independent (the crawler favours big, well-linked sites), the crawl reaches at most 60 pages per domain, and calculators behind logins or built in JavaScript are invisible to it, so the true number is probably at the upper end."
 }

@@ -1,1 +1,1 @@
-{"meta": {"id": "AU_sa", "case_kind": "household", "country": "AU", "tax_year": "2026-27", "model_year": 2026, "bundle": "XB7-46698e150af8", "swept_at": "2026-12-01T19:27:02Z", "edges": {"sa_general_land_tax": []}, "status": "ready", "seconds": 0}}
+{"meta": {"id": "AU_sa", "case_kind": "household", "country": "AU", "tax_year": "2026-27", "model_year": 2026, "bundle": "KEPT", "swept_at": "2026-12-03T14:03:46Z", "edges": {"sa_general_land_tax": []}, "status": "ready", "seconds": 0}}

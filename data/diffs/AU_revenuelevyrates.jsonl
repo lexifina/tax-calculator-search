@@ -1,1 +1,1 @@
-{"meta": {"id": "AU_revenuelevyrates", "case_kind": "company", "country": "AU", "tax_year": "2026-27", "model_year": 2026, "bundle": "XB7-46698e150af8", "swept_at": "2026-12-01T19:07:03Z", "edges": {"nsw_psl_cat1_2026_27": [], "nsw_psl_cat2_2026_27": []}, "status": "ready", "seconds": 0}}
+{"meta": {"id": "AU_revenuelevyrates", "case_kind": "company", "country": "AU", "tax_year": "2026-27", "model_year": 2026, "bundle": "KEPT", "swept_at": "2026-12-03T13:52:57Z", "edges": {"nsw_psl_cat1_2026_27": [], "nsw_psl_cat2_2026_27": []}, "status": "ready", "seconds": 0}}

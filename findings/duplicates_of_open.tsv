@@ -1,11 +1,16 @@
 id	country	same_finding_as
+CALC-CH-CH_14cb6-S01	CH	CALC-CH-CH_ec63b-S01
+CALC-CH-CH_ec63b-R01	CH	CALC-CH-CH_14cb6-R01
 CALC-CH-CH_f565d-P01	CH	CALC-CH-CH_estv2026-P01
+CALC-CH-CH_f565d-R01	CH	CALC-CH-CH_14cb6-R01
 CALC-DE-DE_bmfsteuereingabefor48-P01	DE	CALC-DE-DE_bmfsteuereingabefor2-P01
 CALC-DE-DE_bmfsteuereingabefor48-P02	DE	CALC-DE-DE_bmfsteuereingabefor2-P02
 CALC-DE-DE_bmfsteuereingabefor9-P02	DE	CALC-DE-DE_bmfsteuereingabefor63-P02
 CALC-DE-DE_bmfsteuereingabefor9-P04	DE	CALC-DE-DE_bmfsteuereingabefor63-P04
 CALC-HN-HN_sarx-P01	HN	CALC-HN-HN_sarxx-P01
+CALC-HN-HN_sarx-R01	HN	CALC-HN-HN_sarxx-R01
 CALC-HN-HN_sarxxx-P01	HN	CALC-HN-HN_sarxx-P01
+CALC-HN-HN_sarxxx-R01	HN	CALC-HN-HN_sarxx-R01
 CALC-HR-HR_flporeznaupr0xx-P01	HR	CALC-HR-HR_flporeznaupr0-P01
 CALC-HR-HR_flporeznaupr0xx-P02	HR	CALC-HR-HR_flporeznaupr0-P02
 CALC-HR-HR_flporeznaupr0xx-P04	HR	CALC-HR-HR_flporeznaupr0-P04
@@ -39,6 +44,7 @@ CALC-NL-NL_belastingdienst_85e4x-P04	NL	CALC-NL-NL_belastingdienst_85e4-P04
 CALC-NL-NL_belastingdienst_85e4x-P05	NL	CALC-NL-NL_belastingdienst_85e4-P05
 CALC-NL-NL_belastingdienst_85e4x-P06	NL	CALC-NL-NL_belastingdienst_85e4-P06
 CALC-NL-NL_belastingdienst_85e4x-P07	NL	CALC-NL-NL_belastingdienst_85e4-P07
+CALC-TM-TM_customsimport-R01	TM	CALC-TM-TM_customsimport2-R01
 CALC-TM-TM_customsimport-S01	TM	CALC-TM-TM_customsimport2-S01
 CALC-TM-TM_customsimport2-P01	TM	CALC-TM-TM_customsimport-P01
 CALC-TM-TM_customsimport2-P02	TM	CALC-TM-TM_customsimport-P02

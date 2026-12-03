@@ -22,7 +22,7 @@ META = {
     "name": "Belastingdienst Motorrijtuigenbelasting (MRB) berekenen",
     "tax": "Motorrijtuigenbelasting (MRB, jaarlijks)",
     "tax_year": "2025",
-    "model_year": 2025,
+    "model_year": 2026,
     "url": URL,
     "kind": "js-app",
     "case_kind": "vehicle",
@@ -38,13 +38,13 @@ META = {
                 "kind": "vehicle",
                 "vehicleKind": "car",
                 "fuel": "petrol",
-                "household": {"region": "UT"},
+                "region": "UT",
             },
         },
     ],
-    "range": [800, 2500],
+    "range": [700, 2400],
     "step": 100,
-    "edges": [850, 950, 1050, 1150, 1250, 1350, 1450, 1550],
+    "edges": [750, 850, 950, 1050, 1150, 1250, 1350, 1450],
     "law_urls": ["https://wetten.overheid.nl/BWBR0006324/"],
     "law_keywords": ["Wet op de motorrijtuigenbelasting 1994", "motorrijtuigenbelasting", "tijdvak", "provinciale opcenten"],
 }
@@ -176,7 +176,7 @@ def snap(x):
 
 
 def run(case):
-    mass = snap(case.get("massKg", 1200))
+    mass = snap(case.get("massKg", 1100)) + 100  # eigen massa -> massa rijklaar
     form = {"massKg": mass}
 
     def get():

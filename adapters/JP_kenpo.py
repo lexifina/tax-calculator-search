@@ -150,7 +150,9 @@ def _load_table():
             er_mo = h_col + row["k_emp"] + pen_emp + kyoshutsu_mo
             pts[(wages, age)] = {
                 "family": fam,
-                "case": {"wages": wages, "age": age, "married": False, "children": []},
+                "case": {"wages": wages, "age": age, "married": False, "children": [],
+                         # 2 Dec: the Kyokai Kenpo table has no employment insurance; without this status the model adds it to the employee side only
+                         "adult": {"jpEmploymentInsuranceStatus": "excluded"}},
                 "amount": wages,
                 "edges": [],
                 "outputs": {

@@ -44,7 +44,7 @@ META = {
     "url": URL,
     "currency": "XOF",
     "headings": {
-        "1100": "Impôt sur le Revenu (IR), FCFA",
+        "1100:incomeTax": "Impôt sur le Revenu (IR), FCFA",
     },
     "families": [
         {
@@ -68,7 +68,7 @@ META = {
 INPUTS = {
     "simType": "ir (Impôt sur le Revenu)",
     "simMontant1": "wages (Revenu annuel en FCFA)",
-    "simMontant2": "0 (Charges déductibles)",
+    "simMontant2": "min(30% * wages, 900000) (Abattement forfaitaire 30%, CGI art. 164)",
 }
 
 _PW = None
@@ -146,14 +146,15 @@ def snap(x):
 
 def run(case):
     w = snap(case.get("wages", 0))
-    key = {"wages": w, "simType": "ir"}
+    ded = min(int(round(0.30 * w)), 900000)
+    key = {"wages": w, "ded": ded, "simType": "ir"}
 
     def get():
         if net.NONET:
             raise FetchError("offline (--no-net)")
         page = _ensure_page()
         page.fill("#simMontant1", str(w))
-        page.fill("#simMontant2", "0")
+        page.fill("#simMontant2", str(ded))
         page.click(".sim-btn")
         time.sleep(0.08)
         raw_res = page.inner_text(".sim-result")
@@ -172,6 +173,6 @@ def run(case):
             clean = re.sub(r"[^\d.]", "", m2.group(1))
         else:
             clean = re.sub(r"[^\d.]", "", m.group(1))
-        return {"1100": float(clean)}
+        return {"1100:incomeTax": float(clean)}
 
     return cached(ID, key, get, parse)

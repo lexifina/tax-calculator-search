@@ -1,6 +1,6 @@
 # Reproduce
 
-Everything below runs from the repository root. Figures are those of the 2 December 2026 (evening) snapshot.
+Everything below runs from the repository root. Figures are those of the 3 December 2026 snapshot.
 
 ## A. Headline figures from the committed data (offline, seconds)
 
@@ -13,26 +13,26 @@ with `EXPECTED.json`; exit code 0 and `OK` mean every figure matches.
 
 | Step | Figure | Expected | Computed from |
 |---|---|---|---|
-| 1 | registry rows / distinct URLs / country codes | 2,017 / 1,624 / 154 | `registry/registry.tsv` (UK and GB counted as one) |
-| 2 | rows by status: ready / not a calculator / model gap / refused / login / manual / old year / to write | 797 / 698 / 445 / 34 / 14 / 14 / 14 / 1 | `registry/registry.tsv`, column `adapter_status` |
-| 3 | test cases compared / differing | 40,240 / 21,197 | `data/diffs/*.jsonl` of ready adapters, one per URL |
-| 4 | adapters matching the model in every case | 283 of 760 | same |
-| 5 | difference patterns / adapters with one | 2,434 / 500 | `data/queue.tsv` |
-| 6 | patterns judged / not judged yet | 2,207 / 227 (223 held, 4 packed) | `data/queue.tsv`, column `status` |
-| 7 | patterns judged calculator-wrong | 45 in 21 calculators | `data/queue.tsv` |
-| 8 | open mistakes / calculators / countries | 319 / 259 / 89 | the four rung files in `findings/` |
-| 9 | confirmed mistakes / calculators / countries | 114 / 97 / 44 | `findings/confirmed.jsonl` (115 lines; a record merged into another is left out) |
-| 10 | senior-audited / second-checked / found | 49 / 104 / 52 | `findings/senior_audited.jsonl`, `second_checked.jsonl`, `found_unchecked.jsonl` |
-| 11 | not counted as open: put down to the model / not settled | 268 / 81 | `findings/model_errors.jsonl`, `findings/unsettled.jsonl` |
-| 12 | withdrawn / duplicates / all records | 2,061 / 66 / 2,797 | `findings/withdrawn.tsv`, `duplicates_of_open.tsv` |
-| 13 | share of value with a ready adapter | 0.951 | `registry/`, `tools/priority.py` |
-| 14 | value under a working check: frozen bundle / kept builds | 0.676 / 0.747 | `data/diffs`, `data/diffs_kept`, `data/adapters_on_repair_list.tsv` |
-| 15 | verifier: re-check lines passed / distinct mistakes passed | 149 of 169 / 119 of 126 | `findings/verifier.jsonl` |
-| 16 | statute spot checks: calculators / agree / wrong / adapter wrong / unclear | 243 / 151 / 20 / 5 / 67 | `data/statute_spot_checks.tsv` |
+| 1 | registry rows / distinct URLs / country codes | 2,691 / 2,169 / 155 | `registry/registry.tsv` (UK and GB counted as one) |
+| 2 | rows by status: ready / not a calculator / model gap / refused / login / manual / old year / to write | 955 / 841 / 402 / 49 / 7 / 24 / 278 / 135 | `registry/registry.tsv`, column `adapter_status` |
+| 3 | test cases compared / differing | 72,446 / 33,279 | `data/diffs/*.jsonl` of ready adapters, one per URL |
+| 4 | adapters matching the model in every case | 360 of 875 | same |
+| 5 | difference patterns / adapters with one | 2,455 / 507 | `data/queue.tsv` |
+| 6 | patterns judged / not judged yet | 2,435 / 20 (20 held) | `data/queue.tsv`, column `status` |
+| 7 | patterns judged calculator-wrong | 52 in 23 calculators | `data/queue.tsv` |
+| 8 | open mistakes / calculators / countries | 345 / 278 / 84 | the four rung files in `findings/` |
+| 9 | confirmed mistakes / calculators / countries | 296 / 234 / 76 | `findings/confirmed.jsonl` (298 lines; a record merged into another is left out) |
+| 10 | senior-audited / second-checked / found | 6 / 25 / 18 | `findings/senior_audited.jsonl`, `second_checked.jsonl`, `found_unchecked.jsonl` |
+| 11 | not counted as open: put down to the model / not settled | 269 / 1 | `findings/model_errors.jsonl`, `findings/unsettled.jsonl` |
+| 12 | withdrawn / duplicates / all records | 2,387 / 72 / 3,076 | `findings/withdrawn.tsv`, `duplicates_of_open.tsv` |
+| 13 | share of value with a ready adapter | 0.927 | `registry/`, `tools/priority.py` |
+| 14 | value under a working check: frozen bundle / kept builds | 0.704 / 0.697 | `data/diffs`, `data/diffs_kept`, `data/adapters_on_repair_list.tsv` |
+| 15 | verifier: re-check lines passed / distinct mistakes passed | 394 of 1,211 / 308 of 340 | `findings/verifier.jsonl` |
+| 16 | statute spot checks: calculators / agree / wrong / adapter wrong / unclear | 393 / 256 / 32 / 12 / 114 | `data/statute_spot_checks.tsv` |
 | 17 | worked examples / countries / calculators agree / differ | 55 / 17 / 26 / 3 | `data/worked_examples.tsv` |
-| 18 | statute URLs / with hash / texts included | 465 / 385 / 369 | `statutes/INDEX.tsv` |
-| 19 | integrity: statute texts / cache archives matching their sha256 | 369 / 148 | `statutes/texts/`, `raw_cache/MANIFEST.tsv` |
-| 20 | reviewer lines cited by open mistakes that resolve in this repository | 924 of 924 | `findings/verdict_lines/` |
+| 18 | statute URLs / with hash / texts included | 551 / 392 / 372 | `statutes/INDEX.tsv` |
+| 19 | integrity: statute texts / cache archives matching their sha256 | 372 / 149 | `statutes/texts/`, `raw_cache/MANIFEST.tsv` |
+| 20 | reviewer lines cited by open mistakes that resolve in this repository | 1,254 of 1,254 | `findings/verdict_lines/` |
 
 How the lowest rung is split (steps 10 and 11): a record with one reviewer's verdict only is read by its last verdict
 text. "confirmed" keeps it in `found_unchecked.jsonl` (the calculator is said to be wrong); "model error" puts it in
@@ -49,7 +49,8 @@ a duplicate of another calculator unless it is also triaged as not a calculator 
 ```
 for f in raw_cache/[A-Z]*.tar.gz raw_cache/misc.tar.gz; do tar xzf "$f"; done
 cat raw_cache/DE.tar.gz.part* | tar xzf -
-tar xzf raw_cache/supplement_20261202.tar.gz     # last: files cached after the first snapshot
+tar xzf raw_cache/supplement_20261202.tar.gz     # files cached after the first snapshot
+cat raw_cache/supplement_20261203.tar.gz.part* | tar xzf -     # last: files cached after that
 python3 tools/replay.py AT_haude            # one adapter
 python3 tools/replay.py --all               # every adapter with a frozen-bundle sweep
 python3 tools/replay.py --all --kept        # the sweeps on the current kept builds
@@ -58,8 +59,8 @@ python3 tools/replay.py --all --kept        # the sweeps on the current kept bui
 `replay.py` runs each recorded test case through the adapter on the cached calculator response, with the network switch
 off, and compares the result with the calculator figures in `data/diffs` (or `data/diffs_kept`).
 
-Result of running it on this snapshot (2 December 2026, Linux, from a clean copy of this repository with the archives
-unpacked as above). Per adapter: `data/replay_results.tsv`; per country: `data/replay_by_country.tsv`.
+Result of running it on the 2 December 2026 snapshot (Linux, from a clean copy of the repository with the archives
+unpacked as above); it has not been re-run on the 3 December snapshot, so the figures below are those of 2 December. Per adapter: `data/replay_results.tsv`; per country: `data/replay_by_country.tsv`.
 
 | Sweep set | Adapters replayed | Every case the same | Differs | No comparable case | One case in error | Not replayed |
 |---|---|---|---|---|---|---|
@@ -113,7 +114,7 @@ recomputed; step 20 checks that the cited lines exist.
 | Model figures in the sweeps | compiled Lean builds not included | the builds in `versions/sweep_builds.tsv`, from lean-tax-models |
 | Live calculator answers | sites change or refuse | the cache is the record |
 | Reviewers' saved evidence files | about 2 GB | listed with sha256 in `findings/EVIDENCE_MANIFEST.tsv` |
-| 96 statute texts | PDF, too large, or no held copy | the official URL in `statutes/INDEX.tsv` |
+| 179 statute texts | PDF, too large, or no held copy | the official URL in `statutes/INDEX.tsv` |
 | Statute copies named by file name only in notes and adapters | held outside this repository | the official URL beside the name |
 | Offline replay of 62 browser-driven adapters | no network switch in the adapter | run them in a sandbox without network |
 | 59 frozen-bundle sweep files as stored | the adapter was edited after the sweep | the kept-build sweep of the same adapter |

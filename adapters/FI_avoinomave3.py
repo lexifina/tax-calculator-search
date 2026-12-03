@@ -122,6 +122,7 @@ META = {
                 "km": 50000,
                 "fuel": "petrol",
                 "value": 17309,
+                "registeredThisYear": True,
             },
         },
     ],
@@ -140,6 +141,7 @@ def points():
             "fuel": "petrol",
             "value": 17309,
             "co2GKm": co2,
+            "registeredThisYear": True,
         }
         pts.append(F.pt("used_vw_golf_wltp", c, co2, {}, edges=(80, 90, 120, 150, 200)))
     return F.number(pts)

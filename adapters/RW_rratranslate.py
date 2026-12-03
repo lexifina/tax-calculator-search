@@ -52,9 +52,9 @@ META = {
         '1200': 'Corporate Income Tax (Line 20, 3% on turnover above 2,000,000 RWF), RWF',
     },
     'families': [
-        {'name': 'company_margin20pct', 'income_key': 'profit', 'range': [200000, 10000000], 'case': {'kind': 'company', 'turnover_mult': 5}},
-        {'name': 'company_margin10pct', 'income_key': 'profit', 'range': [100000, 5000000], 'case': {'kind': 'company', 'turnover_mult': 10}},
-        {'name': 'company_turnover', 'income_key': 'turnover', 'range': [1000000, 50000000], 'case': {'kind': 'company', 'profit': 0}},
+        {'name': 'company_margin20pct', 'income_key': 'profit', 'range': [200000, 10000000], 'case': {'kind': 'company', 'turnover_mult': 5, 'company': {'sector': 'commercialTrading', 'turnoverRegime': True}}},
+        {'name': 'company_margin10pct', 'income_key': 'profit', 'range': [100000, 5000000], 'case': {'kind': 'company', 'turnover_mult': 10, 'company': {'sector': 'commercialTrading', 'turnoverRegime': True}}},
+        {'name': 'company_turnover', 'income_key': 'turnover', 'range': [1000000, 50000000], 'case': {'kind': 'company', 'profit': 0, 'company': {'sector': 'commercialTrading', 'turnoverRegime': True}}},
     ],
     'range': [1000000, 50000000],
     'step': 100000,

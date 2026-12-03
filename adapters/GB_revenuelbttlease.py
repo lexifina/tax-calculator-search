@@ -27,7 +27,8 @@ META = {
     'model_year': 2026,
     'url': URL,
     'kind': 'html-form',
-    'case_kind': 'document',
+    'case_kind': 'transfer',
+    'points': True,
     'currency': 'GBP',
     'headings': {'4400': 'Land and Buildings Transaction Tax (lease), GBP'},
     'families': [
@@ -35,9 +36,11 @@ META = {
             'name': 'lease_5yr',
             'income_key': 'amount',
             'case': {
-                'kind': 'document',
-                'document': 'lease',
-                'region': 'scotland',
+                'kind': 'transfer',
+                'transfer': 'property',
+                'asset_kind': 'commercial',
+                'price': 0,
+                'region': 'Scotland',
                 'termMonths': 60,
                 'date': '2026-06-01',
                 'start_date': '2026-06-01',
@@ -48,9 +51,11 @@ META = {
             'name': 'lease_10yr',
             'income_key': 'amount',
             'case': {
-                'kind': 'document',
-                'document': 'lease',
-                'region': 'scotland',
+                'kind': 'transfer',
+                'transfer': 'property',
+                'asset_kind': 'commercial',
+                'price': 0,
+                'region': 'Scotland',
                 'termMonths': 120,
                 'date': '2026-06-01',
                 'start_date': '2026-06-01',
@@ -95,6 +100,39 @@ def _end_date_for(start_date, term_months):
                 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][nm - 1]
         return '%04d-%02d-%02d' % (ny, nm, days)
     return '%04d-%02d-%02d' % (ny, nm, d)
+
+
+_LEASE_5YR_RENTS = [10000, 11000, 13000, 14000, 16000, 17536, 17856, 18000, 18036, 18216, 18536, 20000, 23000, 26000, 29000, 32722, 32890, 33000, 33222, 33554, 33722, 37000, 41000, 46000, 52000, 59000, 66000, 74000, 84000, 94000, 110000, 120000, 130000, 150000, 170000, 190000, 220000, 238078, 239983, 240000, 240483, 240983, 242888, 270000, 310000, 350000, 390000, 438533, 440000, 442463, 442963, 443463, 447393, 490000, 550000, 620000, 700000, 790000, 890000, 1000000]
+_LEASE_10YR_RENTS = [10000, 11000, 13000, 14000, 16000, 17536, 17856, 18000, 18036, 18216, 18536, 20000, 23000, 26000, 29000, 32722, 32890, 33000, 33222, 33554, 33722, 37000, 41000, 46000, 52000, 59000, 66000, 74000, 84000, 94000, 110000, 120000, 130000, 150000, 170000, 190000, 220000, 238078, 239983, 240000, 240483, 240983, 242888, 270000, 310000, 350000, 390000, 438533, 440000, 442463, 442963, 443463, 447393, 490000, 550000, 620000, 700000, 790000, 890000, 1000000]
+
+
+def points():
+    edges = META['edges']
+    out = []
+    for fam, rents, yrs, months, end_date in (
+        ('lease_5yr', _LEASE_5YR_RENTS, 5, 60, '2031-05-31'),
+        ('lease_10yr', _LEASE_10YR_RENTS, 10, 120, '2036-05-31'),
+    ):
+        for r in rents:
+            out.append({
+                'family': fam,
+                'case': {
+                    'kind': 'transfer',
+                    'transfer': 'property',
+                    'asset_kind': 'commercial',
+                    'price': 0,
+                    'region': 'Scotland',
+                    'termMonths': months,
+                    'date': '2026-06-01',
+                    'start_date': '2026-06-01',
+                    'end_date': end_date,
+                    'amount': r,
+                    'record': {'leaseAnnualRent': r, 'leaseTermYears': yrs},
+                },
+                'amount': r,
+                'edges': edges,
+            })
+    return out
 
 
 def run(case):

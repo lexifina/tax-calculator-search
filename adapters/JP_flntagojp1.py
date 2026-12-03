@@ -155,7 +155,7 @@ def _load_points():
             "household": {
                 "withholdingPeriod": "year",
                 "jpMonthlyPay": 80750,
-                "jpMonthlySocialInsurance": 0,
+                "jpMonthlySocialInsurance": 1,  # 2 Dec: 0 is read by the model as absent (it then deducts its own estimate); the table input is pay after social insurance
                 "withholdingDependents": 0,
                 "withholdingTable": "otsu",
             },
@@ -183,7 +183,7 @@ def _load_points():
                 household={
                     "withholdingPeriod": "year",
                     "jpMonthlyPay": mid_mo,
-                    "jpMonthlySocialInsurance": 0,
+                    "jpMonthlySocialInsurance": 1,  # 2 Dec: 0 is read by the model as absent (it then deducts its own estimate); the table input is pay after social insurance
                     "withholdingDependents": dep,
                 },
             )

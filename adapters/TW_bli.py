@@ -36,7 +36,7 @@ META = {
     "model_year": 2026,
     "currency": "TWD",
     "headings": {
-        "2100": "12 * employee_total (Labour Insurance + Employment Insurance)",
+        "2200:勞工保險 + 就業保險 (employer 8.75 %)": "12 * employer (Labour Insurance + Employment Insurance, excluding OA)",
     },
     "families": [
         {"name": "employee", "income_key": "wages", "case": {"age": 35}},
@@ -208,29 +208,22 @@ def _fetch_html(s1, s2):
 
 def _parse_html(raw):
     html = raw.decode("utf-8", errors="replace")
-    m = re.search(r"2\.「個人」應負擔保險費(.*?)(?:3\.「政府」|</table>)", html, re.S)
+    m = re.search(r"1\.「單位」應負擔保險費(.*?)2\.「個人」", html, re.S)
     if not m:
-        raise ValueError("TW_bli: could not find employee section in HTML")
-    sec = m.group(1)
-    mt = re.search(r"總計.*?<td[^>]*>\s*([0-9,]+)\s*</td>", sec, re.S)
-    if not mt:
-        # fallback: find last integer after 總計
-        idx = sec.find("總計")
-        if idx < 0:
-            raise ValueError("TW_bli: could not find 總計 in employee section")
-        nums = re.findall(r"[0-9][0-9,]*", re.sub(r"<[^>]+>", " ", sec[idx:]))
-        if not nums:
-            raise ValueError("TW_bli: no number after 總計")
-        monthly_emp = float(nums[0].replace(",", ""))
-    else:
-        monthly_emp = float(mt.group(1).replace(",", ""))
-    return {"2100": round(monthly_emp * 12.0, 2)}
+        raise ValueError("TW_bli: could not find employer section in HTML")
+    sec = re.sub(r"<[^>]+>", " ", m.group(1))
+    mli = re.search(r"勞工保險費\s*([0-9,]+)", sec)
+    mei = re.search(r"就業保險費\s*([0-9,]+)", sec)
+    if not mli or not mei:
+        raise ValueError("TW_bli: could not find employer LI/EI rows in HTML")
+    monthly_er = float(mli.group(1).replace(",", "")) + float(mei.group(1).replace(",", ""))
+    return {"2200:勞工保險 + 就業保險 (employer 8.75 %)": round(monthly_er * 12.0, 2)}
 
 
 def run(case):
     wages = snap(case.get("wages", 0))
     if wages <= 0:
-        return {"outputs": {"2100": 0.0}, "raw_file": None}
+        return {"outputs": {"2200:勞工保險 + 就業保險 (employer 8.75 %)": 0.0}, "raw_file": None}
     monthly = wages / 12.0
     s1 = _pick_grade(monthly, LI_GRADES)
     s2 = _pick_grade(monthly, OA_GRADES)
