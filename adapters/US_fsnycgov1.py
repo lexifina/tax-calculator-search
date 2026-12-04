@@ -59,8 +59,9 @@ def points():
                 'age': 40,
                 'married': False,
                 'children': [],
-                'wages': av,
+                'wages': 0,
                 'household': {'usState': 'NY', 'state': 'NY', 'city': 'New York'},
+                'ext': {'assets': [{'kind': 'realEstate', 'region': f'NYC:{fam[-1]}', 'value': av, 'assessed': av}]},
             }
             pts.append(F.pt(fam, case, av, {'4100': tax}, note=f'NYC 2026-27 {label} {rate*100:.3f}% on ${av:,} TAV'))
     return F.number(pts)
