@@ -62,7 +62,8 @@ META = {
 INPUTS = {
     'financialYear': '2026/2027 (fixed)',
     'classificationCode': 'PPR-R | PPR-C | PPR-I | PPR-P | PPR-B',
-    'capitalImproved': 'ext.assets[0].value (capital improved value, AUD)',
+    'capitalImproved': 'ext.assets[0].capitalImprovedValue (capital improved value, AUD)',
+    'landUseClass': 'ext.assets[0].landUseClass (residential|commercial|industrial|primaryProduction|publicBenefit)',
     'havePensionerConcessionCard': 'true for vic_esvf_residential_concession else false',
     'eligibleForEsvf': 'false (volunteer rebate not claimed)',
     'ppr': 'true for residential/concession else false',
@@ -75,20 +76,29 @@ def snap(x):
 
 def points():
     specs = [
-        ('vic_esvf_residential', 'PPR-R', False, True, 'home'),
-        ('vic_esvf_residential_concession', 'PPR-R', True, True, 'home'),
-        ('vic_esvf_commercial', 'PPR-C', False, False, 'business'),
-        ('vic_esvf_industrial', 'PPR-I', False, False, 'business'),
-        ('vic_esvf_primary_production', 'PPR-P', False, False, 'land'),
-        ('vic_esvf_public_benefit', 'PPR-B', False, False, 'land'),
+        ('vic_esvf_residential', 'PPR-R', False, True, 'residential'),
+        ('vic_esvf_residential_concession', 'PPR-R', True, True, 'residential'),
+        ('vic_esvf_commercial', 'PPR-C', False, False, 'commercial'),
+        ('vic_esvf_industrial', 'PPR-I', False, False, 'industrial'),
+        ('vic_esvf_primary_production', 'PPR-P', False, False, 'primaryProduction'),
+        ('vic_esvf_public_benefit', 'PPR-B', False, False, 'publicBenefit'),
     ]
     pts = []
-    for fam, code, pcc, ppr, akind in specs:
+    for fam, code, pcc, ppr, lcls in specs:
         for v in VALUES:
+            asset = {
+                'kind': 'land',
+                'region': 'VIC',
+                'capitalImprovedValue': v,
+                'landUseClass': lcls,
+            }
+            if pcc:
+                asset['pensionerConcessionCard'] = True
+                asset['ppr'] = ppr
             case = {
                 'region': 'VIC',
                 'household': {'region': 'VIC'},
-                'ext': {'assets': [{'kind': akind, 'region': 'VIC', 'value': v}]},
+                'ext': {'assets': [asset]},
                 'classification_code': code,
                 'capital_improved': v,
                 'pensioner_concession': pcc,
@@ -105,7 +115,7 @@ def points():
 
 def run(case):
     assets = (case.get('ext') or {}).get('assets') or []
-    civ = snap(case.get('capital_improved', assets[0]['value'] if assets else 0))
+    civ = snap(case.get('capital_improved', assets[0].get('capitalImprovedValue', assets[0].get('value', 0)) if assets else 0))
     code = case.get('classification_code', 'PPR-R')
     pcc = 'true' if case.get('pensioner_concession') else 'false'
     ppr = 'true' if case.get('ppr', code == 'PPR-R') else 'false'
