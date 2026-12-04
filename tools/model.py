@@ -34,6 +34,18 @@ import os, sys, json, subprocess
 os.environ['PYTHONDONTWRITEBYTECODE'] = '1'; sys.dont_write_bytecode = True
 sys.path.insert(0, os.environ.get('LEAN_TAX_KIT') or os.path.expanduser('~/lean-tax-models/kit'))   # probe.py (build_line, cmd_for) ships with the model builds, not with this repo
 import probe
+
+
+def _cmd_for(bundle, cc):
+    """The kept build of Hong Kong is filed under HK (it takes CN-HK households directly; Macau is filed as CN-MO): when no build is
+    found for a "CN-" code, try the code without "CN-". The household keeps its own country code."""
+    try:
+        return probe.cmd_for(bundle, cc)
+    except SystemExit:
+        if cc.upper().startswith("CN-"):
+            return probe.cmd_for(bundle, cc[3:])
+        raise
+
 BUNDLE = os.environ.get('CALC_BUNDLE') or 'XB4-d14e319b7e90'   # CALC_BUNDLE=XB7-46698e150af8 picks another frozen bundle (read-only)
 RUNDIR = os.environ.get('CALC_RUNDIR') or '/tmp/calc_run'
 
@@ -95,7 +107,7 @@ def _run_households(cc, year, cases, bundle=BUNDLE, chunk=200):
     try: os.nice(15)
     except Exception: pass
     os.makedirs(RUNDIR, exist_ok=True)
-    cmd = probe.cmd_for(bundle, cc)
+    cmd = _cmd_for(bundle, cc)
     res = []
     for i in range(0, len(cases), chunk):
         part = cases[i:i + chunk]
@@ -321,7 +333,7 @@ def _run_kinds(cc, year, cases, bundle, chunk):
     if hh:
         for i, r in zip(hh, _run_households(cc, year, [cases[i] for i in hh], bundle, chunk)): res[i] = r
     rest = [i for i in range(len(cases)) if res[i] is None]
-    cmd = probe.cmd_for(bundle, cc)
+    cmd = _cmd_for(bundle, cc)
     for s in range(0, len(rest), chunk):
         part = rest[s:s + chunk]; lines = []; ids = {}
         for i in part:
