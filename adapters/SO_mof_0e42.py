@@ -68,7 +68,7 @@ def points():
     # Example 3: wages 13,000 + GIA 5,000 = 18,000 -> total PIT USD 1,728
     pts.append(F.pt(
         'pit_gia_at_threshold',
-        {'kind': 'household', 'wages': 13_000, 'capitalGains': 5_000},
+        {'kind': 'household', 'wages': 13_000, 'household': {'capitalGains': 5_000}},
         18_000,
         {'1100:incomeTax': 1_728.0},
         edges=[18_000],
