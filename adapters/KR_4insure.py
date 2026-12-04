@@ -28,7 +28,7 @@ META = {
         "2100": "12 * (npsWrkrAmt + nhiWrkrAmt + nhiLngtCnvlWrkrAmt + epiWrkrAmt)",
     },
     "families": [
-        {"name": "employee", "income_key": "wages", "case": {"age": 35}},
+        {"name": "employee", "income_key": "wages", "case": {"age": 35, "adult": {"monthlyHours": 60}}},
     ],
     "range": [6000000, 180000000],
     "step": 12000,
