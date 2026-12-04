@@ -41,8 +41,8 @@ META = {
     },
     "families": [
         {"name": "employee_under_aow", "income_key": "wages", "case": {"age": 40, "married": False, "children": []}},
-        {"name": "employee_aow", "income_key": "wages", "case": {"age": 68, "married": True, "children": []}},
-        {"name": "pensioner_aow", "income_key": "pension", "case": {"age": 70, "married": True, "children": []}},
+        {"name": "employee_aow", "income_key": "wages", "case": {"age": 68, "married": True, "spouse": {"age": 60}, "children": []}},
+        {"name": "pensioner_aow", "income_key": "pension", "case": {"age": 70, "married": True, "spouse": {"age": 60}, "children": []}},
     ],
     "range": [10800, 200000],
     "step": 54,
@@ -220,14 +220,14 @@ def points():
     for w in _WAGE_POINTS_AOW:
         pts.append({
             "family": "employee_aow",
-            "case": {"wages": w, "age": 68, "married": True, "children": []},
+            "case": {"wages": w, "age": 68, "married": True, "spouse": {"age": 60}, "children": []},
             "amount": w,
             "edges": [12169, 26288, 28406, 38441, 43071, 45308, 58875, 76817, 129078],
         })
     for p in _PENSION_POINTS_AOW:
         pts.append({
             "family": "pensioner_aow",
-            "case": {"pension": p, "age": 70, "married": True, "children": []},
+            "case": {"pension": p, "age": 70, "married": True, "spouse": {"age": 60}, "children": []},
             "amount": p,
             "edges": [28406, 38441, 45308, 58875, 76817],
         })
@@ -248,11 +248,15 @@ def run(case):
         amount = float(case.get("wages", 0))
         is_wages = True
     res = _calc_nl_2025(amount, age, is_wages)
+    # Brontabel covers loonbelasting (1100) and premie volksverzekeringen (2100)
+    # only. For pension income, the NL model bundles employee-borne Zvw (5.26%)
+    # into the single employeeSocial [2100] head, so compare 1100 only on
+    # pensioner_aow (both 1100 and 2100 are compared on wage families).
+    outputs = {"1100": res["1100"]}
+    if is_wages:
+        outputs["2100"] = res["2100"]
     return {
-        "outputs": {
-            "1100": res["1100"],
-            "2100": res["2100"],
-        },
+        "outputs": outputs,
         "raw_file": RAW_FILE,
         "extra": res,
     }
