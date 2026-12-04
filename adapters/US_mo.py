@@ -81,12 +81,37 @@ _SPECS = [
 ]
 
 
+_MO_CAT = {
+    'motor_fuel': 'gasoline',
+    'aviation_gas': 'aviationGasoline',
+    'cng': 'CNG',
+    'lng': 'LNG',
+    'propane': 'propane',
+}
+
+
 def points(year=2026):
     pts = []
     for fam, spec in _SPECS:
-        val = _form4783_tax(spec['fuelType'], spec['gallons'])
-        note = f"MO Form 4783 {spec['fuelType']} {spec['gallons']} gal @ ${_RATES_2026[spec['fuelType']]}/gal"
-        pts.append(F.pt(fam, spec, spec['gallons'], {'5121': val}, (0,), note=note))
+        ft = spec['fuelType']
+        rec = {
+            'region': 'MO',
+            'usMoTaxPeriodMonth': 7,
+            'usMoTaxUnpaid': True,
+            'usMoTaxableUseEstablished': True,
+            'usMoNoExemptionOrRefund': True,
+            'usMoDedicatedMotorFuelUse': True,
+            'usMoTaxableGallonsEquivalent': spec['gallons'],
+            'usMoFuelCategory': _MO_CAT[ft],
+        }
+        if ft in ('cng', 'lng', 'propane'):
+            rec['usMoNoAlternativeFuelDecal'] = True
+        if ft == 'aviation_gas':
+            rec['usMoReciprocatingAircraft'] = True
+        case = dict(spec, kind='company', profit=0, turnover=0, ext={'consumption': [rec]})
+        val = _form4783_tax(ft, spec['gallons'])
+        note = f"MO Form 4783 {ft} {spec['gallons']} gal @ ${_RATES_2026[ft]}/gal"
+        pts.append(F.pt(fam, case, spec['gallons'], {'5121': val}, (0,), note=note))
     return F.number(pts)
 
 
