@@ -52,7 +52,7 @@ def points():
     for w in (1200, 6000, 12000):
         out.append(F.pt('resident_under18', {'wages': w, 'age': 17}, w, {KEY: round(w * 0.20, 2)}, []))
     for w, g, total, note in CGT_EXAMPLES:
-        out.append(F.pt('employee_with_cgt', {'wages': w, 'age': 35, 'ext': {'disposals': [{'gain': g}]}}, w + g, {KEY: total}, EDGES, note=note))
+        out.append(F.pt('employee_with_cgt', {'wages': w, 'age': 35, 'household': {'capitalGains': g}}, w + g, {KEY: total}, EDGES, note=note))
     return F.number(out)
 
 
