@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import _fixed as F
 
 ID = 'HU_navregisztrac'
-HEAD = '5200:Regisztrációs adó'
+HEAD = '5200:Regisztrációs adó (személygépkocsi)'
 URL = 'https://nav.gov.hu/ugyfeliranytu/kalkulatorok/regisztracios-ado-kalkulator'
 
 META = {
@@ -25,7 +25,7 @@ META = {
     'headings': {HEAD: 'Regisztrációs adó (HUF)'},
     'families': [
         {'name': 'new_env1_hybrid_or_gt14', 'income_key': 'engineKw', 'case': {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': 'petrol', 'firstRegYear': 2026}},
-        {'name': 'used_36m_env2_gt14', 'income_key': 'engineKw', 'case': {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': 'petrol', 'firstRegYear': 2023}},
+        {'name': 'used_72m_env2_gt14', 'income_key': 'engineKw', 'case': {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': 'petrol', 'firstRegYear': 2020}},
         {'name': 'used_60m_env3_12_14', 'income_key': 'engineKw', 'case': {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': 'diesel', 'firstRegYear': 2021}},
         {'name': 'used_120m_env4_9_11', 'income_key': 'engineKw', 'case': {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': 'diesel', 'firstRegYear': 2016}},
         {'name': 'used_180m_env5_le8', 'income_key': 'engineKw', 'case': {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': 'diesel', 'firstRegYear': 2011}},
@@ -100,9 +100,14 @@ def _kw_row(kw, is_ev):
 def points():
     kw_table, months_mult = _load_xlsx()
     max_m = max(months_mult)
+    # Map NAV calc.xlsx column (1..5) to Hungarian environmental class code (huEnvClass):
+    # col 1: >14 with firstRegYear > 2020 (or hybrid) -> 15
+    # col 2: >14 with firstRegYear <= 2020 -> 15 (reg_yr=2020, 72m in 2026)
+    # col 3: 12-14 -> 13; col 4: 9-11 -> 10; col 5: <=8 -> 8
+    env_code = {1: 15, 2: 15, 3: 13, 4: 10, 5: 8}
     specs = [
         ('new_env1_hybrid_or_gt14', 1, 0, False, 'petrol', 2026, [60, 90, 110, 130, 160, 200, 280]),
-        ('used_36m_env2_gt14', 2, 36, False, 'petrol', 2023, [75, 115, 160]),
+        ('used_72m_env2_gt14', 2, 72, False, 'petrol', 2020, [75, 115, 160]),
         ('used_60m_env3_12_14', 3, 60, False, 'diesel', 2021, [90, 130, 200]),
         ('used_120m_env4_9_11', 4, 120, False, 'diesel', 2016, [80, 120, 180]),
         ('used_180m_env5_le8', 5, 180, False, 'diesel', 2011, [70, 110]),
@@ -115,13 +120,19 @@ def points():
             idx = _kw_row(kw, is_ev)
             base = kw_table[idx][1][env]
             tax = round(base * mult, 2)
+            rec = {
+                'huFirstRegistrationInHungary': True,
+                'ageMonths': age_m,
+            }
+            if not is_ev:
+                rec['huEnvClass'] = env_code[env]
             case = {
                 'kind': 'vehicle',
                 'vehicleKind': 'car',
                 'fuel': fuel,
                 'engineKw': kw,
                 'firstRegYear': reg_yr,
-                'extra': {'envClass': '5E/5Z' if is_ev else env, 'ageMonths': age_m},
+                'record': rec,
             }
             pts.append(F.pt(fam, case, kw, {HEAD: tax}, [80, 100, 120, 140, 180, 250]))
     return F.number(pts)
