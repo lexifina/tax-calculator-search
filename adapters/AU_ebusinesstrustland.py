@@ -73,7 +73,7 @@ def points():
             case = {
                 'region': 'VIC',
                 'household': {'region': 'VIC'},
-                'ext': {'assets': [{'kind': 'land', 'region': 'VIC', 'value': v}]},
+                'ext': {'assets': [{'kind': 'land', 'region': 'VIC', 'value': v, 'ownerKind': 'trust', **({'foreignOwner': True} if ab else {})}]},
                 'taxable_value': v,
                 'owner_kind': 'trust',
                 'absentee_owner': ab,
