@@ -21,7 +21,7 @@ META = {
     'points': True,
     'currency': 'EUR',
     'url': 'https://www.gesetze-im-internet.de/kraftstg/__9.html',
-    'headings': {'5200': 'Kraftfahrzeugsteuer'},
+    'headings': {'5200:Kraftfahrzeugsteuer': 'Kraftfahrzeugsteuer'},
     'families': [
         {
             'name': 'pkw_petrol_2021plus',
@@ -93,7 +93,7 @@ def points():
     out = []
     for fam, fuel, ccm, co2, yr, _ in CASES:
         c = {'kind': 'vehicle', 'vehicleKind': 'car', 'fuel': fuel, 'engineCcm': ccm, 'co2GKm': co2, 'firstRegYear': yr}
-        out.append(F.pt(fam, c, ccm, {'5200': kfz_tax(fuel, ccm, co2, yr)}, []))
+        out.append(F.pt(fam, c, ccm, {'5200:Kraftfahrzeugsteuer': kfz_tax(fuel, ccm, co2, yr)}, []))
     return F.number(out)
 
 
