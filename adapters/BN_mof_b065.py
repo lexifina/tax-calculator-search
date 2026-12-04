@@ -71,11 +71,25 @@ _EXAMPLES = [
 ]
 
 
+_KIND_MAP = {
+    'interest': 'interest',
+    'royalty': 'royalty',
+    'knowledge': 'services',
+    'technical_service': 'services',
+    'management': 'services',
+}
+
+
 def points():
     pts = []
     for fam, ptype, gross, wht, ref in _EXAMPLES:
+        k = _KIND_MAP.get(ptype)
+        payments = [{'kind': k, 'amount': gross}] if k else []
         case = {
-            'profit': gross,
+            'kind': 'company',
+            'profit': 0,
+            'turnover': 0,
+            'company': {'paymentsAbroad': payments},
             'extra': {
                 'nonResidentPaymentAmount': gross,
                 'nonResidentPaymentType': ptype,
