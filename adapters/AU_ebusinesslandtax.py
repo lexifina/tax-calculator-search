@@ -72,10 +72,13 @@ def points():
     pts = []
     for fam, ab in (('vic_land_general', False), ('vic_land_absentee', True)):
         for v in VALUES:
+            asset = {'kind': 'land', 'region': 'VIC', 'value': v}
+            if ab:
+                asset['foreignOwner'] = True
             case = {
                 'region': 'VIC',
                 'household': {'region': 'VIC'},
-                'ext': {'assets': [{'kind': 'land', 'region': 'VIC', 'value': v}]},
+                'ext': {'assets': [asset]},
                 'taxable_value': v,
                 'absentee_owner': ab,
             }
