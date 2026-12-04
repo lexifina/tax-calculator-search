@@ -15,13 +15,14 @@ META = {
     'id': ID,
     'country': 'CH',
     'tax': 'Kanton Luzern Erbschaftssteuer',
-    'tax_year': '2025',
-    'model_year': 2025,
+    'tax_year': '2026',
+    'model_year': 2026,
     'url': URL,
     'kind': 'html-form',
     'case_kind': 'transfer',
     'currency': 'CHF',
     'headings': {'4300': 'Total Erbschaftssteuern (CHF)'},
+    'range': [10000, 500000], 'step': 10000, 'edges': [],
     'families': [
         {
             'name': 'sibling',
@@ -31,7 +32,7 @@ META = {
                 'transfer': 'inheritance',
                 'relation': 'sibling',
                 'asset_kind': 'other',
-                'date': '2025-06-01',
+                'date': '2026-06-01',
                 'region': 'LU',
             },
             'range': [10000, 500000],
@@ -45,7 +46,7 @@ META = {
                 'transfer': 'inheritance',
                 'relation': 'unrelated',
                 'asset_kind': 'other',
-                'date': '2025-06-01',
+                'date': '2026-06-01',
                 'region': 'LU',
             },
             'range': [10000, 500000],
@@ -56,7 +57,7 @@ META = {
 
 INPUTS = {
     'maincontent_2$ddlGemeinde': 'Luzern (default)',
-    'maincontent_2$ddlJahr': '24 (2025)',
+    'maincontent_2$ddlJahr': '25 (2026)',
     'maincontent_2$txtGeerbterBetrag': 'amount (transfers[].amount)',
     'maincontent_2$ddlVerhaeltnis': 'relation: child->1, sibling->3, parent->4, nieceNephew->5, unrelated->14',
 }
@@ -112,7 +113,7 @@ def run(case):
 
     key_inputs = {
         'gemeinde': gemeinde,
-        'jahr': '24',
+        'jahr': '25',
         'amount': amt,
         'rel': rel_code,
     }
@@ -127,7 +128,7 @@ def run(case):
             '__VIEWSTATEGENERATOR': st['__VIEWSTATEGENERATOR'],
             '__EVENTVALIDATION': st['__EVENTVALIDATION'],
             'maincontent_2$ddlGemeinde': gemeinde,
-            'maincontent_2$ddlJahr': '24',
+            'maincontent_2$ddlJahr': '25',
             'maincontent_2$txtGeerbterBetrag': str(amt),
             'maincontent_2$ddlVerhaeltnis': rel_code,
             'maincontent_2$btnSubmit': 'Berechnen',
