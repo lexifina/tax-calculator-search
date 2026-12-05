@@ -11,6 +11,8 @@ a cached case costs no request) and model.run_cases (bundle XB4-d14e319b7e90, re
 Output: diffs/<id>.jsonl  one row per case: id, family, case, calc{code}, model{code}, diff{code}= calc - model, flag{code},
   flagged, model_error, raw_file; first line is {"meta":...} with the kinks. A difference is flagged when
   |calc - model| > max(1 currency unit, 0.5 % of the calculator value).
+An answer of 401, 403 or 429, or a page that asks the visitor to prove they are human, stops the sweep and sets the row's
+adapter_status accordingly; the host is not asked again here.
 Stops after 6 consecutive fetch errors (status 'error'). Does not start when raw exceeds 2 GB.
 META 'points': True -> the adapter's own points() are the case grid (no kink search; --max ignored).
 CASE KINDS (calc4, 29 Nov): META['case_kind'] (or META['kind'] when it is one of household | company | transfer | supply | vehicle; then META['access']

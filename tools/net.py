@@ -3,7 +3,10 @@
 
   net.fetch(url, method='GET', data=None, headers=None) -> (status, body_bytes)
   Rules: at most one request every 2 s per host (shared across processes, file lock under cache/);
-  45 s hard limit per request (socket timeout 35); redirects are not followed (a 3xx is returned as the status); no login, no cookies kept.
+  45 s hard limit per request (socket timeout 35); hosts on the optional skip list (BLOCK below) are never asked;
+  an answer of 401, 403 or 429, or a page that asks the visitor to prove they are human, stops the adapter, is logged
+  under out/ and the host is not asked again in the same run;
+  redirects are not followed (a 3xx is returned as the status); no login, no cookies kept.
   data: bytes/str body, or a dict (sent as form-urlencoded unless headers say json).
 CLI:  python3 net.py --help | python3 net.py check <url>
         python3 net.py get <url>   (one polite GET, prints status and first 300 bytes)"""
