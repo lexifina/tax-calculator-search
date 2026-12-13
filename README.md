@@ -40,6 +40,8 @@ Each figure is recomputed from this repository by `python check.py` and compared
 The registry rows by status: ready 955, not a calculator 841, model does not price the tax 402, only an edition before 2026 is published 278,
 adapter to write 135, not machine-readable 49, cannot be run by script 24, needs a login 7.
 
+Open mistakes by family, kind and basis (the awesome-formal-law STANDARDS shape, from the site build of 2026-12-04): [findings/summary.json](findings/summary.json).
+
 ## What the numbers mean
 
 - **Mistake**: one record: one distinct wrong result in one official calculator. A calculator can have several. The same

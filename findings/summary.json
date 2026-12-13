@@ -1,0 +1,121 @@
+{
+ "standard": "awesome-formal-law STANDARDS draft 0.1, section 4 (results/summary.json: counts by family, kind and basis)",
+ "counts": "open calculator mistakes (confirmed, senior-audited, second-checked, found)",
+ "source": "the open calculator mistakes published in Lexifina's tax-loopholes post (lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods), registry build 2026-12-04T21:42Z",
+ "vocabulary": {
+  "families": "computation (proposed extension: an official calculator's result differs from the law); toBeRead: rows the mapping rules cannot yet place",
+  "kinds": "wrongRate, staleYear, wrongThreshold, rounding, wrongFormula, missingRule, inputHandling, outputLabel",
+  "basis": "tested (proposed extension: the calculator was run and its output compared with the statute or a model); toBeRead: not recorded"
+ },
+ "total": 348,
+ "by_family": {
+  "computation": 312,
+  "toBeRead": 36
+ },
+ "by_basis": {
+  "tested": 317,
+  "toBeRead": 31
+ },
+ "by_family_and_basis": {
+  "computation": {
+   "tested": 287,
+   "toBeRead": 25
+  },
+  "toBeRead": {
+   "tested": 30,
+   "toBeRead": 6
+  }
+ },
+ "rows": [
+  {
+   "family": "computation",
+   "kind": "wrongRate",
+   "basis": "tested",
+   "count": 186
+  },
+  {
+   "family": "computation",
+   "kind": "staleYear",
+   "basis": "tested",
+   "count": 41
+  },
+  {
+   "family": "computation",
+   "kind": "wrongThreshold",
+   "basis": "tested",
+   "count": 35
+  },
+  {
+   "family": "toBeRead",
+   "kind": "toBeRead",
+   "basis": "tested",
+   "count": 30
+  },
+  {
+   "family": "computation",
+   "kind": "wrongRate",
+   "basis": "toBeRead",
+   "count": 19
+  },
+  {
+   "family": "computation",
+   "kind": "rounding",
+   "basis": "tested",
+   "count": 10
+  },
+  {
+   "family": "toBeRead",
+   "kind": "toBeRead",
+   "basis": "toBeRead",
+   "count": 6
+  },
+  {
+   "family": "computation",
+   "kind": "missingRule",
+   "basis": "tested",
+   "count": 5
+  },
+  {
+   "family": "computation",
+   "kind": "wrongFormula",
+   "basis": "tested",
+   "count": 5
+  },
+  {
+   "family": "computation",
+   "kind": "inputHandling",
+   "basis": "tested",
+   "count": 3
+  },
+  {
+   "family": "computation",
+   "kind": "staleYear",
+   "basis": "toBeRead",
+   "count": 3
+  },
+  {
+   "family": "computation",
+   "kind": "outputLabel",
+   "basis": "tested",
+   "count": 2
+  },
+  {
+   "family": "computation",
+   "kind": "inputHandling",
+   "basis": "toBeRead",
+   "count": 1
+  },
+  {
+   "family": "computation",
+   "kind": "rounding",
+   "basis": "toBeRead",
+   "count": 1
+  },
+  {
+   "family": "computation",
+   "kind": "wrongThreshold",
+   "basis": "toBeRead",
+   "count": 1
+  }
+ ]
+}
